@@ -842,6 +842,41 @@
     html body #facettes .facet-grid { margin-top:14px!important; }
   }
 </style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    .saison-pastille { display:inline-block; align-self:flex-start; width:max-content; margin:0 0 12px; padding:4px 14px; border:1px solid #F5C518; border-radius:30px; color:#F5C518; font-size:.78rem; font-weight:700; letter-spacing:.04em; }
+    html body .hero .hero-stats { display:none!important; }
+    html body #facettes .sec-title { display:none!important; }
+    html body #facettes .facet-grid { margin-top:18px!important; }
+    html body section.hero .hero-left { padding-left:60px!important; }
+    html body #facettes { padding-left:60px!important; padding-right:60px!important; }
+    html body #facettes .facet-grid { max-width:none!important; margin-left:0!important; margin-right:0!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="sans-surtitre">.sec-label { display:none!important; }</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
 </head>
 <body>
 

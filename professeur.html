@@ -611,6 +611,58 @@
     html body section.hero h1 br { content:''; display:none!important; }
   }
 </style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body .hero .breadcrumb, html body .page-hero .breadcrumb { display:none!important; }
+    html body section.hero { box-sizing:border-box!important; height:424px!important; min-height:424px!important; align-content:center!important; }
+    html body section.hero .hero-left { height:auto!important; min-height:0!important; padding-top:16px!important; padding-bottom:16px!important; }
+    html body section.hero h1 { font-size:44px!important; }
+    html body section.hero h1 { white-space:nowrap!important; }
+    html body section.hero h1 em { display:inline!important; }
+    html body section.hero h1 br { display:none!important; }
+    html body section.hero .hero-desc { display:none!important; }
+    html body section.hero .hero-left { display:flex!important; flex-direction:column!important; justify-content:center!important; align-items:flex-start!important; }
+    html body section.hero .hero-left .hero-checks { order:1; margin:16px 0 0!important; }
+    html body section.hero .hero-left .hero-actions { order:2; margin:20px 0 0!important; }
+    html body section.hero .hero-left .hero-checks { display:flex!important; flex-direction:column!important; flex-wrap:nowrap!important; align-items:flex-start!important; gap:5px!important; }
+    html body section.hero .hero-left .hero-checks li { width:auto!important; flex:0 0 auto!important; margin:0!important; }
+    html body section.hero .hero-left { padding-left:60px!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="sans-surtitre">.sec-label { display:none!important; }</style>
+<style id="ecart-mobile">
+@media (max-width:900px) {
+  html body section#presentation.sec { padding-top:16px!important; }
+}
+</style>
+<style id="ecart-ordi">
+@media (min-width:901px) {
+  html body section#presentation.sec { padding-top:24px!important; }
+}
+</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
 </head>
 <body>
 
@@ -732,8 +784,8 @@
     <ul class="hero-checks anim">
       <li>Diplômé d'État (DEJEPS)</li>
       <li>5e Đẳng — Hồng Đai Đệ Nhất Cấp</li>
-      <li>Coach sportif de profession</li>
       <li>Secrétaire général du CHL France</li>
+      <li>Coach sportif de profession</li>
     </ul>
   </div>
 </section>

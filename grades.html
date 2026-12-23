@@ -779,6 +779,10 @@ body {
   @media (max-width:900px){
     html body section.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 198px, rgba(14,30,84,.8) 220px, #0e1e54 242px), url('photo-programme-adultes.webp?v=3') center 76px / max(100%, 370px) auto no-repeat, #0e1e54 !important; }
   }
+  @media (min-width:901px){
+    html body section.page-hero { background: linear-gradient(90deg, #0e1e54 33%, rgba(14,30,84,.4) 39%, rgba(14,30,84,0) 45%), linear-gradient(180deg, #0e1e54 80px, rgba(14,30,84,0) 112px, rgba(14,30,84,0) 385px, #0e1e54 422px), url('photo-programme-adultes-large.webp?v=2') right -80px top 82px / 1050px auto no-repeat, #0e1e54 !important; }
+    html body section.page-hero::before, html body section.page-hero::after { display:none !important; }
+  }
 </style>
 <style id="barre-menu">
   @media (max-width:900px){
@@ -786,6 +790,47 @@ body {
     html body nav:has(.nav-logo) { padding:11px 18px !important; }
     html body .gnav { top:70px !important; }
   }
+</style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body .hero .breadcrumb, html body .page-hero .breadcrumb { display:none!important; }
+    html body section.page-hero, html body div.page-hero { box-sizing:border-box!important; height:424px!important; min-height:424px!important; align-content:center!important; }
+    html body .page-hero .page-hero-inner { padding-top:0!important; padding-bottom:0!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="sans-surtitre">.sec-label { display:none!important; }</style>
+<style id="ecart-mobile">
+@media (max-width:900px) {
+  body .main { padding-top:16px!important; }
+}
+</style>
+<style id="ecart-ordi">
+@media (min-width:901px) {
+  html body main.main { padding-top:24px!important; }
+}
+</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
 </style>
 </head>
 <body>

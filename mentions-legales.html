@@ -445,6 +445,29 @@
     body .legal-head { display: flex; flex-direction: column; justify-content: center; padding-top: 134px; }
   }
 </style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
 </head>
 <body>
 

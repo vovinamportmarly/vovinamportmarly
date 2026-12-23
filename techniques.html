@@ -558,6 +558,82 @@
     html body section.hero .hero-left { padding-top:132px!important; }
   }
 </style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body .hero .breadcrumb, html body .page-hero .breadcrumb { display:none!important; }
+    html body section.hero { background: linear-gradient(90deg, #0e1e54 34%, rgba(14,30,84,.55) 44%, rgba(14,30,84,0) 54%), url('photo-techniques-martiales-l.webp') right -77px top -72px / 1050px auto no-repeat, #0e1e54 !important; }
+    html body section.hero::before, html body section.hero::after { display:none!important; }
+    html body section.hero { height:auto!important; min-height:424px!important; align-content:center!important; }
+    html body section.hero .hero-left { height:auto!important; min-height:0!important; padding-top:24px!important; padding-bottom:24px!important; }
+    html body section.hero .hero-left { padding-left:60px!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="sans-surtitre">.sec-label { display:none!important; }</style>
+<style id="ecart-ordi">
+@media (min-width:901px) {
+  html body section#sommaire.sec { padding-top:24px!important; }
+}
+</style>
+<style id="allege-ordi">
+@media (min-width:901px) {
+  html body section.hero .hero-desc { display:none!important; }
+  html body section.hero .hero-left { display:flex!important; flex-direction:column!important; justify-content:center!important; align-items:flex-start!important; }
+  html body section.hero .hero-checks { order:1; display:flex!important; flex-direction:column!important; gap:5px!important; margin:6px 0 18px!important; }
+  html body section.hero .hero-actions { order:2; margin:0!important; }
+  html body section#sommaire .sec-title br { display:none; }
+  html body section#sommaire { padding-left:60px!important; padding-right:60px!important; }
+  html body section#sommaire > * { max-width:none!important; margin-left:0!important; margin-right:0!important; }
+  html body section#sommaire { padding-bottom:24px!important; }
+  html body section#fondamentaux { padding-top:24px!important; }
+  html body section.sec { padding-top:24px!important; padding-bottom:24px!important; }
+  html body section.sec { padding-left:60px!important; padding-right:60px!important; }
+  html body section.sec > * { max-width:none!important; margin-left:0!important; margin-right:0!important; }
+  html body section.sec .tq-row + .tq-row { margin-top:24px!important; }
+  html body section#combat .sec-title + .tq-row { margin-top:8px!important; }
+  /* photos à la hauteur du texte */
+  html body section.sec .tq-row, html body section.sec .lutte-card { align-items:stretch!important; }
+  html body section.sec .tq-photo { position:relative!important; height:auto!important; min-height:0!important; aspect-ratio:auto!important; }
+  html body section.sec .tq-photo img { position:absolute!important; inset:0; width:100%!important; height:100%!important; aspect-ratio:auto!important; object-fit:cover; }
+  html body section.sec .tq-photo img[src="photo-lutte-vietnamienne.webp"] { object-position:50% 15%!important; }
+}
+</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
+<style id="titre-mobile">
+@media (max-width:900px) {
+  html body section#sommaire .sec-title { font-size:min(6.4vw,30px)!important; white-space:nowrap; }
+  html body section#sommaire .sec-title br { display:none; }
+}
+</style>
+<style id="ecarts-mobile">
+@media (max-width:900px) {
+  html body section.sec { padding-top:24px!important; padding-bottom:24px!important; }
+  html body section.sec .tq-row + .tq-row { margin-top:28px!important; }
+  html body section#combat .sec-title + .tq-row { margin-top:8px!important; }
+  html body section#combat .lutte-card { margin-top:28px!important; }
+}
+</style>
 </head>
 <body>
 
@@ -689,7 +765,7 @@
 <!-- SOMMAIRE -->
 <section id="sommaire" class="sec">
   <div class="sec-label">Au programme</div>
-  <h2 class="sec-title">8 domaines<br>à explorer</h2>
+  <h2 class="sec-title">8 domaines <br>à explorer</h2>
   <div class="som-grid">
     <a href="#bases" class="som-item"><span class="som-num">01</span><span class="som-txt"><strong>Les bases</strong><span>Đòn căn bản</span></span><i class="chv" aria-hidden="true"></i></a>
     <a href="#techniques-base" class="som-item"><span class="som-num">02</span><span class="som-txt"><strong>Les techniques de bases</strong><span>Thế căn bản</span></span><i class="chv" aria-hidden="true"></i></a>

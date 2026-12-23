@@ -540,7 +540,9 @@
   }
   .conseil-lieu { margin: 8px 0 0; text-align: center; font-size: .74rem; font-style: italic; color: var(--texte-muted); }
   .duo-anciennes { display: flex; flex-direction: column; gap: 12px; }
-  .duo-anciennes img { display: block; width: 100%; height: auto; border-radius: 12px; border: 2px solid var(--bleu-mid); }
+  .duo-anciennes img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  /* liseré blanc du tirage masqué (16 px de chaque côté), fichier inchangé */
+  .duo-anciennes img[src="histoire-entrainement.webp"] { aspect-ratio: 866 / 547; object-fit: cover; }
   html body #origines .duo-anciennes { max-width: none; width: 100%; }
   @media (min-width: 901px) { html body #origines .origines-grid { grid-template-columns: 340px minmax(0,1fr); } }
 </style>
@@ -598,6 +600,50 @@
     html body div.page-hero .breadcrumb { display:none!important; }
     html body div.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 238px, #0e1e54 286px), url('photo-histoire.webp?v=3') center 76px / auto 214px no-repeat, #0e1e54 !important; }
   }
+</style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body .hero .breadcrumb, html body .page-hero .breadcrumb { display:none!important; }
+    html body section.page-hero, html body div.page-hero { box-sizing:border-box!important; height:424px!important; min-height:424px!important; align-content:center!important; }
+    html body .page-hero .page-hero-inner { padding-top:0!important; padding-bottom:0!important; }
+    html body div.page-hero { display:flex!important; flex-direction:column!important; justify-content:center!important; align-items:stretch!important; }
+    html body div.page-hero h1 { font-size:38px!important; line-height:1.15!important; white-space:nowrap!important; margin:8px 0 14px!important; }
+    html body div.page-hero h1 .ph-br { display:none!important; }
+    html body div.page-hero .page-hero-desc { max-width:470px!important; font-size:15px!important; }
+    html body div.page-hero .page-hero-inner { margin-top:0!important; margin-bottom:0!important; }
+    html body div.page-hero { background: linear-gradient(90deg, #0e1e54 27%, rgba(14,30,84,.5) 35%, rgba(14,30,84,0) 45%), url('photo-histoire.webp?v=3') right -80px top 60px / auto 422px no-repeat, #0e1e54 !important; }
+    html body div.page-hero::before, html body div.page-hero::after { display:none!important; }
+    html body div.page-hero .page-hero-inner { padding-left:60px!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="sans-surtitre">.sec-label { display:none!important; }</style>
+<style id="ecart-ordi">
+@media (min-width:901px) {
+  html body section#origines { padding-top:24px!important; }
+}
+</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
 </style>
 </head>
 <body>

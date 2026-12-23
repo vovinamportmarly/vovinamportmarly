@@ -517,6 +517,37 @@
     html body div.article-header + .article-img, html body div.article-header + .article-img-placeholder { margin-top:16px!important; }
   }
 </style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body div.page-header, html body div.article-header { background:#0e1e54!important; }
+    html body div.page-header, html body div.article-header { box-sizing:border-box!important; height:auto!important; min-height:346px!important; padding-top:32px!important; padding-bottom:28px!important; }
+    html body div.article-header + .article-img, html body div.article-header + .article-img-placeholder { margin-top:16px!important; }
+    html body div.page-header, html body div.article-header { padding-left:60px!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
 </head>
 <body>
 
