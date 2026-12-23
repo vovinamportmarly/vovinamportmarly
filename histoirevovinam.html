@@ -388,6 +388,200 @@
     .ft-bottom { flex-direction: column-reverse; align-items: flex-start; gap: 10px; margin-top: 18px; }
     .ft-legal a { padding: 4px 0; }
   }
+  /* sous-menu « Le Vovinam » (mobile) */
+  .nm-ligne { display: flex; align-items: stretch; border-bottom: 1px solid var(--bleu-mid); }
+  .nav-mobile ul li .nm-ligne a { flex: 1; border-bottom: 0; }
+  .nm-fleche { width: 72px; flex: 0 0 72px; display: flex; align-items: center; justify-content: center; background: none; border: 0; border-left: 1px solid var(--bleu-mid); color: var(--bleu); cursor: pointer; }
+  .nm-fleche svg { transition: transform .25s; }
+  .nm-sous-ouvert .nm-fleche svg { transform: rotate(180deg); }
+  .nm-sous-ouvert .nm-fleche { background: var(--bleu-pale); }
+  .nav-mobile ul.nm-sous { display: none; padding: 0; background: var(--bleu-pale); }
+  .nav-mobile .nm-sous-ouvert ul.nm-sous { display: block; }
+  .nav-mobile ul.nm-sous li a { min-height: 48px; padding-left: 46px; border-bottom: 1px solid var(--bleu-mid); color: var(--bleu); }
+  .nav-mobile.open { max-height: calc(100vh - 75px); max-height: calc(100dvh - 75px); overflow-y: auto; }
+  /* menus déroulants (ordinateur) */
+  .nav-links .dd { position: relative; display: flex; align-items: center; gap: 2px; }
+  .dd-fleche { background: none; border: 0; padding: 8px 3px; color: var(--bleu); cursor: pointer; display: flex; }
+  .dd-fleche svg { transition: transform .2s; }
+  .dd:hover .dd-fleche svg, .dd:focus-within .dd-fleche svg, .dd.dd-open .dd-fleche svg { transform: rotate(180deg); }
+  .nav-links .dd-sous { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 14px; list-style: none; visibility: hidden; opacity: 0; transition: opacity .15s, visibility .15s; z-index: 120; }
+  .dd:hover .dd-sous, .dd:focus-within .dd-sous, .dd.dd-open .dd-sous { visibility: visible; opacity: 1; }
+  .dd-sous ul { list-style: none; background: #fff; border: 1px solid var(--bleu-mid); border-radius: 12px; box-shadow: 0 10px 30px rgba(27,58,140,.14); padding: 6px; min-width: 210px; }
+  .nav-links .dd-sous a { display: block; padding: 11px 14px; border-radius: 8px; }
+  .nav-links .dd-sous a::after { display: none; }
+  .nav-links .dd-sous a:hover, .nav-links .dd-sous a:focus-visible { background: var(--bleu-pale); color: var(--bleu); }
+  /* pied : essai sur une ligne */
+  .ft-nav a[href$="#contact"] { white-space: nowrap; grid-column: 1 / -1; }
+  @media(max-width:900px){ .nav-logo-text strong{font-size:.85rem;} .nav-logo-text span{white-space:nowrap;font-size:.6rem;} }
+  /* pied : rubriques et sous-rubriques */
+  footer .ft-nav { grid-column: 1 / -1; order: 3; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; margin-top: 4px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+  @media(min-width:901px){ footer .ft-top { grid-template-columns: 1fr auto; row-gap: 18px; } footer .ft-cta { justify-self: end; } }
+  .ft-titre { display: flex; align-items: center; }
+  footer .ft-nav .ft-titre a { color: var(--blanc); font-weight: 700; }
+  .ft-fleche { display: none; }
+  .ft-col ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .ft-col li { margin: 0; }
+  footer .ft-nav .ft-col li a { display: inline-block; font-size: .78rem; padding: 3px 0; border: 0; white-space: normal; }
+  footer .ft-nav > a { grid-column: 1 / -1; color: var(--jaune); font-weight: 700; }
+  @media(max-width:900px){
+    footer .ft-nav { display: block; margin: 0; padding: 0; border-top: 0; }
+    .ft-col { border-bottom: 1px solid rgba(255,255,255,.1); }
+    footer .ft-nav .ft-titre a { flex: 1; border: 0; padding: 12px 0; }
+    .ft-fleche { display: flex; width: 48px; height: 44px; align-items: center; justify-content: flex-end; background: none; border: 0; color: var(--blanc); cursor: pointer; }
+    .ft-fleche svg { transition: transform .2s; }
+    .ft-ouvert .ft-fleche svg { transform: rotate(180deg); }
+    .ft-col ul { display: none; margin: 0 0 8px; padding-left: 14px; }
+    .ft-ouvert ul { display: block; }
+    footer .ft-nav .ft-col li a { display: block; font-size: .82rem; padding: 9px 0; }
+    footer .ft-nav > a { display: block; border: 0; padding: 14px 0 4px; }
+  }
+  /* pied : bouton d'essai */
+  .ft-actions { display: flex; flex-direction: column; gap: 10px; }
+  footer .ft-essai { display: block; text-align: center; background: var(--rouge); color: #fff; font-size: clamp(.7rem, 3.4vw, .85rem); font-weight: 800; text-decoration: none; padding: 13px 18px; border-radius: 999px; white-space: nowrap; transition: transform .2s; }
+  footer .ft-essai:hover { transform: translateY(-1px); }
+  footer .ft-nav > a { display: none; }
+  @media(min-width:901px){
+    .ft-actions { flex-direction: row; justify-self: end; align-items: center; }
+    footer .ft-essai { font-size: .8rem; padding: 11px 22px; }
+  }
+  /* pied : bas sur mobile */
+  @media(max-width:900px){
+    footer .ft-bottom { align-items: stretch; text-align: center; }
+    footer .ft-legal { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+    footer .ft-legal a { padding: 8px 0; }
+  }
+  /* pied : colonne « Liens utiles » (ordinateur) */
+  footer .ft-nav .ft-utiles { display: none; }
+  @media(min-width:901px){
+    footer .ft-nav { grid-template-columns: repeat(4, minmax(0, max-content)) 1fr; gap: 18px clamp(16px, 3.6vw, 56px); }
+    footer .ft-nav .ft-utiles { display: block; justify-self: end; width: 150px; text-align: center; }
+    .ft-utiles .ft-titre { justify-content: center; }
+    footer .ft-bottom .ft-legal { display: none; }
+    footer .ft-bottom { justify-content: center; }
+    footer .ft-copy { font-size: .86rem; color: rgba(255,255,255,.7); text-align: center; }
+  }
+  .ft-utiles strong { font-size: .84rem; color: var(--blanc); }
+  /* pied : infos pratiques */
+  .ft-infos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+  footer .ft-infos a { font-size: .84rem; color: #fff; text-decoration: none; }
+  footer .ft-infos a:hover { color: var(--jaune); }
+  .ft-infos + .ft-bottom { margin-top: 14px; }
+  @media(max-width:900px){
+    .ft-infos { flex-direction: column; align-items: center; gap: 0; margin-top: 14px; padding-top: 10px; text-align: center; }
+    footer .ft-infos a { padding: 8px 0; }
+    footer .ft-infos + .ft-bottom { margin-top: 10px; }
+  }
+  /* hauts de page : même hauteur (ordinateur) */
+  @media(min-width:901px){
+    body .page-hero, body .legal-head { min-height: 560px; box-sizing: border-box; }
+    body .legal-head { display: flex; flex-direction: column; justify-content: center; padding-top: 134px; }
+  }
+</style>
+<style id="haut-500">/* même hauteur de haut de page sur toutes les pages secondaires */
+  html body section.hero, html body section.page-hero, html body div.page-hero { box-sizing: border-box; height: 500px !important; min-height: 500px !important; }
+  @media (max-width: 340px) { html body div.page-hero p { font-size: .76rem !important; line-height: 1.45 !important; } html body div.page-hero h1 { font-size: 1.7rem !important; } }
+  /* photo du temple ; bleu marine comme les autres pages */
+  html body div.page-hero { background: linear-gradient(90deg, rgba(14,30,84,.94) 0%, rgba(14,30,84,.72) 30%, rgba(14,30,84,0) 52%), url('photo-histoire.webp?v=3') center 70px / max(100%, 1296px) auto no-repeat, #0e1e54; }
+  @media (min-width: 901px) {
+    html body div.page-hero .page-hero-inner { max-width: none; }
+    html body div.page-hero h1 { font-size: 2.5rem !important; }
+    html body div.page-hero p.page-hero-desc { max-width: 430px !important; font-size: .95rem !important; line-height: 1.55 !important; }
+  }
+  @media (max-width: 900px) {
+    html body div.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 214px, #0e1e54 262px), url('photo-histoire.webp?v=3') center 76px / auto 190px no-repeat, #0e1e54; }
+    html body div.page-hero .page-hero-inner { padding-top: 0 !important; padding-bottom: 18px !important; }
+    html body div.page-hero h1 { font-size: 1.55rem !important; line-height: 1.05 !important; }
+    html body div.page-hero p { font-size: .8rem !important; line-height: 1.45 !important; margin-bottom: 0 !important; }
+    html body div.page-hero p.page-hero-desc { margin-top: 8px !important; }
+    html body div.page-hero .page-hero-eyebrow, html body div.page-hero .hero-eyebrow { margin-bottom: 8px !important; font-size: .55rem !important; letter-spacing: .14em !important; }
+  }
+  @media (max-width: 340px) { html body div.page-hero h1 { font-size: 1.35rem !important; } html body div.page-hero p { font-size: .74rem !important; } }
+  .ph-br { display: none; }
+  /* ordinateur : texte plus grand pour remplir la hauteur de la photo */
+  @media (min-width: 901px) {
+    .ph-br { display: inline; }
+    html body div.page-hero .page-hero-inner { padding-top: 0 !important; padding-bottom: 34px !important; }
+    html body div.page-hero .breadcrumb { margin-bottom: 18px !important; font-size: .82rem !important; }
+    html body div.page-hero .hero-eyebrow { margin-bottom: 14px !important; font-size: .82rem !important; }
+    html body div.page-hero h1 { font-size: 3.5rem !important; line-height: 1.04 !important; }
+    html body div.page-hero p.page-hero-desc { margin-top: 16px !important; max-width: 470px !important; font-size: 1.08rem !important; line-height: 1.6 !important; }
+  }
+  /* mobile : les quatre chapitres visibles d'un coup, sans défilement de côté */
+  @media (max-width: 900px) {
+    #origines, #fondation, #le-sang, #conseil { scroll-margin-top: 170px !important; }
+    html body .gnav .gnav-in { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 8px 12px; overflow: visible; }
+    html body .gnav a { display: flex; align-items: center; justify-content: flex-start; gap: 6px; min-width: 0; padding: 6px 10px; border-radius: 12px; font-size: .6rem; letter-spacing: .03em; line-height: 1.3; white-space: normal; }
+  }
+  .gn-br { display: none; }
+  @media (max-width: 900px) {
+    .gn-br { display: inline; }
+    .gn-sep { display: none; }
+    html body .gnav a { justify-content: center; text-align: center; min-height: 40px; }
+    html body .gnav a > span { flex: 1; }
+  }
+  .gnav .gn-mob { display: none; }
+  #origines h2 .t-mob { display: none; }
+  @media (max-width: 900px) {
+    .gnav .gn-pc { display: none; }
+    .gnav .gn-mob { display: inline; }
+    /* titre des origines sur trois lignes */
+    #origines h2 .t-pc { display: none; }
+    #origines h2 .t-mob { display: inline; }
+    html body #origines h2 { font-size: clamp(1.4rem, 7.2vw, 2rem) !important; text-wrap: balance; }
+  }
+  .conseil-lieu { margin: 8px 0 0; text-align: center; font-size: .74rem; font-style: italic; color: var(--texte-muted); }
+  .duo-anciennes { display: flex; flex-direction: column; gap: 12px; }
+  .duo-anciennes img { display: block; width: 100%; height: auto; border-radius: 12px; border: 2px solid var(--bleu-mid); }
+  html body #origines .duo-anciennes { max-width: none; width: 100%; }
+  @media (min-width: 901px) { html body #origines .origines-grid { grid-template-columns: 340px minmax(0,1fr); } }
+</style>
+<style id="carte-essai">
+  /* carte d'essai : même texte partout, un seul bouton (« Devenir membre » est dans le pied de page) */
+  html body .essai .essai-btns .btn-helloasso { display: none; }
+  .essai-br { display: none; }
+  @media (max-width: 900px) { .essai-br { display: inline; } html body .essai h3 { font-size: min(4.6vw, 1.25rem) !important; } }
+  /* carte moins haute */
+  @media (min-width: 901px) {
+    html body .essai { padding: 24px 36px; margin-top: 24px; margin-bottom: 24px; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 28px; }
+    html body .essai h3 { font-size: clamp(1.15rem, 1.7vw, 1.55rem); margin-bottom: 6px; }
+    html body .essai p { font-size: .9rem; margin: 0; }
+    html body .essai .essai-btns { flex: 0 0 auto; }
+    html body .essai .essai-btns a { min-height: 46px; padding: 11px 22px; }
+  }
+  @media (max-width: 900px) {
+    html body .essai { padding: 18px 16px; margin-top: 16px; margin-bottom: 16px; gap: 12px; }
+    html body .essai h3 { margin-bottom: 6px; }
+    html body .essai p { font-size: .8rem; line-height: 1.45; margin: 0; }
+    html body .essai .essai-btns a { min-height: 44px; padding: 10px 8px; }
+  }
+  /* ordinateur : le bouton prend la hauteur des deux lignes de texte */
+  @media (min-width: 901px) {
+    html body .essai { align-items: flex-end; }
+    html body .essai p { line-height: 1.5; }
+    html body .essai .essai-btns a { height: 2.7rem; min-height: 0; padding-top: 0; padding-bottom: 0; }
+  }
+  @media (max-width: 900px) { html body .essai p { font-size: min(2.75vw, .8rem); } }
+  /* bouton d'essai en rouge, comme partout sur le site */
+  html body .essai .essai-btns .btn-blanc { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+  html body .essai .essai-btns .btn-blanc:hover { filter: brightness(1.12); }
+</style>
+<style id="chevrons">
+  /* un seul style de flèche : le chevron, sur toutes les cases avec un lien */
+  .chv { display: inline-block; width: .5em; height: .5em; flex: 0 0 auto; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); pointer-events: none; font-size: 14px; }
+  html body a:has(> .chv:not(.chv-i)) { position: relative; padding-left: 30px !important; padding-right: 30px !important; }
+  html body a > .chv:not(.chv-i) { position: absolute; right: 14px; top: 50%; margin-top: -.25em; }
+  .chv-i { margin-left: 7px; margin-right: 3px; vertical-align: 1px; }
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 8px !important; padding-right: 22px !important; }
+    html body .hero-actions a > .chv { right: 9px; }
+    html body .hero-actions a:has(> .chv) { white-space: normal; letter-spacing: .03em !important; line-height: 1.3; }
+    html body a:has(> .chv:not(.chv-i)) { white-space: normal; }
+  }
+  /* haut de page sur mobile : boutons étroits, le chevron suit le texte */
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 6px !important; padding-right: 6px !important; }
+    html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
+  }
 </style>
 </head>
 <body>
@@ -402,12 +596,36 @@
     </div>
   </a>
   <ul class="nav-links">
-    <li><a href="index.html#facettes">Le Vovinam</a></li>
-    <li><a href="index.html#public">Horaires et tarifs</a></li>
-    <li><a href="index.html#galerie">Galerie</a></li>
-    <li><a href="actualites.html">Actualités</a></li>
-    <li><a href="index.html#calendrier">Calendrier</a></li>
-    <li><a href="index.html#philosophie">Philosophie</a></li>
+    <li class="dd"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
+        <li><a href="grades-enfants.html" onclick="this.blur()">Programme enfants</a></li>
+        <li><a href="grades.html" onclick="this.blur()">Programme adultes</a></li>
+        <li><a href="lexique.html" onclick="this.blur()">Lexique</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#public">Le club</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="index.html#public" onclick="this.blur()">Horaires et tarifs</a></li>
+        <li><a href="professeur.html" onclick="this.blur()">Notre professeur</a></li>
+        <li><a href="index.html#contact" onclick="this.blur()">Contact et accès</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="actualites.html">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="actualites.html" onclick="this.blur()">Actualités</a></li>
+        <li><a href="index.html#galerie" onclick="this.blur()">Galerie</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#calendrier">Calendrier</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="index.html#cal-ffk" onclick="this.blur()">Fédération française de karaté – AMV</a></li>
+        <li><a href="index.html#cal-idf" onclick="this.blur()">Ligue Île-de-France</a></li>
+        <li><a href="index.html#cal-yvelines" onclick="this.blur()">Comité des Yvelines</a></li>
+        <li><a href="index.html#cal-chl" onclick="this.blur()">CHL France</a></li>
+      </ul></div>
+    </li>
     <li><a href="index.html#contact" class="nav-cta">Essai gratuit</a></li>
     <li style="display:flex;gap:10px;align-items:center;">
       <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" style="color:var(--texte-mid);transition:color .2s;" title="Facebook">
@@ -428,12 +646,40 @@
 <!-- MENU MOBILE -->
 <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
   <ul>
-    <li><a href="index.html#facettes">Le Vovinam</a></li>
-    <li><a href="index.html#public">Horaires et tarifs</a></li>
-    <li><a href="index.html#galerie">Galerie</a></li>
-    <li><a href="actualites.html">Actualités</a></li>
-    <li><a href="index.html#calendrier">Calendrier</a></li>
-    <li><a href="index.html#philosophie">Philosophie</a></li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie">Philosophie</a></li>
+        <li><a href="grades-enfants.html">Programme enfants</a></li>
+        <li><a href="grades.html">Programme adultes</a></li>
+        <li><a href="lexique.html">Lexique</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#public">Le club</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="index.html#public">Horaires et tarifs</a></li>
+        <li><a href="professeur.html">Notre professeur</a></li>
+        <li><a href="index.html#contact">Contact et accès</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="actualites.html">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="actualites.html">Actualités</a></li>
+        <li><a href="index.html#galerie">Galerie</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#calendrier">Calendrier</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="index.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+        <li><a href="index.html#cal-idf">Ligue Île-de-France</a></li>
+        <li><a href="index.html#cal-yvelines">Comité des Yvelines</a></li>
+        <li><a href="index.html#cal-chl">CHL France</a></li>
+      </ul>
+    </li>
     <li><a href="index.html#contact" class="nm-cta">Essai gratuit</a></li>
     <li><a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="nm-membre">Devenir membre</a></li>
   </ul>
@@ -452,18 +698,18 @@
   <div class="page-hero-inner">
     <div class="breadcrumb"><a href="index.html">Accueil</a><span>›</span><span>Histoire du Vovinam</span></div>
     <p class="hero-eyebrow">Art martial vietnamien — Depuis 1938</p>
-    <h1>L'HISTOIRE DU<em>VOVINAM VIỆT VÕ ĐẠO</em></h1>
-    <p class="page-hero-desc">Des arts martiaux millénaires du Vietnam à une discipline pratiquée dans plus de 60 pays — l'histoire d'un peuple, d'un fondateur et d'une vision.</p>
+    <h1>L'HISTOIRE DU<em>VOVINAM <br class="ph-br">VIỆT VÕ ĐẠO</em></h1>
+    <p class="page-hero-desc">Des arts martiaux millénaires du Vietnam à une discipline pratiquée dans plus de 70 pays — l'histoire d'un peuple, d'un fondateur et d'une vision.</p>
   </div>
 </div>
 
 <!-- NAVIGATION ENTRE LES CHAPITRES -->
 <div class="gnav" id="gnav">
   <div class="gnav-in">
-    <a href="#origines"><b>01</b>Origines &amp; Võ cổ truyền</a>
-    <a href="#fondation"><b>02</b>Nguyễn Lộc — 1938</a>
-    <a href="#le-sang"><b>03</b>Lê Sáng, le successeur</a>
-    <a href="#conseil"><b>04</b>Le Conseil des Maîtres</a>
+    <a href="#origines"><b>01</b><span><span class="gn-pc">Origines &amp; Võ cổ truyền</span><span class="gn-mob">Les origines<br>des AMV</span></span></a>
+    <a href="#fondation"><b>02</b><span>Nguyễn Lộc <span class="gn-sep">— </span><br class="gn-br">1938</span></a>
+    <a href="#le-sang"><b>03</b><span>Lê Sáng<span class="gn-sep">,</span> <br class="gn-br">le successeur</span></a>
+    <a href="#conseil"><b>04</b><span>Le Conseil <br class="gn-br">des Maîtres</span></a>
   </div>
 </div>
 
@@ -472,15 +718,14 @@
   <div class="origines-grid">
 
     <!-- Photo ancienne — à remplacer plus tard -->
-    <div class="photo-ancienne">
-      <div class="photo-ancienne-frame">
-        <img src="vovinamancien-3-4-l.webp" alt="Arts martiaux vietnamiens traditionnels" loading="lazy" decoding="async">
-      </div>
+    <div class="photo-ancienne duo-anciennes">
+      <img src="histoire-entrainement.webp" alt="Photo ancienne : deux pratiquants s'entraînent à la défense contre couteau devant les élèves" loading="lazy" decoding="async">
+      <img src="histoire-salut.webp" alt="Photo ancienne : des pratiquantes font le salut, un genou à terre" loading="lazy" decoding="async">
     </div>
 
     <div>
       <div class="sec-label">Les racines</div>
-      <h2 class="sec-title">LES ORIGINES DES ARTS<br>MARTIAUX VIETNAMIENS</h2>
+      <h2 class="sec-title">LES ORIGINES DES <br class="t-mob">ARTS <br class="t-pc">MARTIAUX <br class="t-mob">VIETNAMIENS</h2>
       <p class="sec-sub">Võ cổ truyền — Arts martiaux traditionnels du Vietnam</p>
       <div class="hist-text">
         <p>Le Vietnam est un pays qui s'est construit dans la résistance. Face aux invasions chinoises, à la colonisation française et aux guerres du XX<sup>e</sup> siècle, son peuple a développé une culture martiale enracinée dans le quotidien — se battre n'était pas un sport, c'était une nécessité de survie.</p>
@@ -602,12 +847,13 @@
 <section id="conseil">
   <div class="conseil-head">
     <div class="sec-label">Depuis 2010</div>
-    <h2 class="sec-title">LE CONSEIL DES MAÎTRES<br>DIRIGEANTS</h2>
-    <p class="sec-sub">Hội Đồng Võ Sư Chưởng Quản — la direction actuelle de l'école</p>
+    <h2 class="sec-title">LE CONSEIL DES <br class="c-mob">MAÎTRES <br class="c-pc">DIRIGEANTS</h2>
+    <p class="sec-sub">Hội Đồng Võ Sư Chưởng Quản<span class="c-pc"> — </span><br class="c-mob">la direction actuelle de l'école</p>
   </div>
 
   <figure class="conseil-photo">
     <img src="conseil-vo-su-chuong-quan-2024.webp" alt="Les membres du Hội Đồng Võ Sư Chưởng Quản réunis au Tổ đường, le 11 mai 2024" loading="lazy" decoding="async">
+    <p class="conseil-lieu">Ngày 11-05-2024 (04-04, Giáp Thìn) · Tổ Đường, 31 Sư Vạn Hạnh, P2, Q10, TPHCM</p>
     <figcaption>
       <strong>Le Conseil des Maîtres Dirigeants au Tổ đường, le 11 mai 2024.</strong>
       De gauche à droite : Võ Thành Lâm, Vũ Văn Điền, Võ Văn Tuấn, Nguyễn Văn Sáng (aussi cité Nguyễn Văn Vang), Trần Văn Mỹ (Chánh Chưởng Quản, ceinture blanche), Nguyễn Văn Sen, Nguyễn Chánh Tứ, Nguyễn Hoàng Hiệp et Võ Hữu Lý.
@@ -653,25 +899,25 @@
         <div class="membre-card chef">
           <span class="membre-role">Chánh Chưởng Quản</span>
           <h3>Trần Văn Mỹ</h3>
-          <p>Chef de l'école depuis 2024. Hồng Đai Đệ Tứ Cấp (8e Đẳng).</p>
+          <p>Chef de l'école depuis 2024. Hồng Đai Đệ Tứ Cấp (8e Đẳng).</p><div class="carte-mob"><strong>Trần Văn Mỹ <em><span class="g-pc">Hồng Đai Đệ Tứ Cấp </span>(8e Đẳng)</em></strong><span>Chánh Chưởng Quản<i>chef de l'école depuis 2024</i></span></div>
         </div>
         <div class="membre-card avec-photo">
           <div class="membre-texte">
             <span class="membre-role">Chánh Vụ Lễ Nghi – Kỹ Thuật</span>
             <h3>Nguyễn Văn Sen</h3>
-            <p>Responsable du cérémonial et de la technique. Hồng Đai Đệ Ngũ Cấp (9e Đẳng).</p>
+            <p>Responsable du cérémonial et de la technique. Hồng Đai Đệ Ngũ Cấp (9e Đẳng).</p><div class="carte-mob"><strong>Nguyễn Văn Sen <em><span class="g-pc">Hồng Đai Đệ Ngũ Cấp </span>(9e Đẳng)</em></strong><span>Chánh Vụ Lễ Nghi – Kỹ Thuật<i>responsable du cérémonial et de la technique</i></span></div>
           </div>
           <img src="vo-su-nguyen-van-sen.webp" alt="Võ Sư Nguyễn Văn Sen en position de garde" loading="lazy" decoding="async">
         </div>
         <div class="membre-card">
           <span class="membre-role">Chánh Vụ Khảo Thí – Kiểm Tra</span>
           <h3>Nguyễn Văn Sáng</h3>
-          <p>Responsable des examens et du contrôle. Hồng Đai Đệ Ngũ Cấp (9e Đẳng).</p>
+          <p>Responsable des examens et du contrôle. Hồng Đai Đệ Ngũ Cấp (9e Đẳng).</p><div class="carte-mob"><strong>Nguyễn Văn Sáng <em><span class="g-pc">Hồng Đai Đệ Ngũ Cấp </span>(9e Đẳng)</em></strong><span>Chánh Vụ Khảo Thí – Kiểm Tra<i>responsable des examens et du contrôle</i></span></div>
         </div>
         <div class="membre-card">
           <span class="membre-role">Chánh Sự</span>
           <h3>Nguyễn Chánh Tứ</h3>
-          <p>Membre du Conseil, en qualité de Chánh Sự. Hồng Đai Đệ Tứ Cấp (8e Đẳng).</p>
+          <p>Membre du Conseil, en qualité de Chánh Sự. Hồng Đai Đệ Tứ Cấp (8e Đẳng).</p><div class="carte-mob"><strong>Nguyễn Chánh Tứ <em><span class="g-pc">Hồng Đai Đệ Tứ Cấp </span>(8e Đẳng)</em></strong><span>Chánh Sự<i>membre du Conseil</i></span></div>
         </div>
         <div class="membre-card autres">
           <span class="membre-role">Autres membres</span>
@@ -681,17 +927,18 @@
     </aside>
   </div>
   <div class="hist-links conseil-links">
-      <a href="grades.html" class="btn-rouge">Le système de grades</a>
-      <a href="professeur.html" class="btn-outline-bleu">Notre professeur</a>
+      <a href="grades-enfants.html" class="btn-rouge">Le programme enfants<i class="chv" aria-hidden="true"></i></a>
+      <a href="grades.html" class="btn-rouge">Le programme adultes<i class="chv" aria-hidden="true"></i></a>
+      <a href="professeur.html" class="btn-outline-bleu">Notre professeur<i class="chv" aria-hidden="true"></i></a>
     </div>
 </section>
 
 <!-- ESSAI BANNER — identique au site principal -->
 <div class="essai">
-  <div><h3>Première séance offerte</h3><p>Venez tester sans engagement — tenue souple de sport et une bouteille d'eau suffisent, aucun équipement requis.</p></div>
+  <div><h3>Séance d'essai gratuite <br class="essai-br">valable toute la saison</h3><p>N'attendez pas la rentrée : venez tester sans engagement.<br>Tenue souple de sport et une bouteille d'eau suffisent, <br class="essai-br">aucun équipement requis.</p></div>
   <div class="essai-btns">
-    <a href="index.html#contact" class="btn-blanc">Je réserve mon essai →</a>
-    <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre</a>
+    <a href="index.html#contact" class="btn-blanc">Réserver mon essai gratuit<i class="chv" aria-hidden="true"></i></a>
+    <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre<i class="chv" aria-hidden="true"></i></a>
   </div>
 </div>
 
@@ -707,21 +954,66 @@
       </div>
     </div>
     <div class="ft-nav">
-      <a href="index.html#facettes">Le Vovinam</a>
-      <a href="index.html#public">Horaires et tarifs</a>
-      <a href="index.html#galerie">Galerie</a>
-      <a href="actualites.html">Actualités</a>
-      <a href="index.html#calendrier">Calendrier</a>
-      <a href="index.html#philosophie">Philosophie</a>
-      <a href="index.html#contact">Essai gratuit</a>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+          <li><a href="index.html#philosophie">Philosophie</a></li>
+          <li><a href="grades-enfants.html">Programme enfants</a></li>
+          <li><a href="grades.html">Programme adultes</a></li>
+          <li><a href="lexique.html">Lexique</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#public">Le club</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="index.html#public">Horaires et tarifs</a></li>
+          <li><a href="professeur.html">Notre professeur</a></li>
+          <li><a href="index.html#contact">Contact et accès</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="actualites.html">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="index.html#galerie">Galerie</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#calendrier">Calendrier</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="index.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+          <li><a href="index.html#cal-idf">Ligue Île-de-France</a></li>
+          <li><a href="index.html#cal-yvelines">Comité des Yvelines</a></li>
+          <li><a href="index.html#cal-chl">CHL France</a></li>
+        </ul>
+      </div>
+      <div class="ft-col ft-utiles">
+        <div class="ft-titre"><strong>Liens utiles</strong></div>
+        <ul>
+          <li><a href="https://www.vdst.fr">VDST France</a></li>
+          <li><a href="https://www.vovinam-france.org">CHL France</a></li>
+          <li><a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+      <a href="index.html#contact">Réserver mon essai gratuit</a>
     </div>
-    <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="ft-cta">Devenir membre</a>
+    <div class="ft-actions">
+      <a href="index.html#contact" class="ft-essai">Réserver mon essai gratuit</a>
+      <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="ft-cta">Devenir membre</a>
+    </div>
+  </div>
+  <div class="ft-infos">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+Sportif+d%27Artagnan%2C+78560+Le+Port-Marly" target="_blank" rel="noopener">📍 Complexe Sportif d'Artagnan, Le Port-Marly</a>
+    <a href="tel:+33661576884">📞 06 61 57 68 84</a>
+    <a href="mailto:contact@vovinamportmarly.fr">✉️ contact@vovinamportmarly.fr</a>
   </div>
   <div class="ft-bottom">
     <p class="ft-copy">© 2026 VDST Port-Marly — vovinamportmarly.fr</p>
     <div class="ft-legal">
       <a href="https://www.vdst.fr">VDST France</a>
-      <a href="https://www.vovinam-france.org">TCHL France</a>
+      <a href="https://www.vovinam-france.org">CHL France</a>
       <a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a>
       <a href="mentions-legales.html">Mentions légales</a>
     </div>
@@ -731,7 +1023,7 @@
 <!-- BARRE D'ACTIONS MOBILE -->
 <div class="mbar">
   <a href="tel:+33661576884" class="mbar-call" aria-label="Appeler le club"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
-  <a href="index.html#contact" class="mbar-cta">Séance d'essai gratuite</a>
+  <a href="index.html#contact" class="mbar-cta">Essai gratuit</a>
 </div>
 
 <script>
@@ -816,6 +1108,134 @@
       if(!open){ box.scrollIntoView({block:'center',behavior:'smooth'}); }
     });
   });
+</script>
+<style id="replie-ordi">
+  .txt-ordi { position: relative; }
+  .txt-ordi.replie { overflow: hidden; }
+  .txt-ordi.replie::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 130px; background: linear-gradient(rgba(255,255,255,0), var(--fond-sec, #fff) 68%); pointer-events: none; }
+  .lire-ordi { display: inline-block; margin-top: 20px; font: inherit; font-size: .74rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--bleu); background: #fff; border: 1.5px solid var(--bleu); border-radius: 999px; padding: 11px 22px; cursor: pointer; }
+  .lire-ordi:hover { background: var(--bleu); color: #fff; }
+  .txt-ordi.replie .lire-ordi { position: absolute; left: 0; bottom: 0; z-index: 2; margin: 0; }
+  @media (min-width: 901px) {
+    /* pleine largeur : photo du Conseil et textes jusqu'au bord droit */
+    html body #conseil .conseil-photo { max-width: none; width: 100%; margin-left: 0; margin-right: 0; }
+    /* cadrage jusqu'aux genoux : le fichier de la photo reste entier */
+    html body #origines .hist-text, html body #fondation .hist-text, html body #le-sang .hist-text, html body #fondation .hist-quote, html body #fondation .hist-timeline, html body #le-sang .hist-timeline { max-width: none; }
+  }
+  @media (max-width: 900px) {
+    /* mobile : chapitres repliés, portraits en vignette, membres compacts */
+    html body #origines, html body #fondation, html body #le-sang { padding-top: 18px !important; padding-bottom: 18px !important; }
+    html body #origines .origines-grid, html body #fondation .fondation-grid, html body #le-sang .lesang-grid { gap: 16px; margin-top: 0; margin-bottom: 0; }
+    html body .txt-ordi .mob-more { display: block !important; }
+    html body .txt-ordi .mob-toggle { display: none !important; }
+    .txt-ordi.replie::after { height: 100px; }
+    .lire-ordi { padding: 9px 18px; font-size: .66rem; margin-top: 14px; }
+    html body #origines .photo-ancienne { max-width: 190px; margin: 0 auto; }
+    html body #fondation .portrait-wrap, html body #le-sang .portrait-wrap { order: -1; display: flex; align-items: stretch; max-width: none; width: 100%; margin: 0; }
+    html body .portrait-wrap .portrait-img { width: 108px; flex-shrink: 0; border-radius: 14px 0 0 14px; border: 0; }
+    html body .portrait-wrap .portrait-caption { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; border-radius: 0 14px 14px 0; border-top: 2px solid var(--bleu); }
+    html body #conseil .membres-grid { gap: 8px; }
+    html body #conseil .membre-card { padding: 10px 14px; border-radius: 10px; }
+    html body #conseil .membre-card.avec-photo { padding-bottom: 0; }
+    html body #conseil .membre-card.avec-photo .membre-texte { padding-bottom: 10px; }
+    html body #conseil .membre-card.avec-photo img { width: 58px; }
+    html body #conseil .membre-role { font-size: .56rem; margin-bottom: 2px; }
+    html body #conseil .membre-card h3 { font-size: .92rem; margin-bottom: 2px; }
+    html body #conseil .membre-card p { font-size: .76rem; line-height: 1.4; }
+    html body #conseil .membres-titre { margin: 0 0 10px; }
+  }
+  @media (max-width: 900px) {
+    /* mobile : les deux photos anciennes côte à côte, de la taille des vignettes */
+    html body #origines .duo-anciennes { flex-direction: row; align-items: stretch; gap: 8px; max-width: none; width: 100%; margin: 0; }
+    html body #origines .duo-anciennes img { width: 0; min-width: 0; height: auto; border: 0; box-shadow: none; }
+    html body #origines .duo-anciennes img:first-child { flex: 1.645 1 0; }
+    html body #origines .duo-anciennes img:last-child { flex: 1.503 1 0; }
+  }
+  #conseil h2 .c-mob, #conseil .sec-sub .c-mob { display: none; }
+  @media (min-width: 901px) { #conseil h2 .c-pc { display: none; } html body #conseil h2 { white-space: nowrap; font-size: clamp(1.7rem, 3.4vw, 2.9rem) !important; } }
+  @media (max-width: 900px) {
+    #conseil h2 .c-pc { display: none; }
+    #conseil h2 .c-mob { display: inline; }
+    html body #conseil h2 { font-size: clamp(1.3rem, 7vw, 1.85rem) !important; }
+    #conseil .sec-sub .c-pc { display: none; }
+    #conseil .sec-sub .c-mob { display: inline; }
+    html body #conseil .conseil-head .sec-sub { font-size: min(3.5vw, .86rem) !important; line-height: 1.5; }
+  }
+  /* mobile aussi : même cadrage jusqu'aux genoux */
+  html body #conseil .conseil-photo img { aspect-ratio: 1400 / 640; object-fit: cover; object-position: 50% 36%; }
+  @media (max-width: 900px) { html body #conseil .conseil-lieu { display: none; } }
+  @media (max-width: 900px) { html body #conseil .membre-card.avec-photo img { display: none; } html body #conseil .membre-card.avec-photo { padding-bottom: 10px; } html body #conseil .membre-card.avec-photo .membre-texte { padding-bottom: 0; } }
+  @media (max-width: 900px) {
+    /* cartes des membres plus petites */
+    html body #conseil .membres-grid { gap: 5px; }
+    html body #conseil .membre-card, html body #conseil .membre-card.avec-photo { padding: 6px 11px; border-radius: 8px; }
+    html body #conseil .membre-card.chef { border-left-width: 3px; }
+    html body #conseil .membre-role { font-size: .5rem; letter-spacing: .1em; margin-bottom: 0; }
+    html body #conseil .membre-card h3 { font-size: .78rem; margin-bottom: 0; }
+    html body #conseil .membre-card p { font-size: .66rem; line-height: 1.35; margin: 0; }
+  }
+  /* cartes des membres : nom et grade, poste en rouge, traduction (mobile et ordinateur) */
+  .carte-mob { display: block; line-height: 1.4; }
+  .carte-mob strong { display: block; color: var(--bleu); font-size: 1rem; }
+  .carte-mob em { display: block; font-style: normal; font-weight: 500; font-size: .78rem; opacity: .8; }
+  .carte-mob > span { display: block; color: var(--rouge); font-size: .8rem; font-weight: 700; margin-top: 2px; }
+  .carte-mob > span i { display: block; font-style: normal; font-weight: 500; color: var(--bleu); }
+  html body #conseil .membre-card:not(.autres) .membre-role, html body #conseil .membre-card:not(.autres) h3, html body #conseil .membre-card:not(.autres) p { display: none; }
+  @media (max-width: 900px) {
+    .carte-mob { line-height: 1.35; }
+    .carte-mob strong { font-size: .82rem; }
+    .carte-mob em { display: inline; font-size: .68rem; white-space: nowrap; }
+    .carte-mob em .g-pc { display: none; }
+    .carte-mob > span { font-size: .66rem; margin-top: 0; }
+  }
+  /* fin de page : trois cases de même taille */
+  html body #conseil .conseil-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 900px; margin-left: auto; margin-right: auto; width: 100%; }
+  html body #conseil .conseil-links a[href="grades-enfants.html"] { background: #2b74c4; border-color: #2b74c4; color: #fff; }
+  html body #conseil .conseil-links a[href="grades.html"] { background: #0e1e54; border-color: #0e1e54; color: #fff; }
+  html body #conseil .conseil-links a { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; margin: 0; }
+  @media (max-width: 900px) { html body #conseil .conseil-links { grid-template-columns: 1fr; gap: 8px; } }
+  /* moins d'espace entre les trois cases et « Première séance offerte » */
+  html body #conseil { padding-bottom: 14px !important; }
+  html body #conseil .conseil-links { margin-bottom: 0; }
+  html body #conseil + .essai { margin-top: 10px !important; }
+  @media (max-width: 900px) {
+    /* trois cases : moins hautes, avec une flèche pour montrer que ce sont des liens */
+    html body #conseil .conseil-links a { min-height: 0; height: 40px; }
+  }
+</style>
+<script>
+/* texte replié : le texte de chaque chapitre s'arrête à la hauteur de l'image, avec « Lire la suite » */
+(function () {
+  var mq = window.matchMedia('(min-width: 901px)');
+  [['#origines', '.photo-ancienne'], ['#fondation', '.portrait-wrap'], ['#le-sang', '.portrait-wrap'], ['#conseil', '.conseil-side']].forEach(function (c) {
+    var sec = document.querySelector(c[0]); if (!sec) return;
+    var img = sec.querySelector(c[1]), col = [].filter.call(img.parentNode.children, function (e) { return e !== img; })[0];
+    var btn = document.createElement('button'), ouvert = false;
+    btn.type = 'button'; btn.className = 'lire-ordi';
+    col.classList.add('txt-ordi'); col.appendChild(btn);
+    var fond = 'rgb(255,255,255)';
+    for (var e = sec; e; e = e.parentElement) { var b = getComputedStyle(e).backgroundColor; if (b !== 'rgba(0, 0, 0, 0)') { fond = b; break; } }
+    col.style.setProperty('--fond-sec', fond);
+    function regle() {
+      var limite = img.offsetHeight;
+      if (!mq.matches) {
+        var p = col.querySelector('.hist-text p');
+        limite = p.getBoundingClientRect().top - col.getBoundingClientRect().top + 170;
+      }
+      var replie = !ouvert && limite > 150;
+      col.classList.toggle('replie', replie);
+      col.style.maxHeight = replie ? limite + 'px' : '';
+      btn.textContent = ouvert ? 'Réduire' : 'Lire la suite';
+      btn.setAttribute('aria-expanded', ouvert);
+    }
+    btn.addEventListener('click', function () {
+      ouvert = !ouvert; regle();
+      if (!ouvert) sec.scrollIntoView({ block: 'start' });
+    });
+    if (window.ResizeObserver) new ResizeObserver(regle).observe(img);
+    window.addEventListener('resize', regle); window.addEventListener('load', regle); regle();
+  });
+})();
 </script>
 </body>
 </html>

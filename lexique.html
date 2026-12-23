@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lexique vietnamien-français — VDST Port-Marly · Vovinam Việt Võ Đạo</title>
+<meta name="description" content="Lexique vietnamien-français pour apprendre le Vovinam Việt Võ Đạo : nombres, directions, commandements, corps, couleurs et techniques.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bleu: #1B3A8C;
+  --bleu-clair: #2E5BB8;
+  --bleu-pale: #EEF3FB;
+  --bleu-mid: #D6E2F5;
+  --rouge: #C8102E;
+  --jaune: #FFD700;
+  --blanc: #FFFFFF;
+  --texte: #1A2645;
+  --texte-mid: #3D5080;
+  --texte-muted: #7A8BAD;
+  --gris-fond: #F7F9FD;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--blanc);
+  color: var(--texte);
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+  /* NAV — identique au site principal */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 14px 60px; background: rgba(255,255,255,0.96); backdrop-filter: blur(14px); border-bottom: 2px solid var(--bleu-mid); box-shadow: 0 2px 20px rgba(27,58,140,0.08); transition: padding 0.3s; }
+  .nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+  .nav-logo img { width: 46px; height: 46px; object-fit: contain; border-radius: 50%; }
+  .nav-logo-text strong { font-family: 'Be Vietnam Pro', sans-serif; font-size: 1.2rem; letter-spacing: .1em; color: var(--bleu); display: block; line-height: 1.1; }
+  .nav-logo-text span { font-family: 'Be Vietnam Pro', sans-serif; font-size: .85rem; letter-spacing: .15em; color: var(--rouge); text-transform: uppercase; font-weight: 500; }
+  .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+  .nav-links a { font-family: 'Be Vietnam Pro', sans-serif; font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: var(--texte-mid); text-decoration: none; transition: color .2s; position: relative; padding-bottom: 3px; white-space: nowrap; }
+  .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--rouge); transition: width .3s; }
+  .nav-links a:hover { color: var(--bleu); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta { font-family: 'Be Vietnam Pro', sans-serif !important; font-size: .56rem !important; color: var(--blanc) !important; background: var(--rouge); padding: 11px 20px; border-radius: 8px; font-weight: 700; line-height: 1; letter-spacing: .12em; transition: background .2s, transform .2s !important; }
+  .nav-links a.nav-cta { padding: 11px 20px; }
+  .nav-cta:hover { background: #a50d25 !important; transform: translateY(-1px); }
+  .nav-cta::after { display: none !important; }
+
+  /* BURGER + MENU MOBILE — identiques au site principal */
+  .burger-btn { display: none; background: none; border: none; cursor: pointer; padding: 8px; color: var(--texte-mid); flex-direction: column; gap: 5px; align-items: center; justify-content: center; border-radius: 4px; transition: background .2s; flex-shrink: 0; }
+  .burger-btn:hover { background: var(--bleu-pale); }
+  .burger-btn span { display: block; width: 24px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .3s ease, opacity .3s ease; transform-origin: center; }
+  .burger-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .burger-btn.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .burger-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; position: fixed; top: 75px; left: 0; right: 0; z-index: 99; background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); border-bottom: 2px solid var(--bleu-mid); box-shadow: 0 6px 24px rgba(27,58,140,0.13); max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .nav-mobile.open { max-height: 640px; }
+  .nav-mobile ul { list-style: none; padding: 8px 0 12px; }
+  .nav-mobile ul li a { display: flex; align-items: center; min-height: 52px; padding: 0 28px; font-family: 'Be Vietnam Pro', sans-serif; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--texte-mid); text-decoration: none; border-bottom: 1px solid var(--bleu-mid); transition: color .2s, background .2s; font-weight: 500; }
+  .nav-mobile ul li:last-child a { border-bottom: none; }
+  .nav-mobile ul li a:hover, .nav-mobile ul li a:active { color: var(--bleu); background: var(--bleu-pale); }
+  .nm-cta { display: flex !important; justify-content: center; margin: 10px 28px 4px !important; border-radius: 8px !important; background: var(--rouge) !important; color: var(--blanc) !important; border-bottom: none !important; font-weight: 700 !important; transition: background .2s !important; }
+  .nm-cta:hover { background: #a50d25 !important; color: var(--blanc) !important; }
+  .nm-membre { display: flex !important; justify-content: center; margin: 4px 28px !important; border-radius: 2px !important; background: var(--bleu-pale) !important; color: var(--bleu) !important; border-bottom: none !important; font-weight: 700 !important; }
+  .nm-socials { display: flex; gap: 20px; padding: 12px 28px 14px; border-top: 1px solid var(--bleu-mid); margin-top: 4px; }
+  .nm-socials a { color: var(--texte-mid); transition: color .2s; }
+  .nm-socials a:hover { color: var(--bleu); }
+
+
+/* HERO BANNER */
+.page-hero {
+  padding-top: 78px;
+  background: url('photo-grades.webp') center center / cover no-repeat;
+  position: relative; overflow: hidden;
+  min-height: 280px;
+  display: flex; align-items: center;
+}
+.page-hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(27,58,140,0.72) 0%, rgba(27,58,140,0.45) 60%, rgba(27,58,140,0.3) 100%);
+  pointer-events: none;
+}
+.page-hero::after {
+  content: ''; position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.25) 100%);
+  pointer-events: none;
+}
+.page-hero-inner { max-width: 1200px; margin: 0 auto; padding: 60px 60px; position: relative; z-index: 2; }
+.page-hero-eyebrow {
+  font-size: .56rem; letter-spacing: .28em; text-transform: uppercase;
+  color: var(--jaune); margin-bottom: 14px;
+  display: flex; align-items: center; gap: 10px;
+}
+.page-hero-eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--jaune); flex-shrink: 0; }
+.page-hero h1 { font-size: clamp(2.2rem,4.2vw,4.2rem); font-weight: 900; color: var(--blanc); line-height: 1; letter-spacing: .02em; }
+.page-hero h1 em { font-style: normal; color: var(--jaune); }
+.page-hero-sub { font-size: 1rem; color: rgba(255,255,255,.72); margin-top: 14px; font-style: italic; max-width: 560px; }
+.breadcrumb {
+  margin-top: 28px; display: flex; gap: 8px; align-items: center;
+  font-size: .55rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.5);
+}
+.breadcrumb a { color: rgba(255,255,255,.65); text-decoration: none; }
+.breadcrumb a:hover { color: var(--jaune); }
+.breadcrumb .sep { color: rgba(255,255,255,.3); }
+.breadcrumb .current { color: var(--jaune); }
+
+/* MAIN */
+.main { max-width: 1200px; margin: 0 auto; padding: 70px 60px 100px; }
+
+/* INTRO */
+.intro-section {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 56px;
+  margin-bottom: 56px; padding-bottom: 56px; border-bottom: 1px solid var(--bleu-mid);
+}
+.intro-text h2 { font-size: 1.8rem; font-weight: 900; color: var(--bleu); line-height: 1.1; margin-bottom: 20px; }
+.intro-text h2 span { color: var(--rouge); }
+.intro-text p { color: var(--texte-mid); font-size: .97rem; margin-bottom: 14px; }
+.intro-belt-legend { display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+.belt-legend-title { font-size: .55rem; letter-spacing: .2em; text-transform: uppercase; color: var(--texte-muted); margin-bottom: 4px; }
+.belt-item {
+  display: flex; align-items: center; gap: 14px;
+  padding: 10px 16px; background: var(--gris-fond);
+  border-left: 4px solid transparent; border-radius: 3px;
+}
+.belt-swatch { width: 54px; height: 18px; border-radius: 2px; flex-shrink: 0; position: relative; display: flex; align-items: center; justify-content: center; }
+.belt-swatch.ao { background: #c8d8e8; border: 1px solid #aac; }
+.belt-swatch.lam { background: var(--bleu); }
+.belt-swatch.lam::after { content: ''; position: absolute; right: 4px; width: 6px; height: 100%; background: #F5C518; border-radius: 1px; }
+.belt-swatch.hoang { background: var(--jaune); }
+.belt-swatch.hoang.stripe::after { content: ''; position: absolute; right: 4px; width: 6px; height: 100%; background: var(--rouge); border-radius: 1px; }
+.belt-swatch.hong { background: var(--rouge); }
+.belt-swatch.hong.stripe::after { content: ''; position: absolute; right: 4px; width: 6px; height: 100%; background: var(--blanc); border-radius: 1px; }
+.belt-swatch.bach-sw { background: #f0f0f0; border: 1px solid #ccc; }
+.belt-label { font-size: .85rem; font-weight: 700; color: var(--texte); }
+.belt-sub { font-size: .72rem; color: var(--texte-muted); }
+.belt-titre { font-size: .72rem; color: var(--bleu); font-weight: 700; margin-top: 2px; }
+
+/* COULEURS */
+.couleurs-section { margin-bottom: 64px; padding-bottom: 56px; border-bottom: 1px solid var(--bleu-mid); }
+.couleurs-section-title {
+  font-size: .54rem; letter-spacing: .26em; text-transform: uppercase; color: var(--rouge);
+  display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+}
+.couleurs-section-title::before { content: ''; width: 20px; height: 2px; background: var(--rouge); flex-shrink: 0; }
+.couleurs-section h2 { font-size: 1.6rem; font-weight: 900; color: var(--bleu); margin-bottom: 28px; text-transform: uppercase; }
+.couleurs-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 3px; }
+.couleur-card { padding: 24px 20px; border-radius: 4px; }
+.couleur-card.c-bleu { background: linear-gradient(160deg, #1B3A8C, #2E5BB8); }
+.couleur-card.c-jaune { background: linear-gradient(160deg, #FFD700, #FFE87A); }
+.couleur-card.c-rouge { background: linear-gradient(160deg, #a50d25, #C8102E); }
+.couleur-card.c-blanc { background: #f5f8fc; border: 1px solid var(--bleu-mid); }
+.couleur-bar { width: 44px; height: 12px; border-radius: 2px; margin-bottom: 12px; }
+.c-bleu .couleur-bar { background: rgba(255,255,255,.3); }
+.c-jaune .couleur-bar { background: rgba(255,255,255,.4); }
+.c-rouge .couleur-bar { background: rgba(255,255,255,.3); }
+.c-blanc .couleur-bar { background: #e0e8f0; border: 1px solid #ccc; }
+.couleur-nom { font-size: 1rem; font-weight: 900; margin-bottom: 3px; }
+.couleur-viet { font-size: .5rem; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; opacity: .7; }
+.couleur-desc { font-size: .8rem; line-height: 1.6; }
+.c-bleu .couleur-nom, .c-bleu .couleur-viet, .c-bleu .couleur-desc { color: #fff; }
+.c-rouge .couleur-nom, .c-rouge .couleur-viet, .c-rouge .couleur-desc { color: #fff; }
+.c-jaune .couleur-nom, .c-jaune .couleur-viet { color: var(--bleu); }
+.c-jaune .couleur-desc { color: #4a3500; }
+.c-blanc .couleur-nom { color: var(--texte); }
+.c-blanc .couleur-viet { color: var(--texte-muted); }
+.c-blanc .couleur-desc { color: var(--texte-mid); }
+.ceintures-list { margin-top: 8px; font-size: .75rem; opacity: .85; }
+.c-bleu .ceintures-list { color: rgba(255,255,255,.9); }
+.c-rouge .ceintures-list { color: rgba(255,255,255,.9); }
+.c-jaune .ceintures-list { color: #4a3500; }
+.c-blanc .ceintures-list { color: var(--texte-mid); }
+
+/* SECTION TITRE */
+.section-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+.section-header::before { content: ''; width: 5px; height: 44px; background: linear-gradient(to bottom, var(--rouge), var(--jaune)); border-radius: 3px; flex-shrink: 0; }
+.section-header h2 { font-size: 1.5rem; font-weight: 900; color: var(--bleu); letter-spacing: -.01em; line-height: 1; }
+.section-header h2 span { color: var(--rouge); }
+.section-header p { font-size: .82rem; color: var(--texte-muted); margin-top: 3px; }
+
+/* GRADE GROUPS */
+.grade-group { margin-bottom: 64px; }
+.group-banner { padding: 16px 28px; margin-bottom: 20px; display: flex; align-items: center; gap: 18px; border-radius: 4px; }
+.group-banner.ceinture-depart { background: #EEF3FB; border-left: 5px solid #aabbd8; }
+.group-banner.ceinture-lam { background: linear-gradient(90deg, #1B3A8C, #2E5BB8); border-left: 5px solid var(--jaune); }
+.group-banner.ceinture-hoang { background: linear-gradient(90deg, #FFD700, #FFE87A); border-left: 5px solid var(--rouge); }
+.group-banner.ceinture-hong { background: linear-gradient(90deg, #a50d25, #C8102E); border-left: 5px solid #fff; }
+.group-banner.ceinture-bach { background: linear-gradient(90deg, #444, #888); border-left: 5px solid var(--jaune); }
+.group-banner-title { font-weight: 900; font-size: 1.1rem; line-height: 1; }
+.group-banner-sub { font-size: .7rem; letter-spacing: .08em; margin-top: 2px; opacity: .75; }
+.ceinture-depart .group-banner-title { color: var(--bleu); }
+.ceinture-depart .group-banner-sub { color: var(--texte-mid); }
+.ceinture-lam .group-banner-title, .ceinture-lam .group-banner-sub { color: var(--blanc); }
+.ceinture-hoang .group-banner-title { color: var(--bleu); }
+.ceinture-hoang .group-banner-sub { color: var(--bleu); }
+.ceinture-hong .group-banner-title, .ceinture-hong .group-banner-sub { color: var(--blanc); }
+.ceinture-bach .group-banner-title, .ceinture-bach .group-banner-sub { color: var(--blanc); }
+
+/* GRADE CARDS */
+.grades-grid { display: flex; flex-direction: column; gap: 16px; }
+.grade-card {
+  background: var(--blanc); border: 1px solid var(--bleu-mid);
+  border-radius: 6px; overflow: hidden;
+  transition: box-shadow .25s, transform .2s;
+  animation: fadeSlideUp .5s ease both;
+}
+.grade-card:hover { box-shadow: 0 8px 32px rgba(27,58,140,0.12); transform: translateY(-2px); }
+@keyframes fadeSlideUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+.grade-card-header {
+  display: grid; grid-template-columns: 280px 220px 170px 1fr;
+  gap: 0; background: var(--gris-fond); border-bottom: 1px solid var(--bleu-mid); align-items: center;
+}
+.grade-cell { padding: 14px 20px; border-right: 1px solid var(--bleu-mid); }
+.grade-cell:has(.duree-badge) { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; text-align: left; }
+.grade-cell:last-child { border-right: none; }
+.label-xs { font-size: .48rem; letter-spacing: .18em; text-transform: uppercase; color: var(--texte-muted); display: block; margin-bottom: 4px; }
+.grade-niveau { font-weight: 900; font-size: .95rem; color: var(--bleu); letter-spacing: .03em; text-transform: uppercase; line-height: 1; }
+
+/* Titre (Danh Xưng) */
+.titre-info { display: flex; flex-direction: column; gap: 2px; }
+.titre-fr { font-size: .92rem; font-weight: 800; color: var(--bleu); line-height: 1; }
+.titre-fr.rouge { color: var(--rouge); }
+.titre-fr.gris { color: #555; }
+.titre-viet { font-size: .65rem; color: var(--texte-muted); font-style: italic; }
+.titre-note { font-size: .65rem; color: var(--texte-muted); margin-top: 5px; font-style: italic; line-height: 1.4; }
+
+/* Belt visual */
+.belt-display { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.belt-bar { height: 16px; border-radius: 2px; display: flex; align-items: center; position: relative; overflow: hidden; }
+.belt-bar.ao { background: #c8d8e8; border: 1px solid #aabbd8; width: 80px; }
+.belt-bar.xanh-dam { background: var(--bleu); width: 80px; }
+.belt-bar.lam-1v { background: var(--bleu); width: 80px; }
+.belt-bar.lam-1v::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: #F5C518; }
+.belt-bar.lam-2v { background: var(--bleu); width: 80px; }
+.belt-bar.lam-2v::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: #F5C518; }
+.belt-bar.lam-2v::before { content: ''; position: absolute; right: 14px; width: 5px; height: 100%; background: #F5C518; }
+.belt-bar.lam-3v { background: var(--bleu); width: 80px; position: relative; }
+.belt-bar.lam-3v::after { content: ''; position: absolute; right: 0; width: 24px; height: 100%; background: repeating-linear-gradient(90deg, #F5C518 0,#F5C518 5px, var(--bleu) 5px, var(--bleu) 10px); }
+.belt-bar.hoang { background: var(--jaune); width: 80px; }
+.belt-bar.hoang-1r { background: var(--jaune); width: 80px; }
+.belt-bar.hoang-1r::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: var(--rouge); }
+.belt-bar.hoang-2r { background: var(--jaune); width: 80px; }
+.belt-bar.hoang-2r::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: var(--rouge); }
+.belt-bar.hoang-2r::before { content: ''; position: absolute; right: 14px; width: 5px; height: 100%; background: var(--rouge); }
+.belt-bar.hoang-3r { background: var(--jaune); width: 80px; }
+.belt-bar.hoang-3r::after { content: ''; position: absolute; right: 0; width: 24px; height: 100%; background: repeating-linear-gradient(90deg, var(--rouge) 0, var(--rouge) 5px, var(--jaune) 5px, var(--jaune) 10px); }
+.belt-bar.hong { background: var(--rouge); width: 80px; }
+.belt-bar.hong-vv { background: var(--rouge); width: 80px; height: 22px; border-top: 4px solid #FFD700; border-bottom: 4px solid #FFD700; border-radius: 2px; }
+.belt-bar.hong-1b { background: var(--rouge); width: 80px; }
+.belt-bar.hong-1b::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: var(--blanc); }
+.belt-bar.hong-2b { background: var(--rouge); width: 80px; }
+.belt-bar.hong-2b::after { content: ''; position: absolute; right: 6px; width: 5px; height: 100%; background: var(--blanc); }
+.belt-bar.hong-2b::before { content: ''; position: absolute; right: 14px; width: 5px; height: 100%; background: var(--blanc); }
+.belt-bar.hong-3b { background: var(--rouge); width: 80px; position: relative; }
+.belt-bar.hong-3b::after { content: ''; position: absolute; right: 0; width: 23px; height: 100%; background: repeating-linear-gradient(90deg,#fff 0,#fff 5px,var(--rouge) 5px,var(--rouge) 9px); }
+.belt-bar.hong-4b { background: var(--rouge); width: 80px; position: relative; }
+.belt-bar.hong-4b::after { content: ''; position: absolute; right: 0; width: 32px; height: 100%; background: repeating-linear-gradient(90deg,#fff 0,#fff 5px,var(--rouge) 5px,var(--rouge) 9px); }
+.belt-bar.hong-5b { background: var(--rouge); width: 80px; position: relative; }
+.belt-bar.hong-5b::after { content: ''; position: absolute; right: 0; width: 41px; height: 100%; background: repeating-linear-gradient(90deg,#fff 0,#fff 5px,var(--rouge) 5px,var(--rouge) 9px); }
+.belt-bar.hong-6b { background: var(--rouge); width: 80px; position: relative; }
+.belt-bar.hong-6b::after { content: ''; position: absolute; right: 0; width: 50px; height: 100%; background: repeating-linear-gradient(90deg,#fff 0,#fff 5px,var(--rouge) 5px,var(--rouge) 9px); }
+.belt-bar.bach-cqm { width: 80px; height: 20px; position: relative; border: none; background: linear-gradient(to bottom, var(--rouge) 40%, var(--jaune) 40% 60%, var(--bleu) 60%); }
+.belt-bar.bach-cqm::after { display: none; }
+.belt-bar.bach-cm { width: 80px; height: 24px; border: 1px solid #ccc; position: relative; background: linear-gradient(to bottom, #f0f0f0 8%, var(--bleu) 8% 28%, #f0f0f0 28% 33%, #222 33% 53%, #f0f0f0 53% 58%, var(--jaune) 58% 78%, #f0f0f0 78% 83%, var(--rouge) 83% 96%, #f0f0f0 96%); }
+.belt-bar.bach-cm::after { display: none; }
+.belt-name { font-size: .72rem; font-weight: 700; color: var(--texte-mid); line-height: 1; }
+
+/* Duration badge */
+.duree-badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--bleu-pale); color: var(--bleu);
+  padding: 5px 12px; border-radius: 20px;
+  font-size: .7rem; font-weight: 700; letter-spacing: .05em;
+}
+.duree-badge svg { flex-shrink: 0; }
+
+/* Card body */
+.grade-card-body { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.grade-col { padding: 20px 22px; border-right: 1px solid var(--bleu-mid); }
+.grade-col:last-child { border-right: none; }
+.col-title { font-size: .5rem; letter-spacing: .2em; text-transform: uppercase; color: var(--texte-muted); margin-bottom: 10px; display: flex; align-items: center; gap: 7px; }
+.col-title::before { content: ''; width: 14px; height: 2px; background: var(--rouge); }
+.techniques-list { list-style: none; }
+.techniques-list li { font-size: .82rem; color: var(--texte-mid); padding: 4px 0; border-bottom: 1px solid rgba(214,226,245,0.5); display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; }
+.techniques-list li:last-child { border-bottom: none; }
+.techniques-list li::before { content: '▸'; color: var(--rouge); font-size: .65rem; flex-shrink: 0; margin-top: 3px; }
+.vi { display: block; color: var(--texte-muted); font-weight: 600; font-size: 1em; margin-bottom: 2px; }
+.forms-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.form-tag { background: var(--bleu-pale); color: var(--bleu); font-size: .67rem; font-weight: 600; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--bleu-mid); letter-spacing: .02em; transition: background .2s; }
+.form-tag:hover { background: var(--bleu-mid); }
+.form-tag.principal { background: linear-gradient(135deg, var(--rouge), #e8103a); color: var(--blanc); border-color: var(--rouge); }
+.form-tag.grade { background: #FFD700; color: var(--bleu); border-color: #e6c200; }
+.form-tag.avance { background: var(--bleu); color: var(--blanc); border-color: var(--bleu); }
+.form-tag.song { background: #fef9e7; color: #8a6500; border-color: #e8d58a; }
+.form-tag.duel { background: #fff0f2; color: var(--rouge); border-color: #f9cdd3; }
+.form-note { font-size: .75rem; color: var(--texte-muted); font-style: italic; margin-top: 8px; }
+
+/* Info box for advanced grades */
+.grade-col-info { padding: 20px 22px; }
+.grade-col-info p { font-size: .85rem; color: var(--texte-muted); font-style: italic; line-height: 1.6; }
+
+/* VÕ ĐẠO section */
+.grade-card-vodao {
+  border-top: 2px solid var(--bleu-mid);
+  padding: 16px 22px;
+  background: linear-gradient(90deg, #f0f5ff, #f7f9fd);
+}
+.vodao-title {
+  font-size: .48rem; letter-spacing: .22em; text-transform: uppercase;
+  color: var(--bleu); margin-bottom: 10px;
+  display: flex; align-items: center; gap: 7px; font-weight: 700;
+}
+.vodao-title::before { content: ''; width: 14px; height: 2px; background: var(--bleu); }
+.vodao-list { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; }
+.vodao-list li {
+  font-size: .82rem; color: var(--texte-mid);
+  display: flex; align-items: flex-start; gap: 8px;
+  line-height: 1.5; width: 50%; padding-right: 16px;
+}
+.vodao-list li::before { content: '◆'; color: var(--bleu); font-size: .45rem; flex-shrink: 0; margin-top: 5px; }
+.vodao-list.full li { width: 100%; }
+
+/* FOOTER */
+
+/* barre d'actions mobile */
+.mbar { display: none; }
+
+
+
+  /* navigation : largeurs intermédiaires */
+  @media(max-width:1250px){
+    nav { padding: 12px 28px; }
+    .nav-links { gap: 16px; }
+    .nav-logo-text strong { font-size: 1rem; }
+    .nav-logo-text span { font-size: .66rem; }
+    .nav-cta, .nav-links a.nav-cta { padding: 10px 14px; }
+  }
+  @media(min-width:901px) and (max-width:1060px){
+    .nav-links { gap: 11px; }
+    .nav-links a { font-size: .52rem; letter-spacing: .1em; }
+    .nav-logo-text span { display: none; }
+  }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  nav { padding: 14px 24px; }
+  .page-hero-inner { padding: 50px 24px; }
+  .main { padding: 50px 20px 80px; }
+  .intro-section { grid-template-columns: 1fr; gap: 36px; }
+  .couleurs-grid { grid-template-columns: 1fr 1fr; }
+  .grade-card-body { grid-template-columns: 1fr; }
+  .grade-col { border-right: none; border-bottom: 1px solid var(--bleu-mid); }
+  .grade-col:last-child { border-bottom: none; }
+}
+@media (max-width: 900px) {
+  .nav-links { display: none; }
+  .burger-btn { display: flex; }
+  .nav-mobile { display: block; }
+  body { padding-bottom: 70px; }
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:98;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:2px solid var(--bleu-mid);box-shadow:0 -6px 24px rgba(27,58,140,.12);}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;font-family:'Be Vietnam Pro',sans-serif;font-weight:700;text-decoration:none;font-size:.8rem;padding:13px 10px;}
+    .mbar-call{flex:0 0 34%;color:var(--bleu);border:2px solid var(--bleu-mid);background:var(--blanc);}
+    .mbar-cta{flex:1;color:var(--blanc);background:var(--rouge);}
+}
+@media (max-width: 600px) {
+  .couleurs-grid { grid-template-columns: 1fr; }
+}
+
+  /* LISIBILITÉ MOBILE : aucun texte sous ~10,5 px */
+  @media(max-width:900px){
+    .breadcrumb a{display:inline-block;padding:8px 0;}
+  }
+
+/* ============ REFONTE DU DESIGN (même univers que l'accueil) ============ */
+.sec-label { font-size: .62rem; letter-spacing: .26em; text-transform: uppercase; color: var(--rouge); display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-weight: 600; }
+.sec-label::before { content: ''; width: 20px; height: 2px; background: var(--rouge); flex-shrink: 0; }
+
+/* bandeau */
+.page-hero { min-height: 340px; }
+.page-hero::before { background: linear-gradient(100deg, rgba(14,30,84,.90) 0%, rgba(27,58,140,.62) 55%, rgba(46,91,184,.22) 100%); }
+.page-hero::after { display: none; }
+.page-hero-eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .22em; }
+.page-hero h1 { text-transform: uppercase; line-height: 1.02; }
+.page-hero-sub { font-style: normal; font-size: 1.05rem; color: rgba(255,255,255,.88); max-width: 620px; }
+.breadcrumb { font-size: .66rem; }
+
+/* navigation entre groupes (collée sous le menu) */
+.gnav { position: sticky; top: 78px; z-index: 90; background: rgba(255,255,255,.96); backdrop-filter: blur(12px); border-bottom: 1px solid var(--bleu-mid); box-shadow: 0 8px 24px rgba(27,58,140,.07); }
+.gnav-in { max-width: 1200px; margin: 0 auto; padding: 12px 60px; display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; }
+.gnav-in::-webkit-scrollbar { display: none; }
+.gnav a { display: inline-flex; align-items: center; gap: 9px; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--bleu-mid); background: var(--blanc); color: var(--bleu); font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: all .2s; }
+.gnav a .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.gnav a:hover { border-color: var(--bleu); background: var(--bleu-pale); }
+.gnav a.active { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
+
+/* page */
+.main { padding: 64px 60px 90px; }
+.intro-section { gap: 64px; margin-bottom: 64px; padding-bottom: 64px; }
+.intro-text h2 { font-size: clamp(2rem,3.2vw,3.4rem); text-transform: uppercase; letter-spacing: .02em; line-height: 1; margin-bottom: 22px; }
+.intro-text h2 span { color: var(--bleu); }
+.intro-text p { font-size: 1rem; line-height: 1.75; }
+.intro-belt-legend { gap: 12px; }
+.belt-legend-title { font-size: .62rem; font-weight: 600; letter-spacing: .22em; }
+.belt-item { background: var(--bleu-pale); border: 1px solid var(--bleu-mid); border-left-width: 5px; border-radius: 12px; padding: 14px 18px; }
+.belt-label { font-size: .95rem; }
+.belt-sub, .belt-titre { font-size: .8rem; }
+
+.couleurs-section { margin-bottom: 72px; padding-bottom: 64px; }
+.couleurs-section-title { font-size: .62rem; font-weight: 600; letter-spacing: .26em; }
+.couleurs-section h2 { font-size: clamp(2rem,3.2vw,3.4rem); letter-spacing: .02em; line-height: 1; margin-bottom: 32px; }
+.couleurs-grid { gap: 14px; }
+.couleur-card { border-radius: 14px; padding: 26px 24px; }
+.couleur-desc { font-size: .9rem; line-height: 1.65; }
+.couleur-viet { font-size: .66rem; }
+.belt-legend-title, .couleurs-section-title, .sec-label { font-size: .66rem; }
+
+/* groupes */
+.grade-group { margin-bottom: 72px; scroll-margin-top: 150px; }
+.g-depart { --accent: #aabbd8; --accent-bg: #f3f6fc; }
+.g-lam    { --accent: var(--bleu); --accent-bg: #eef3fb; }
+.g-hoang  { --accent: #e2b800; --accent-bg: #fffbe6; }
+.g-hong   { --accent: var(--rouge); --accent-bg: #fff3f5; }
+.g-bach   { --accent: #8a94a8; --accent-bg: #f5f6f8; }
+.group-banner { border-radius: 14px; padding: 22px 30px; margin-bottom: 22px; justify-content: space-between; gap: 20px; border-left-width: 0 !important; }
+.group-banner-title { font-size: clamp(1.3rem,2.2vw,1.9rem); letter-spacing: .02em; line-height: 1.05; text-transform: uppercase; }
+.group-banner-sub { font-size: .82rem; letter-spacing: .04em; opacity: .85; margin-top: 6px; }
+.group-banner.ceinture-depart { background: var(--bleu-pale); border: 1px solid var(--bleu-mid); }
+.gc-toggle { margin-left: auto; flex-shrink: 0; cursor: pointer; font-family: inherit; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 9px 18px; border-radius: 999px; background: rgba(255,255,255,.16); color: var(--blanc); border: 1.5px solid rgba(255,255,255,.75); transition: all .2s; }
+.gc-toggle:hover { background: rgba(255,255,255,.3); }
+.ceinture-depart .gc-toggle, .ceinture-hoang .gc-toggle { color: var(--bleu); background: rgba(27,58,140,.06); border-color: rgba(27,58,140,.4); }
+.ceinture-depart .gc-toggle:hover, .ceinture-hoang .gc-toggle:hover { background: rgba(27,58,140,.14); }
+
+/* fiches de grade dépliables */
+.grades-grid { gap: 12px; }
+.grade-card { border-radius: 14px; border: 1px solid var(--bleu-mid); background: var(--blanc); box-shadow: none; animation: none; transform: none; }
+.grade-card:hover { transform: none; box-shadow: 0 10px 28px rgba(27,58,140,.10); }
+.grade-card[open] { border-color: var(--accent); box-shadow: 0 14px 34px rgba(27,58,140,.12); }
+.grade-card-header { position: relative; display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1.25fr) auto minmax(0,1.1fr) 52px; align-items: center; gap: 0; cursor: pointer; list-style: none; background: var(--blanc); border-bottom: 0; padding: 4px 8px 4px 8px; transition: background .2s; }
+.grade-card-header::-webkit-details-marker { display: none; }
+.grade-card-header::marker { content: ''; }
+.grade-card-header::before { content: ''; position: absolute; left: 0; top: 10px; bottom: 10px; width: 5px; border-radius: 0 4px 4px 0; background: var(--accent); }
+.grade-card-header:hover { background: var(--accent-bg); }
+.grade-card[open] .grade-card-header { background: var(--accent-bg); }
+.grade-cell { padding: 14px 18px; border-right: 0; }
+.grade-cell:has(.duree-badge) { padding-left: 4px; padding-right: 22px; }
+.label-xs { font-size: .66rem; letter-spacing: .16em; margin-bottom: 5px; }
+.grade-niveau { font-size: 1.05rem; line-height: 1.15; }
+.grade-card .grade-niveau { color: var(--bleu); }
+.titre-fr { font-size: .98rem; line-height: 1.15; }
+.titre-viet, .titre-note { font-size: .74rem; }
+.duree-badge { background: var(--accent-bg); color: var(--bleu); border: 1px solid var(--bleu-mid); padding: 6px 14px; font-size: .78rem; }
+.gc-chevron { width: 34px; height: 34px; border-radius: 50%; background: var(--bleu-pale); position: relative; justify-self: center; transition: background .2s, transform .25s; }
+.gc-chevron::after { content: ''; position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; border-right: 2.5px solid var(--bleu); border-bottom: 2.5px solid var(--bleu); transform: translate(-50%,-70%) rotate(45deg); }
+.grade-card:hover .gc-chevron { background: var(--bleu-mid); }
+.grade-card[open] .gc-chevron { background: var(--bleu); transform: rotate(180deg); }
+.grade-card[open] .gc-chevron::after { border-color: var(--blanc); }
+
+.grade-card-body { border-top: 1px solid var(--bleu-mid); }
+.grade-col { padding: 24px 28px; }
+.col-title { font-size: .66rem; font-weight: 600; letter-spacing: .18em; margin-bottom: 12px; }
+.col-title::before { background: var(--accent); }
+.techniques-list li { font-size: .92rem; padding: 7px 0; }
+.techniques-list li::before { color: var(--accent); }
+.form-tag { font-size: .78rem; padding: 5px 12px; }
+.grade-card-vodao { background: var(--accent-bg); border-top: 1px solid var(--bleu-mid); padding: 20px 28px; }
+.vodao-title { font-size: .66rem; font-weight: 700; letter-spacing: .18em; color: var(--bleu); }
+.vodao-title::before { background: var(--accent); }
+.vodao-list li { font-size: .9rem; }
+.vodao-list li::before { color: var(--accent); }
+.grade-col-info p { font-style: normal; font-size: .92rem; line-height: 1.7; color: var(--texte-mid); }
+.g-hoang .col-title, .g-hoang .vodao-title { color: #8a6500; }
+.g-hong .vodao-title { color: var(--rouge); }
+
+/* boutons et bande « première séance » (comme les autres pages) */
+.btn-blanc, .btn-helloasso { display: inline-flex; align-items: center; gap: 8px; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: 700; transition: all .2s; white-space: nowrap; }
+.btn-blanc { color: var(--rouge); background: var(--blanc); }
+.btn-blanc:hover { background: var(--jaune); transform: translateY(-2px); }
+.btn-helloasso { color: var(--blanc); background: #6CB86A; border: 2px solid #6CB86A; }
+.btn-helloasso:hover { background: #58a056; border-color: #58a056; transform: translateY(-2px); }
+.btn-helloasso svg { width: 14px; height: 14px; flex-shrink: 0; }
+.essai { background: var(--rouge); padding: 56px 80px; display: flex; align-items: center; justify-content: space-between; gap: 36px; flex-wrap: wrap; position: relative; overflow: hidden; }
+.essai::after { content: ''; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; border: 1px solid rgba(255,255,255,.12); pointer-events: none; }
+.essai h3 { font-size: 2.3rem; letter-spacing: .05em; color: var(--blanc); line-height: 1; margin-bottom: 5px; font-weight: 900; text-transform: uppercase; }
+.essai p { font-style: italic; color: rgba(255,255,255,.8); font-size: .97rem; }
+.essai-btns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 12px; position: relative; z-index: 1; }
+.essai .essai-btns a { min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; white-space: nowrap; font-size: .72rem; letter-spacing: .12em; padding: 15px 30px; border-radius: 8px; font-weight: 700; }
+
+@media (max-width: 1100px) {
+  .grade-card-header { grid-template-columns: minmax(0,1fr) minmax(0,1.2fr) auto 52px; }
+  .grade-cell:nth-child(4) { grid-column: 1 / 4; padding-top: 0; }
+  .grade-cell:has(.duree-badge) { padding-left: 18px; }
+}
+@media (max-width: 900px) {
+  .gnav { top: 74px; }
+  .gnav-in { padding: 10px 18px; }
+  .gnav a { padding: 8px 14px; font-size: .66rem; }
+  .main { padding: 36px 20px 56px; }
+  .intro-section { gap: 30px; margin-bottom: 40px; padding-bottom: 40px; }
+  .couleurs-section { margin-bottom: 44px; padding-bottom: 40px; }
+  .couleurs-grid { gap: 12px; }
+  .grade-group { margin-bottom: 44px; scroll-margin-top: 130px; }
+  .group-banner { flex-wrap: wrap; padding: 18px 20px; }
+  .gc-toggle { margin-left: 0; padding: 8px 16px; }
+  .grade-card-header { grid-template-columns: minmax(0,1fr) auto 44px; gap: 2px 0; padding: 8px 6px 10px 6px; }
+  .grade-cell { padding: 4px 14px; }
+  .grade-cell:nth-child(1) { grid-column: 1 / 3; grid-row: 1; padding-top: 8px; }
+  .gc-chevron { grid-column: 3; grid-row: 1; }
+  .grade-cell:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+  .grade-cell:nth-child(3) { grid-column: 1; grid-row: 3; padding-left: 14px; }
+  .grade-cell:nth-child(4) { grid-column: 2 / -1; grid-row: 3; padding: 4px 14px 4px 4px; }
+  .grade-cell .label-xs { display: none; }
+  .titre-note { display: none; }
+  .grade-cell .belt-display { flex-direction: row; align-items: center; gap: 12px; }
+  .grade-cell .belt-name { font-size: .72rem; line-height: 1.3; }
+  .grade-col { padding: 18px 18px; }
+  .grade-card-vodao { padding: 16px 18px; }
+  .vodao-list li { width: 100%; padding-right: 0; }
+  .essai { padding: 36px 22px; flex-direction: column; align-items: flex-start; }
+  .essai .essai-btns { grid-auto-flow: row; grid-auto-columns: minmax(0,1fr); width: 100%; }
+  .essai .essai-btns a { font-size: clamp(.5rem,2.9vw,.68rem); letter-spacing: .04em; padding: 15px 8px; }
+  .essai h3 { font-size: 1.9rem; }
+}
+
+  /* BANDE « PREMIÈRE SÉANCE OFFERTE » : carte arrondie, dégradé bleu, boutons jaune et blanc */
+  .essai { margin: 46px 80px; padding: 46px 54px; border-radius: 18px; background: linear-gradient(135deg, #0f2260 0%, var(--bleu) 55%, #2a4fa8 100%); box-shadow: 0 18px 44px rgba(27,58,140,.22); }
+  .essai::after { border-color: rgba(255,255,255,.10); }
+  .essai h3 { font-family: 'Be Vietnam Pro', sans-serif; font-size: clamp(1.6rem,2.6vw,2.4rem); font-weight: 900; letter-spacing: .02em; line-height: 1.05; text-transform: uppercase; margin-bottom: 8px; }
+  .essai p { font-style: normal; color: rgba(255,255,255,.86); font-size: 1rem; }
+  .essai .btn-blanc { background: var(--jaune); color: var(--bleu); border: 2px solid var(--jaune); }
+  .essai .btn-blanc:hover { background: #ffd84a; border-color: #ffd84a; }
+  .essai .btn-helloasso { background: transparent; color: var(--blanc); border: 2px solid rgba(255,255,255,.7); }
+  .essai .btn-helloasso:hover { background: rgba(255,255,255,.14); border-color: var(--blanc); }
+  @media(max-width:900px){
+    .essai { margin: 26px 18px; padding: 30px 22px; border-radius: 16px; }
+    .essai h3 { font-size: 1.6rem; }
+  }
+
+
+  .lx-outils { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+  .lx-outils input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 16px; padding: 11px 18px; border: 1px solid var(--bleu-mid); border-radius: 30px; }
+  .lx-outils button { font: inherit; font-size: .84rem; font-weight: 700; color: var(--bleu); background: var(--blanc); border: 1px solid var(--bleu-mid); border-radius: 30px; padding: 10px 18px; cursor: pointer; }
+  .lx-outils button[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
+  .lx-compte { font-size: .82rem; color: var(--texte-muted); margin: 0 0 22px; }
+  .lx-grille { display: flex; gap: 22px; align-items: flex-start; }
+  .lx-col { flex: 1 1 0; min-width: 0; }
+  .lx-cat h2 button { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: calc(100% + 32px); margin: -12px -16px; padding: 12px 16px; box-sizing: border-box; font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: pointer; }
+  .lx-cat h2 button::after { content: ""; flex: none; width: 8px; height: 8px; margin-right: 4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(2px) rotate(-135deg); transition: transform .2s; }
+  .lx-cat.plie h2 button::after { transform: translateY(-2px) rotate(45deg); }
+  .lx-cat.plie .lx-mot { display: none; }
+  .lx-nom { flex: 1; }
+  .lx-pt { display: inline-block; flex: none; width: 12px; height: 12px; border-radius: 50%; }
+  .lx-pt.vert { background: #2E9E57; }
+  .lx-pt.orange { background: #F08C00; }
+  .lx-pt.rouge { background: #D62828; }
+  .lx-legende { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .78rem; color: var(--texte-muted); margin: -12px 0 22px; }
+  .lx-legende span { display: inline-flex; align-items: center; gap: 6px; }
+  .lx-cat { break-inside: avoid; border: 1px solid var(--bleu-mid); border-radius: 14px; overflow: hidden; margin-bottom: 22px; background: var(--blanc); }
+  .lx-cat h2 { margin: 0; padding: 12px 16px; font-size: .9rem; font-weight: 800; color: var(--bleu); background: var(--bleu-mid); }
+  .lx-mot { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 3px 10px; align-items: center; padding: 10px 16px; border-top: 1px solid var(--bleu-pale); }
+  .lx-vi { font-weight: 700; color: var(--bleu); font-size: .92rem; }
+  .lx-fr { grid-column: 1; font-size: .84rem; color: var(--texte-muted); }
+  .lx-st { grid-column: 2; grid-row: 1 / span 2; font-size: .66rem; font-weight: 700; border-radius: 20px; padding: 3px 9px; white-space: nowrap; }
+  .lx-st.ok { background: #DDF3E4; color: #1E6B3A; }
+  .lx-st.pdf { background: var(--bleu-pale); color: var(--bleu); }
+  .lx-st.av { background: #FFF1B8; color: #6B5200; }
+  .lx-cat[hidden], .lx-mot[hidden] { display: none; }
+  @media (max-width: 900px) { .lx-grille { flex-direction: column; align-items: stretch; gap: 0; } .lx-col { flex: none; } }
+
+  /* Pied de page */
+  footer { background: var(--bleu); border-top: 3px solid var(--jaune); padding: 28px 80px 18px; font-family: 'Be Vietnam Pro', sans-serif; }
+  .ft-top { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 36px; }
+  .ft-id { display: flex; align-items: center; gap: 22px; }
+  .ft-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .ft-brand img { width: 42px; height: 42px; object-fit: contain; border-radius: 50%; border: 2px solid rgba(255,255,255,.2); }
+  .ft-brand strong { font-size: 1rem; letter-spacing: .1em; color: var(--blanc); display: block; line-height: 1; }
+  .ft-brand span { font-size: .66rem; letter-spacing: .16em; color: var(--jaune); text-transform: uppercase; margin-top: 4px; display: block; }
+  .ft-social { display: flex; gap: 8px; }
+  .ft-social a { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); color: rgba(255,255,255,.8); display: flex; align-items: center; justify-content: center; transition: background .2s, color .2s, border-color .2s; }
+  .ft-social a:hover { background: var(--jaune); border-color: var(--jaune); color: var(--bleu); }
+  .ft-social svg { width: 17px; height: 17px; }
+  .ft-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
+  .ft-nav a, .ft-legal a { font-size: .84rem; color: rgba(255,255,255,.72); text-decoration: none; transition: color .2s; }
+  .ft-nav a:hover, .ft-legal a:hover { color: var(--blanc); }
+  .ft-cta { background: var(--jaune); color: var(--bleu); font-size: .8rem; font-weight: 800; text-decoration: none; padding: 11px 22px; border-radius: 999px; white-space: nowrap; transition: transform .2s; }
+  .ft-cta:hover { transform: translateY(-1px); }
+  .ft-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+  .ft-copy { font-size: .74rem; color: rgba(255,255,255,.5); }
+  .ft-legal { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .ft-legal a { font-size: .76rem; color: rgba(255,255,255,.5); }
+  @media(max-width:1200px){
+    .ft-top { grid-template-columns: 1fr auto; row-gap: 18px; }
+    .ft-nav { grid-column: 1/-1; order: 3; justify-content: flex-start; }
+  }
+  @media(max-width:900px){
+    footer { padding: 26px 22px 16px; }
+    .ft-top { grid-template-columns: 1fr; gap: 18px; }
+    .ft-id { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .ft-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+    .ft-nav a { font-size: .86rem; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .ft-cta { text-align: center; font-size: clamp(.7rem, 3.4vw, .85rem); padding: 13px 18px; }
+    .ft-bottom { flex-direction: column-reverse; align-items: flex-start; gap: 10px; margin-top: 18px; }
+    .ft-legal a { padding: 4px 0; }
+  }
+  /* sous-menu « Le Vovinam » (mobile) */
+  .nm-ligne { display: flex; align-items: stretch; border-bottom: 1px solid var(--bleu-mid); }
+  .nav-mobile ul li .nm-ligne a { flex: 1; border-bottom: 0; }
+  .nm-fleche { width: 72px; flex: 0 0 72px; display: flex; align-items: center; justify-content: center; background: none; border: 0; border-left: 1px solid var(--bleu-mid); color: var(--bleu); cursor: pointer; }
+  .nm-fleche svg { transition: transform .25s; }
+  .nm-sous-ouvert .nm-fleche svg { transform: rotate(180deg); }
+  .nm-sous-ouvert .nm-fleche { background: var(--bleu-pale); }
+  .nav-mobile ul.nm-sous { display: none; padding: 0; background: var(--bleu-pale); }
+  .nav-mobile .nm-sous-ouvert ul.nm-sous { display: block; }
+  .nav-mobile ul.nm-sous li a { min-height: 48px; padding-left: 46px; border-bottom: 1px solid var(--bleu-mid); color: var(--bleu); }
+  .nav-mobile.open { max-height: calc(100vh - 75px); max-height: calc(100dvh - 75px); overflow-y: auto; }
+  /* menus déroulants (ordinateur) */
+  .nav-links .dd { position: relative; display: flex; align-items: center; gap: 2px; }
+  .dd-fleche { background: none; border: 0; padding: 8px 3px; color: var(--bleu); cursor: pointer; display: flex; }
+  .dd-fleche svg { transition: transform .2s; }
+  .dd:hover .dd-fleche svg, .dd:focus-within .dd-fleche svg, .dd.dd-open .dd-fleche svg { transform: rotate(180deg); }
+  .nav-links .dd-sous { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 14px; list-style: none; visibility: hidden; opacity: 0; transition: opacity .15s, visibility .15s; z-index: 120; }
+  .dd:hover .dd-sous, .dd:focus-within .dd-sous, .dd.dd-open .dd-sous { visibility: visible; opacity: 1; }
+  .dd-sous ul { list-style: none; background: #fff; border: 1px solid var(--bleu-mid); border-radius: 12px; box-shadow: 0 10px 30px rgba(27,58,140,.14); padding: 6px; min-width: 210px; }
+  .nav-links .dd-sous a { display: block; padding: 11px 14px; border-radius: 8px; }
+  .nav-links .dd-sous a::after { display: none; }
+  .nav-links .dd-sous a:hover, .nav-links .dd-sous a:focus-visible { background: var(--bleu-pale); color: var(--bleu); }
+  /* pied : essai sur une ligne */
+  .ft-nav a[href$="#contact"] { white-space: nowrap; grid-column: 1 / -1; }
+  @media(max-width:900px){ .nav-logo-text strong{font-size:.85rem;} .nav-logo-text span{white-space:nowrap;font-size:.6rem;} }
+  /* pied : rubriques et sous-rubriques */
+  footer .ft-nav { grid-column: 1 / -1; order: 3; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; margin-top: 4px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+  @media(min-width:901px){ footer .ft-top { grid-template-columns: 1fr auto; row-gap: 18px; } footer .ft-cta { justify-self: end; } }
+  .ft-titre { display: flex; align-items: center; }
+  footer .ft-nav .ft-titre a { color: var(--blanc); font-weight: 700; }
+  .ft-fleche { display: none; }
+  .ft-col ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .ft-col li { margin: 0; }
+  footer .ft-nav .ft-col li a { display: inline-block; font-size: .78rem; padding: 3px 0; border: 0; white-space: normal; }
+  footer .ft-nav > a { grid-column: 1 / -1; color: var(--jaune); font-weight: 700; }
+  @media(max-width:900px){
+    footer .ft-nav { display: block; margin: 0; padding: 0; border-top: 0; }
+    .ft-col { border-bottom: 1px solid rgba(255,255,255,.1); }
+    footer .ft-nav .ft-titre a { flex: 1; border: 0; padding: 12px 0; }
+    .ft-fleche { display: flex; width: 48px; height: 44px; align-items: center; justify-content: flex-end; background: none; border: 0; color: var(--blanc); cursor: pointer; }
+    .ft-fleche svg { transition: transform .2s; }
+    .ft-ouvert .ft-fleche svg { transform: rotate(180deg); }
+    .ft-col ul { display: none; margin: 0 0 8px; padding-left: 14px; }
+    .ft-ouvert ul { display: block; }
+    footer .ft-nav .ft-col li a { display: block; font-size: .82rem; padding: 9px 0; }
+    footer .ft-nav > a { display: block; border: 0; padding: 14px 0 4px; }
+  }
+  /* pied : bouton d'essai */
+  .ft-actions { display: flex; flex-direction: column; gap: 10px; }
+  footer .ft-essai { display: block; text-align: center; background: var(--rouge); color: #fff; font-size: clamp(.7rem, 3.4vw, .85rem); font-weight: 800; text-decoration: none; padding: 13px 18px; border-radius: 999px; white-space: nowrap; transition: transform .2s; }
+  footer .ft-essai:hover { transform: translateY(-1px); }
+  footer .ft-nav > a { display: none; }
+  @media(min-width:901px){
+    .ft-actions { flex-direction: row; justify-self: end; align-items: center; }
+    footer .ft-essai { font-size: .8rem; padding: 11px 22px; }
+  }
+  /* pied : bas sur mobile */
+  @media(max-width:900px){
+    footer .ft-bottom { align-items: stretch; text-align: center; }
+    footer .ft-legal { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+    footer .ft-legal a { padding: 8px 0; }
+  }
+  /* pied : colonne « Liens utiles » (ordinateur) */
+  footer .ft-nav .ft-utiles { display: none; }
+  @media(min-width:901px){
+    footer .ft-nav { grid-template-columns: repeat(4, minmax(0, max-content)) 1fr; gap: 18px clamp(16px, 3.6vw, 56px); }
+    footer .ft-nav .ft-utiles { display: block; justify-self: end; width: 150px; text-align: center; }
+    .ft-utiles .ft-titre { justify-content: center; }
+    footer .ft-bottom .ft-legal { display: none; }
+    footer .ft-bottom { justify-content: center; }
+    footer .ft-copy { font-size: .86rem; color: rgba(255,255,255,.7); text-align: center; }
+  }
+  .ft-utiles strong { font-size: .84rem; color: var(--blanc); }
+  /* pied : infos pratiques */
+  .ft-infos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+  footer .ft-infos a { font-size: .84rem; color: #fff; text-decoration: none; }
+  footer .ft-infos a:hover { color: var(--jaune); }
+  .ft-infos + .ft-bottom { margin-top: 14px; }
+  @media(max-width:900px){
+    .ft-infos { flex-direction: column; align-items: center; gap: 0; margin-top: 14px; padding-top: 10px; text-align: center; }
+    footer .ft-infos a { padding: 8px 0; }
+    footer .ft-infos + .ft-bottom { margin-top: 10px; }
+  }
+  /* hauts de page : même hauteur (ordinateur) */
+  @media(min-width:901px){
+    body .page-hero, body .legal-head { min-height: 560px; box-sizing: border-box; }
+    body .legal-head { display: flex; flex-direction: column; justify-content: center; padding-top: 134px; }
+  }
+  /* toutes les ceintures visibles (mobile) */
+  @media(max-width:900px){
+    body .gnav-in { padding: 8px 10px; gap: 6px; overflow: visible; }
+    body .gnav-in a { flex: 1 1 0; min-width: 0; flex-direction: column; justify-content: center; align-items: center; gap: 5px; padding: 8px 2px; border-radius: 12px; font-size: .6rem; letter-spacing: 0; text-align: center; white-space: nowrap; line-height: 1.2; }
+    body .gnav-in a .dot { margin: 0; }
+    @media(max-width:340px){ body .gnav-in a { font-size: .55rem; } }
+  }
+  /* programmes : haut de page plus bas, texte aligné avec le contenu */
+  @media(min-width:901px){
+    body .page-hero { min-height: 460px; }
+    body .page-hero-inner, body .gnav-in, body .main { max-width: 1440px; }
+    body .page-hero-inner { width: 100%; margin: 0 auto; padding-left: 60px; padding-right: 60px; box-sizing: border-box; }
+  }
+  /* programmes (mobile) : photo en bandeau rectangle, texte sur bleu foncé */
+  @media(max-width:900px){
+    body .page-hero { min-height: 0; display: block; background: linear-gradient(180deg, rgba(14,30,84,0) 228px, #0e1e54 254px), url('photo-grades.webp') 85% 74px / auto 180px no-repeat, #0e1e54; }
+    body .page-hero::before { display: none; }
+    body .page-hero-inner { padding: 188px 22px 24px; }
+    body .page-hero-sub { font-size: .94rem; line-height: 1.55; }
+  }
+  /* les deux programmes gardent la même hauteur sur les petits téléphones */
+  @media(max-width:374px){ body:has(.gnav) .page-hero { min-height: 563px; box-sizing: border-box; } }
+  @media(max-width:340px){ body:has(.gnav) .page-hero { min-height: 582px; } }
+</style>
+<style id="haut-500">/* même hauteur de haut de page sur toutes les pages secondaires */
+  html body section.hero, html body section.page-hero, html body div.page-hero { box-sizing: border-box; height: 500px !important; min-height: 500px !important; }
+  @media (max-width: 900px) { html body section.page-hero > .page-hero-inner { padding-top: 152px !important; } html body section.page-hero { background-size: auto, auto 160px, auto !important; } }
+  @media (max-width: 340px) { html body section.page-hero > .page-hero-inner { padding-top: 122px !important; } html body section.page-hero { background-size: auto, auto 130px, auto !important; } }
+  /* ordinateur : mêmes tailles de texte que la page Histoire */
+  @media (min-width: 901px) {
+    html body section.page-hero > .page-hero-inner { padding-top: 0 !important; padding-bottom: 34px !important; }
+    html body section.page-hero .page-hero-eyebrow, html body section.page-hero .hero-eyebrow { font-size: .82rem !important; margin-bottom: 14px !important; }
+    html body section.page-hero [class*=breadcrumb], html body section.page-hero [class*=breadcrumb] a, html body section.page-hero [class*=breadcrumb] span { font-size: .82rem !important; }
+    html body section.page-hero h1 { font-size: 3.5rem !important; line-height: 1.04 !important; }
+    html body section.page-hero h1 em, html body section.page-hero h1 span { display: block; }
+    html body section.page-hero h1 { margin-bottom: 16px !important; }
+    html body section.page-hero p:not([class*=eyebrow]):not([class*=breadcrumb]) { font-size: 1.08rem !important; line-height: 1.6 !important; }
+  }
+</style>
+<style id="carte-essai">
+  /* carte d'essai : même texte partout, un seul bouton (« Devenir membre » est dans le pied de page) */
+  html body .essai .essai-btns .btn-helloasso { display: none; }
+  .essai-br { display: none; }
+  @media (max-width: 900px) { .essai-br { display: inline; } html body .essai h3 { font-size: min(4.6vw, 1.25rem) !important; } }
+  /* carte moins haute */
+  @media (min-width: 901px) {
+    html body .essai { padding: 24px 36px; margin-top: 24px; margin-bottom: 24px; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 28px; }
+    html body .essai h3 { font-size: clamp(1.15rem, 1.7vw, 1.55rem); margin-bottom: 6px; }
+    html body .essai p { font-size: .9rem; margin: 0; }
+    html body .essai .essai-btns { flex: 0 0 auto; }
+    html body .essai .essai-btns a { min-height: 46px; padding: 11px 22px; }
+  }
+  @media (max-width: 900px) {
+    html body .essai { padding: 18px 16px; margin-top: 16px; margin-bottom: 16px; gap: 12px; }
+    html body .essai h3 { margin-bottom: 6px; }
+    html body .essai p { font-size: .8rem; line-height: 1.45; margin: 0; }
+    html body .essai .essai-btns a { min-height: 44px; padding: 10px 8px; }
+  }
+  /* ordinateur : le bouton prend la hauteur des deux lignes de texte */
+  @media (min-width: 901px) {
+    html body .essai { align-items: flex-end; }
+    html body .essai p { line-height: 1.5; }
+    html body .essai .essai-btns a { height: 2.7rem; min-height: 0; padding-top: 0; padding-bottom: 0; }
+  }
+  @media (max-width: 900px) { html body .essai p { font-size: min(2.75vw, .8rem); } }
+  /* bouton d'essai en rouge, comme partout sur le site */
+  html body .essai .essai-btns .btn-blanc { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+  html body .essai .essai-btns .btn-blanc:hover { filter: brightness(1.12); }
+</style>
+<style id="chevrons">
+  /* un seul style de flèche : le chevron, sur toutes les cases avec un lien */
+  .chv { display: inline-block; width: .5em; height: .5em; flex: 0 0 auto; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); pointer-events: none; font-size: 14px; }
+  html body a:has(> .chv:not(.chv-i)) { position: relative; padding-left: 30px !important; padding-right: 30px !important; }
+  html body a > .chv:not(.chv-i) { position: absolute; right: 14px; top: 50%; margin-top: -.25em; }
+  .chv-i { margin-left: 7px; margin-right: 3px; vertical-align: 1px; }
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 8px !important; padding-right: 22px !important; }
+    html body .hero-actions a > .chv { right: 9px; }
+    html body .hero-actions a:has(> .chv) { white-space: normal; letter-spacing: .03em !important; line-height: 1.3; }
+    html body a:has(> .chv:not(.chv-i)) { white-space: normal; }
+  }
+  /* haut de page sur mobile : boutons étroits, le chevron suit le texte */
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 6px !important; padding-right: 6px !important; }
+    html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
+  }
+</style>
+<style>
+  /* lexique : image de haut de page propre */
+  body section.page-hero { background: #0b1522 url('photo-lexique.webp') 70% center / cover no-repeat; }
+  body section.page-hero::before { background: linear-gradient(90deg, rgba(8,16,40,.6) 0%, rgba(8,16,40,.25) 45%, rgba(8,16,40,0) 65%); }
+  @media(max-width:900px){
+    body section.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 228px, #0e1e54 254px), url('photo-lexique.webp') 100% 74px / auto 180px no-repeat, #0e1e54; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo-vdst.webp" alt="Logo VDST Port-Marly">
+    <div class="nav-logo-text">
+      <strong>VDST Port-Marly</strong>
+      <span>Vovinam Việt Võ Đạo</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li class="dd"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
+        <li><a href="grades-enfants.html" onclick="this.blur()">Programme enfants</a></li>
+        <li><a href="grades.html" onclick="this.blur()">Programme adultes</a></li>
+        <li><a href="lexique.html" onclick="this.blur()">Lexique</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#public">Le club</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="index.html#public" onclick="this.blur()">Horaires et tarifs</a></li>
+        <li><a href="professeur.html" onclick="this.blur()">Notre professeur</a></li>
+        <li><a href="index.html#contact" onclick="this.blur()">Contact et accès</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="actualites.html">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="actualites.html" onclick="this.blur()">Actualités</a></li>
+        <li><a href="index.html#galerie" onclick="this.blur()">Galerie</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#calendrier">Calendrier</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="index.html#cal-ffk" onclick="this.blur()">Fédération française de karaté – AMV</a></li>
+        <li><a href="index.html#cal-idf" onclick="this.blur()">Ligue Île-de-France</a></li>
+        <li><a href="index.html#cal-yvelines" onclick="this.blur()">Comité des Yvelines</a></li>
+        <li><a href="index.html#cal-chl" onclick="this.blur()">CHL France</a></li>
+      </ul></div>
+    </li>
+    <li><a href="index.html#contact" class="nav-cta">Essai gratuit</a></li>
+    <li style="display:flex;gap:10px;align-items:center;">
+      <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" style="color:var(--texte-mid);transition:color .2s;" title="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" style="color:var(--texte-mid);transition:color .2s;" title="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </li>
+  </ul>
+  <button class="burger-btn" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+  <ul>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie">Philosophie</a></li>
+        <li><a href="grades-enfants.html">Programme enfants</a></li>
+        <li><a href="grades.html">Programme adultes</a></li>
+        <li><a href="lexique.html">Lexique</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#public">Le club</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="index.html#public">Horaires et tarifs</a></li>
+        <li><a href="professeur.html">Notre professeur</a></li>
+        <li><a href="index.html#contact">Contact et accès</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="actualites.html">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="actualites.html">Actualités</a></li>
+        <li><a href="index.html#galerie">Galerie</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#calendrier">Calendrier</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="index.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+        <li><a href="index.html#cal-idf">Ligue Île-de-France</a></li>
+        <li><a href="index.html#cal-yvelines">Comité des Yvelines</a></li>
+        <li><a href="index.html#cal-chl">CHL France</a></li>
+      </ul>
+    </li>
+    <li><a href="index.html#contact" class="nm-cta">Essai gratuit</a></li>
+    <li><a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="nm-membre">Devenir membre</a></li>
+  </ul>
+  <div class="nm-socials">
+    <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" title="Facebook">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" title="Instagram">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="page-hero-eyebrow">Vovinam Việt Võ Đạo</div>
+    <h1>Le <em>Lexique</em></h1>
+    <p class="page-hero-sub">Le vocabulaire vietnamien pour apprendre et pratiquer le Vovinam : nombres, directions, commandements, techniques et bien plus.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a><span class="sep">›</span>
+      <span class="current">Lexique</span>
+    </div>
+  </div>
+</section>
+
+<main class="main">
+  <div class="lx-outils">
+    <input type="search" id="lx-q" placeholder="Chercher un mot" aria-label="Chercher un mot">
+    <button type="button" id="lx-av" aria-pressed="false">À valider seulement</button>
+  </div>
+  <p class="lx-compte" id="lx-compte"></p>
+  <p class="lx-legende"><span><i class="lx-pt vert"></i>Tout validé</span><span><i class="lx-pt orange"></i>Au moins la moitié</span><span><i class="lx-pt rouge"></i>Moins de la moitié</span></p>
+  <div class="lx-grille"><div class="lx-col"><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Nombres</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Một</span><span class="lx-fr">un</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hai</span><span class="lx-fr">deux</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Ba</span><span class="lx-fr">trois</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bốn</span><span class="lx-fr">quatre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Năm</span><span class="lx-fr">cinq</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Sáu</span><span class="lx-fr">six</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bảy</span><span class="lx-fr">sept</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tám</span><span class="lx-fr">huit</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Chín</span><span class="lx-fr">neuf</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Mười</span><span class="lx-fr">dix</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Mười một</span><span class="lx-fr">onze (ici, 1 reste « một »)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Mười lăm</span><span class="lx-fr">quinze (5 devient « lăm », car « mười năm » veut dire dix ans)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hai mươi</span><span class="lx-fr">vingt (« mười » devient « mươi »)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hai mươi mốt</span><span class="lx-fr">vingt et un (à partir de 21, 1 devient « mốt »)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hai mươi bốn</span><span class="lx-fr">vingt-quatre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hai mươi lăm</span><span class="lx-fr">vingt-cinq (5 devient « lăm »)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Một trăm</span><span class="lx-fr">cent</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Một trăm linh năm</span><span class="lx-fr">cent cinq (« linh » au nord, « lẻ » au sud, quand il n’y a pas de dizaine)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Một nghìn</span><span class="lx-fr">mille (« một ngàn » au sud)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ nhất</span><span class="lx-fr">premier</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ tư</span><span class="lx-fr">quatrième</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Jours de la semaine</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ hai</span><span class="lx-fr">lundi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ ba</span><span class="lx-fr">mardi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ tư</span><span class="lx-fr">mercredi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ năm</span><span class="lx-fr">jeudi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ sáu</span><span class="lx-fr">vendredi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thứ bảy</span><span class="lx-fr">samedi</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Chủ nhật</span><span class="lx-fr">dimanche</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Mois</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng một</span><span class="lx-fr">janvier</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng hai</span><span class="lx-fr">février</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng ba</span><span class="lx-fr">mars</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng tư</span><span class="lx-fr">avril</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng năm</span><span class="lx-fr">mai</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng sáu</span><span class="lx-fr">juin</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng bảy</span><span class="lx-fr">juillet</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng tám</span><span class="lx-fr">août</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng chín</span><span class="lx-fr">septembre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng mười</span><span class="lx-fr">octobre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng mười một</span><span class="lx-fr">novembre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng mười hai</span><span class="lx-fr">décembre</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng giêng</span><span class="lx-fr">1er mois (calendrier lunaire)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tháng chạp</span><span class="lx-fr">12e mois (calendrier lunaire)</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 7" title="0 mots validés sur 7"></span><span class="lx-nom">Saisons</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa</span><span class="lx-fr">saison</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa xuân</span><span class="lx-fr">printemps</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa hè</span><span class="lx-fr">été</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa thu</span><span class="lx-fr">automne</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa đông</span><span class="lx-fr">hiver</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa mưa</span><span class="lx-fr">saison des pluies (sud du Vietnam)</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mùa khô</span><span class="lx-fr">saison sèche (sud du Vietnam)</span><span class="lx-st av">À valider</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 16" title="0 mots validés sur 16"></span><span class="lx-nom">Le temps et le calendrier</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Ngày</span><span class="lx-fr">jour</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tuần</span><span class="lx-fr">semaine</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tháng</span><span class="lx-fr">mois</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Năm</span><span class="lx-fr">année (même mot que « cinq »)</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hôm qua</span><span class="lx-fr">hier</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hôm nay</span><span class="lx-fr">aujourd’hui</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Ngày mai</span><span class="lx-fr">demain</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Buổi sáng</span><span class="lx-fr">le matin</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Buổi trưa</span><span class="lx-fr">le midi</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Buổi chiều</span><span class="lx-fr">l’après-midi</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Buổi tối</span><span class="lx-fr">le soir</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đêm</span><span class="lx-fr">la nuit</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Giờ</span><span class="lx-fr">heure</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Phút</span><span class="lx-fr">minute</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tết</span><span class="lx-fr">Nouvel An vietnamien</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Lễ giỗ Tổ</span><span class="lx-fr">commémoration du fondateur</span><span class="lx-st av">À valider</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Directions</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trái</span><span class="lx-fr">gauche</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Phải</span><span class="lx-fr">droite</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trước</span><span class="lx-fr">devant</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Sau</span><span class="lx-fr">derrière</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trên</span><span class="lx-fr">au-dessus, haut</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Dưới</span><span class="lx-fr">en dessous, bas</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tiến</span><span class="lx-fr">avancer</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Lùi</span><span class="lx-fr">reculer</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Quay</span><span class="lx-fr">tourner, pivoter</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Commandements</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Nghiêm</span><span class="lx-fr">préparez-vous (droit, les bras le long du corps)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Nghiêm lễ</span><span class="lx-fr">préparez-vous à saluer (la main sur le cœur)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Lễ</span><span class="lx-fr">saluez (on se penche en avant)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Nghỉ</span><span class="lx-fr">repos (pieds à la largeur des épaules, mains dans le dos)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Chuẩn bị</span><span class="lx-fr">en garde (préparez-vous, avant un combat ou un exercice)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bắt đầu</span><span class="lx-fr">commencez (un exercice ou un enchaînement)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đấu</span><span class="lx-fr">combattez (début du combat)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thôi</span><span class="lx-fr">arrêtez (stop)</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Salutations et politesse</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Xin chào</span><span class="lx-fr">bonjour</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tạm biệt</span><span class="lx-fr">au revoir</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Cảm ơn</span><span class="lx-fr">merci</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Xin lỗi</span><span class="lx-fr">pardon</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Vâng</span><span class="lx-fr">oui</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Không</span><span class="lx-fr">non</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="2 mots validés sur 10" title="2 mots validés sur 10"></span><span class="lx-nom">Au dojo</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ đường</span><span class="lx-fr">salle d’entraînement</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ phục</span><span class="lx-fr">tenue d’entraînement</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đai</span><span class="lx-fr">ceinture</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thầy</span><span class="lx-fr">maître, professeur (homme)</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cô</span><span class="lx-fr">professeure (femme)</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ sư</span><span class="lx-fr">maître d’art martial</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Môn sinh</span><span class="lx-fr">pratiquant, élève</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Bài quyền</span><span class="lx-fr">enchaînement codifié</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Biết thắt đai</span><span class="lx-fr">savoir nouer la ceinture</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Biết Nghiêm lễ</span><span class="lx-fr">savoir saluer</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 10" title="0 mots validés sur 10"></span><span class="lx-nom">Le corps</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đầu</span><span class="lx-fr">tête</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mặt</span><span class="lx-fr">visage</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cổ</span><span class="lx-fr">cou</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Vai</span><span class="lx-fr">épaule</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tay</span><span class="lx-fr">bras, main</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chỏ</span><span class="lx-fr">coude</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Bụng</span><span class="lx-fr">ventre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Lưng</span><span class="lx-fr">dos</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chân</span><span class="lx-fr">jambe, pied</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Gối</span><span class="lx-fr">genou</span><span class="lx-st av">À valider</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Couleurs</span></button></h2><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Xanh</span><span class="lx-fr">bleu (ou vert)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đen</span><span class="lx-fr">noir</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Vàng</span><span class="lx-fr">jaune</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đỏ</span><span class="lx-fr">rouge</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trắng</span><span class="lx-fr">blanc</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 15" title="0 mots validés sur 15"></span><span class="lx-nom">Armes</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Kiếm</span><span class="lx-fr">épée</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Dao</span><span class="lx-fr">couteau</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Côn</span><span class="lx-fr">bâton</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Mã tấu</span><span class="lx-fr">sabre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đoản côn</span><span class="lx-fr">bâton court</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tay thước</span><span class="lx-fr">bâton court plat</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Dao găm</span><span class="lx-fr">poignard</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đao</span><span class="lx-fr">sabre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đại đao</span><span class="lx-fr">grand sabre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thương</span><span class="lx-fr">lance</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song kiếm</span><span class="lx-fr">double épée</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Búa rìu</span><span class="lx-fr">marteau et hache</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Phiến</span><span class="lx-fr">éventail</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Súng trường</span><span class="lx-fr">fusil</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Súng ngắn</span><span class="lx-fr">pistolet</span><span class="lx-st av">À valider</span></div></section></div><div class="lx-col"><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 21" title="0 mots validés sur 21"></span><span class="lx-nom">Grades et titres</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Lam Đai</span><span class="lx-fr">ceinture bleue</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hoàng Đai</span><span class="lx-fr">ceinture jaune</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hồng Đai</span><span class="lx-fr">ceinture rouge</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Bạch Đai</span><span class="lx-fr">ceinture blanche</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Huyền Đai</span><span class="lx-fr">ceinture noire</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chuẩn</span><span class="lx-fr">préparatoire</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thượng</span><span class="lx-fr">supérieur</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cấp</span><span class="lx-fr">degré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đẳng</span><span class="lx-fr">dan</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đệ Nhất Cấp</span><span class="lx-fr">1er degré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đệ Nhị Cấp</span><span class="lx-fr">2e degré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đệ Tam Cấp</span><span class="lx-fr">3e degré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Vạch</span><span class="lx-fr">barrette</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Viền</span><span class="lx-fr">liseré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Trình độ</span><span class="lx-fr">niveau</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ Sinh</span><span class="lx-fr">élève</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hướng Dẫn Viên</span><span class="lx-fr">moniteur</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Huấn Luyện Viên</span><span class="lx-fr">instructeur</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chưởng Môn</span><span class="lx-fr">maître patriarche, chef de l’école</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chánh Chưởng Quản</span><span class="lx-fr">premier responsable de l’école</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hội Đồng Võ Sư</span><span class="lx-fr">conseil des maîtres</span><span class="lx-st av">À valider</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="2 mots validés sur 23" title="2 mots validés sur 23"></span><span class="lx-nom">Enchaînements et combat</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Quyền</span><span class="lx-fr">enchaînement de combat codifié</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đơn Luyện</span><span class="lx-fr">enchaînement seul</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song Luyện</span><span class="lx-fr">enchaînement à deux</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đối Luyện</span><span class="lx-fr">travail codifié avec partenaire</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Liên Hoàn Đối Luyện</span><span class="lx-fr">attaques et défenses enchaînées</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đối kháng</span><span class="lx-fr">combat</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chiến lược</span><span class="lx-fr">enchaînement tactique</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Phản đòn</span><span class="lx-fr">contre-attaque</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Khóa gỡ</span><span class="lx-fr">clés et dégagements</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tự Vệ</span><span class="lx-fr">self-défense</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Nhập Môn Quyền</span><span class="lx-fr">quyền d’initiation</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Khởi Quyền</span><span class="lx-fr">quyền de départ</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Long Hổ Quyền</span><span class="lx-fr">quyền du dragon et du tigre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tứ Trụ Quyền</span><span class="lx-fr">quyền des quatre piliers</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Ngũ Môn Quyền</span><span class="lx-fr">quyền des cinq portes</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Viên Phương Quyền</span><span class="lx-fr">quyền du rond et du carré</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thập Thế Bát Thức Quyền</span><span class="lx-fr">quyền des dix postures et huit formes</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Lão Mai Quyền</span><span class="lx-fr">quyền du vieux prunier</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hạc Quyền</span><span class="lx-fr">quyền de la grue</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Xà Quyền</span><span class="lx-fr">quyền du serpent</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Nhu Khí Công Quyền</span><span class="lx-fr">quyền de travail du souffle</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Thập Tự Quyền</span><span class="lx-fr">forme de la croix</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Quyền Tấn</span><span class="lx-fr">enchaînement seul des principales positions</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="5 mots validés sur 16" title="5 mots validés sur 16"></span><span class="lx-nom">Mots des programmes</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Bài</span><span class="lx-fr">enchaînement, leçon</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Bộ</span><span class="lx-fr">série</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Phần</span><span class="lx-fr">partie</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thế</span><span class="lx-fr">technique, posture</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đòn</span><span class="lx-fr">coup, technique</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bộ pháp</span><span class="lx-fr">série de mouvements</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thủ pháp</span><span class="lx-fr">techniques de mains</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cước pháp</span><span class="lx-fr">techniques de pieds</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Phân thế</span><span class="lx-fr">application des techniques</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Ôn phần cũ</span><span class="lx-fr">révision</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chương Trình Huấn Luyện</span><span class="lx-fr">programme d’entraînement</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đoạt</span><span class="lx-fr">désarmer</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">NMQ</span><span class="lx-fr">abréviation de Nhập Môn Quyền</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">N1, N2, N3</span><span class="lx-fr">abréviations de niveau 1, 2 et 3</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">DL</span><span class="lx-fr">abréviation de Đối Luyện (la partie d’une personne dans un exercice à deux)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Nội dung tập luyện</span><span class="lx-fr">Pratiques et exercices</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="0 mots validés sur 8" title="0 mots validés sur 8"></span><span class="lx-nom">Esprit et traditions</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ Đạo</span><span class="lx-fr">la voie martiale</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Việt Võ Đạo</span><span class="lx-fr">la voie martiale vietnamienne</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Võ cổ truyền</span><span class="lx-fr">arts martiaux traditionnels</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Âm Dương</span><span class="lx-fr">yin et yang</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cách mạng tâm thân</span><span class="lx-fr">révolution du cœur et du corps</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Điều tâm niệm</span><span class="lx-fr">préceptes</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tổ Đường</span><span class="lx-fr">maison du fondateur</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Khí công</span><span class="lx-fr">travail du souffle</span><span class="lx-st av">À valider</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt vert" role="img" aria-label="Tout est validé" title="Tout est validé"></span><span class="lx-nom">Parties du programme</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Đòn Căn Bản</span><span class="lx-fr">Mouvements de base</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Lý Thuyết</span><span class="lx-fr">Théorie</span><span class="lx-st pdf">Programme VDST</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt orange" role="img" aria-label="11 mots validés sur 18" title="11 mots validés sur 18"></span><span class="lx-nom">Positions</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">4 lối đứng tấn</span><span class="lx-fr">4 positions</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Lập tấn</span><span class="lx-fr">debout</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trung bình tấn</span><span class="lx-fr">moyenne</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đinh tấn</span><span class="lx-fr">du clou</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Trảo mã tấn</span><span class="lx-fr">patte de cheval</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">2 lối đứng tấn</span><span class="lx-fr">2 positions</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Lập tấn thấp</span><span class="lx-fr">debout, genoux légèrement fléchis</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Tam giác tấn</span><span class="lx-fr">position du triangle</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Hồi tấn</span><span class="lx-fr">position de retournement (permet de se retourner facilement)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Quỳ tấn</span><span class="lx-fr">à genoux (on pose le genou au sol)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Cung tiền tấn</span><span class="lx-fr">arc avant</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tọa tấn</span><span class="lx-fr">assise</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Độc cước tấn</span><span class="lx-fr">sur une jambe</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Tẩu mã tấn</span><span class="lx-fr">cheval au galop</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hổ tấn</span><span class="lx-fr">du tigre</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Hạc tấn</span><span class="lx-fr">de la grue</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Xà tấn</span><span class="lx-fr">du serpent</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bát cước tấn</span><span class="lx-fr">position du huit</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="7 mots validés sur 15" title="7 mots validés sur 15"></span><span class="lx-nom">Coups de poing</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">4 lối đấm</span><span class="lx-fr">4 coups de poing</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đấm thẳng</span><span class="lx-fr">direct</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đấm móc</span><span class="lx-fr">crochet</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đấm lao</span><span class="lx-fr">javelot</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đấm múc</span><span class="lx-fr">montant</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đấm thấp</span><span class="lx-fr">coup de poing bas</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đấm búa</span><span class="lx-fr">coup de poing marteau</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đấm tốc</span><span class="lx-fr">coup de poing remontant</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đấm tự do</span><span class="lx-fr">coups de poing libres</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song đấm thẳng</span><span class="lx-fr">double direct</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song đấm móc</span><span class="lx-fr">double crochet</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song đấm múc</span><span class="lx-fr">double montant</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Xỉa</span><span class="lx-fr">pique de la main</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Bật ngược</span><span class="lx-fr">coup de poing en revers vers l’avant</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Phạt ngang</span><span class="lx-fr">revers de côté, en marteau (avec l’extérieur du poing)</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt orange" role="img" aria-label="8 mots validés sur 13" title="8 mots validés sur 13"></span><span class="lx-nom">Coups de pied</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">4 lối đá</span><span class="lx-fr">4 coups de pied</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đá thẳng</span><span class="lx-fr">direct</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đá cạnh</span><span class="lx-fr">tranchant du pied</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đá tạt</span><span class="lx-fr">circulaire</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đạp ngang</span><span class="lx-fr">latéral</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đạp thẳng</span><span class="lx-fr">direct poussé (dessous du pied, surtout le talon)</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đạp hậu</span><span class="lx-fr">poussé arrière</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đá móc</span><span class="lx-fr">coup de pied crocheté</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đá song phi</span><span class="lx-fr">double coup de pied sauté</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đòn chân</span><span class="lx-fr">ciseaux (technique de jambes)</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đá hất</span><span class="lx-fr">coup de pied jambe tendue, levée puis redescendue</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đá vòng</span><span class="lx-fr">coup de pied circulaire tombant</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Đạp ngang lai</span><span class="lx-fr">coup de pied latéral retourné</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt orange" role="img" aria-label="5 mots validés sur 8" title="5 mots validés sur 8"></span><span class="lx-nom">Tranchants et blocages</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">4 lối chém cạnh tay</span><span class="lx-fr">4 tranchants de main</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Chém cạnh tay số từ 1 đến 4</span><span class="lx-fr">tranchants de main n° 1 à 4</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">1 lối song chém cạnh tay</span><span class="lx-fr">1 double tranchant de main</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Song chém số 4</span><span class="lx-fr">double tranchant n° 4</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">4 lối gạt cạnh tay</span><span class="lx-fr">4 blocages de mains</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Gạt cạnh tay số từ 1 đến 4</span><span class="lx-fr">blocages n° 1 à 4</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">2 lối song chém cạnh tay</span><span class="lx-fr">2 doubles tranchants de main</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Chém triệt</span><span class="lx-fr">tranchant de main avec fauchage de la jambe</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt orange" role="img" aria-label="5 mots validés sur 7" title="5 mots validés sur 7"></span><span class="lx-nom">Coudes, genoux et esquives</span></button></h2><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">2 lối đánh chỏ</span><span class="lx-fr">2 coups de coude</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đánh chỏ số 1 và 2</span><span class="lx-fr">coups de coude n° 1 et 2</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">1 lối đánh gối</span><span class="lx-fr">1 coup de genou</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Đánh gối số 1</span><span class="lx-fr">coup de genou n° 1</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">1 lối né đầu</span><span class="lx-fr">1 esquive de tête</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Né xoay đầu</span><span class="lx-fr">esquive de tête rotative</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Né lùi đầu</span><span class="lx-fr">esquive de la tête en arrière</span><span class="lx-st ok">Validé</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt orange" role="img" aria-label="5 mots validés sur 6" title="5 mots validés sur 6"></span><span class="lx-nom">Chutes et roulades</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">2 lối ngã và lộn</span><span class="lx-fr">2 chutes et roulades</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Té ngửa</span><span class="lx-fr">chute arrière</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Té ngang</span><span class="lx-fr">chute latérale</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Ngã sấp</span><span class="lx-fr">chute avant</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Lộn vai trước</span><span class="lx-fr">roulade avant</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Lộn vai sau</span><span class="lx-fr">roulade arrière</span><span class="lx-st pdf">Programme VDST</span></div></section><section class="lx-cat plie"><h2><button type="button" aria-expanded="false"><span class="lx-pt rouge" role="img" aria-label="3 mots validés sur 7" title="3 mots validés sur 7"></span><span class="lx-nom">Lutte</span></button></h2><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">2 đòn vật</span><span class="lx-fr">2 mouvements de lutte</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Quét ngoài</span><span class="lx-fr">balayage extérieur</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="programme"><span class="lx-vi" lang="vi">Triệt ngoài</span><span class="lx-fr">fauchage extérieur</span><span class="lx-st pdf">Programme VDST</span></div><div class="lx-mot" data-st="valide"><span class="lx-vi" lang="vi">Chém quét</span><span class="lx-fr">tranchant de main et balayage</span><span class="lx-st ok">Validé</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Quật ngã bằng hông</span><span class="lx-fr">projection de hanche</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Vật</span><span class="lx-fr">lutte</span><span class="lx-st av">À valider</span></div><div class="lx-mot" data-st="a-valider"><span class="lx-vi" lang="vi">Thế vật</span><span class="lx-fr">technique de lutte</span><span class="lx-st av">À valider</span></div></section></div></div>
+</main>
+
+<div class="essai">
+  <div><h3>Séance d'essai gratuite <br class="essai-br">valable toute la saison</h3><p>N'attendez pas la rentrée : venez tester sans engagement.<br>Tenue souple de sport et une bouteille d'eau suffisent, <br class="essai-br">aucun équipement requis.</p></div>
+  <div class="essai-btns">
+    <a href="index.html#contact" class="btn-blanc">Réserver mon essai gratuit<i class="chv" aria-hidden="true"></i></a>
+    <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre<i class="chv" aria-hidden="true"></i></a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-id">
+      <a href="index.html" class="ft-brand"><img src="logo-vdst.webp" alt="Logo" loading="lazy" decoding="async"><div><strong>VDST Port-Marly</strong><span>Vovinam Việt Võ Đạo</span></div></a>
+      <div class="ft-social">
+        <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.youtube.com/@vovinamportmarly" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#1B3A8C"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-nav">
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+          <li><a href="index.html#philosophie">Philosophie</a></li>
+          <li><a href="grades-enfants.html">Programme enfants</a></li>
+          <li><a href="grades.html">Programme adultes</a></li>
+          <li><a href="lexique.html">Lexique</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#public">Le club</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="index.html#public">Horaires et tarifs</a></li>
+          <li><a href="professeur.html">Notre professeur</a></li>
+          <li><a href="index.html#contact">Contact et accès</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="actualites.html">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="index.html#galerie">Galerie</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#calendrier">Calendrier</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="index.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+          <li><a href="index.html#cal-idf">Ligue Île-de-France</a></li>
+          <li><a href="index.html#cal-yvelines">Comité des Yvelines</a></li>
+          <li><a href="index.html#cal-chl">CHL France</a></li>
+        </ul>
+      </div>
+      <div class="ft-col ft-utiles">
+        <div class="ft-titre"><strong>Liens utiles</strong></div>
+        <ul>
+          <li><a href="https://www.vdst.fr">VDST France</a></li>
+          <li><a href="https://www.vovinam-france.org">CHL France</a></li>
+          <li><a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+      <a href="index.html#contact">Réserver mon essai gratuit</a>
+    </div>
+    <div class="ft-actions">
+      <a href="index.html#contact" class="ft-essai">Réserver mon essai gratuit</a>
+      <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="ft-cta">Devenir membre</a>
+    </div>
+  </div>
+  <div class="ft-infos">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+Sportif+d%27Artagnan%2C+78560+Le+Port-Marly" target="_blank" rel="noopener">📍 Complexe Sportif d'Artagnan, Le Port-Marly</a>
+    <a href="tel:+33661576884">📞 06 61 57 68 84</a>
+    <a href="mailto:contact@vovinamportmarly.fr">✉️ contact@vovinamportmarly.fr</a>
+  </div>
+  <div class="ft-bottom">
+    <p class="ft-copy">© 2026 VDST Port-Marly — vovinamportmarly.fr</p>
+    <div class="ft-legal">
+      <a href="https://www.vdst.fr">VDST France</a>
+      <a href="https://www.vovinam-france.org">CHL France</a>
+      <a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<!-- BARRE D'ACTIONS MOBILE -->
+<div class="mbar">
+  <a href="tel:+33661576884" class="mbar-call" aria-label="Appeler le club"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="index.html#contact" class="mbar-cta">Essai gratuit</a>
+</div>
+
+<script>
+const cards = document.querySelectorAll('.grade-card');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.animationDelay = (i * 0.07) + 's';
+      entry.target.style.opacity = '1';
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.05 });
+
+cards.forEach(card => {
+  card.style.opacity = '0';
+  observer.observe(card);
+});
+
+  // BURGER MENU
+(function() {
+  const btn = document.getElementById('burger-btn');
+  const panel = document.getElementById('nav-mobile');
+
+  function closeMenu() {
+    btn.classList.remove('open');
+    panel.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+    panel.setAttribute('aria-hidden', 'true');
+  }
+
+  function openMenu() {
+    btn.classList.add('open');
+    panel.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+    panel.setAttribute('aria-hidden', 'false');
+  }
+
+  btn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    panel.classList.contains('open') ? closeMenu() : openMenu();
+  });
+  panel.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', closeMenu); });
+  document.addEventListener('click', function(e) {
+    if (!panel.contains(e.target) && !btn.contains(e.target)) closeMenu();
+  });
+  window.addEventListener('scroll', function() {
+    if (panel.classList.contains('open')) closeMenu();
+  }, { passive: true });
+})();
+
+
+  window.addEventListener('scroll', () => {
+  if (window.innerWidth > 1250) {
+    document.querySelector('nav').style.padding = window.scrollY > 60 ? '10px 60px' : '14px 60px';
+  }
+});
+
+
+// NAVIGATION ENTRE GROUPES : lien actif selon la section visible
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.gnav a'));
+  var groups=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function maj(){
+    var y=window.scrollY+170, cur=0;
+    groups.forEach(function(g,i){ if(g && g.offsetTop<=y) cur=i; });
+    if(window.scrollY<200) cur=-1;
+    links.forEach(function(a,i){ a.classList.toggle('active',i===cur); });
+    if(cur>=0){ var a=links[cur], box=a.parentNode; var l=a.offsetLeft-box.clientWidth/2+a.clientWidth/2; if(box.scrollWidth>box.clientWidth) box.scrollLeft=l; }
+  }
+  window.addEventListener('scroll',maj,{passive:true}); maj();
+})();
+
+// « Tout déplier / Tout replier » pour chaque groupe
+document.querySelectorAll('.gc-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var cards=b.closest('.grade-group').querySelectorAll('details.grade-card');
+    var open=b.getAttribute('aria-expanded')!=='true';
+    cards.forEach(function(c){ c.open=open; });
+    b.setAttribute('aria-expanded',open); b.textContent=open?b.dataset.close:b.dataset.open;
+  });
+});
+</script>
+
+<script>
+(function(){
+  var q=document.getElementById('lx-q'),av=document.getElementById('lx-av'),n=document.getElementById('lx-compte');
+  function net(t){return t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[đĐ]/g,'d').toLowerCase();}
+  function filtre(){
+    var v=net(q.value.trim()),seul=av.getAttribute('aria-pressed')==='true',total=0;
+    document.querySelectorAll('.lx-cat').forEach(function(c){
+      var vus=0;
+      c.querySelectorAll('.lx-mot').forEach(function(m){
+        var ok=(!v||net(m.querySelector('.lx-vi').textContent+' '+m.querySelector('.lx-fr').textContent).indexOf(v)>-1)&&(!seul||m.dataset.st==='a-valider');
+        m.hidden=!ok; if(ok) vus++;
+      });
+      c.hidden=!vus; total+=vus;
+      var ouvert=!!v||seul||c.dataset.ouvert==='1';
+      c.classList.toggle('plie',!ouvert);
+      c.querySelector('h2 button').setAttribute('aria-expanded',ouvert);
+    });
+    n.textContent=total+(total>1?' termes':' terme');
+  }
+  document.querySelectorAll('.lx-cat h2 button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.closest('.lx-cat'),plie=c.classList.toggle('plie');
+      c.dataset.ouvert=plie?'':'1';
+      b.setAttribute('aria-expanded',!plie);
+    });
+  });
+  q.addEventListener('input',filtre);
+  av.addEventListener('click',function(){av.setAttribute('aria-pressed',av.getAttribute('aria-pressed')!=='true');filtre();});
+  filtre();
+})();
+</script>
+</body>
+</html>
