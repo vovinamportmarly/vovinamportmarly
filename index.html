@@ -808,6 +808,40 @@
     html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
   }
 </style>
+<style id="cartes-accueil">
+  #facettes a.facet{position:relative;text-decoration:none;color:#fff;}
+  #facettes a.facet > .chv{top:auto;bottom:16px;right:16px;margin:0;color:#fff;filter:drop-shadow(0 0 3px rgba(14,30,84,.9));}
+  #facettes .facet{display:flex;flex-direction:column;min-height:0;background-repeat:no-repeat!important;}
+  #facettes .facet p{margin:0;max-width:100%!important;}
+  @media (min-width:901px){
+    .fc-br{display:none!important;}
+    #facettes .facet{height:230px;padding:20px 22px!important;justify-content:flex-end!important;}
+    #facettes .facet h3{margin:0 0 6px!important;}
+    #facettes .facet-photo:not(.facet-photo-2):not(.facet-photo-3){background-image:linear-gradient(0deg,rgba(14,30,84,.94) 0%,rgba(14,30,84,.6) 34%,rgba(14,30,84,0) 70%),url('photo-self-defense-femme.webp');background-size:cover,cover;background-position:center,50% 20%!important;}
+    #facettes .facet.facet-photo-2{background-image:linear-gradient(0deg,rgba(14,30,84,.94) 0%,rgba(14,30,84,.6) 34%,rgba(14,30,84,0) 70%),url('photo-techniques-martiales.webp');background-size:cover,auto 150%;background-position:center,38% 63%!important;}
+    #facettes .facet.facet-photo-3{background-image:linear-gradient(0deg,rgba(14,30,84,.94) 0%,rgba(14,30,84,.6) 34%,rgba(14,30,84,0) 70%),url('photo-sport-combat.webp');background-size:cover,auto 128%;background-position:center,52% 80%!important;}
+  }
+  @media (max-width:900px){
+    #facettes .facet-grid{display:flex;flex-direction:column;gap:10px!important;}
+    #facettes .facet{height:106px;padding:12px 16px!important;justify-content:flex-start;align-items:flex-start;text-align:left!important;}
+    #facettes .facet h3{margin:0 0 3px;font-size:1.1rem!important;}
+    #facettes .facet p{font-size:.82rem;line-height:1.35!important;}
+    #facettes .facet-photo:not(.facet-photo-2):not(.facet-photo-3){height:106px;background-image:linear-gradient(90deg,rgb(14,30,84) 0,rgb(14,30,84) calc(100% - 212px),rgba(14,30,84,.8) calc(100% - 212px + 40px),rgba(14,30,84,.42) calc(100% - 212px + 85px),rgba(14,30,84,.12) calc(100% - 212px + 130px),rgba(14,30,84,0) calc(100% - 212px + 170px)),url('photo-self-defense-femme.webp');background-size:cover,auto 160px;background-position:center,100% 15%!important;}
+    #facettes .facet.facet-photo-2{background-image:linear-gradient(90deg,rgb(14,30,84) 0,rgb(14,30,84) calc(100% - 184px),rgba(14,30,84,.8) calc(100% - 184px + 40px),rgba(14,30,84,.42) calc(100% - 184px + 85px),rgba(14,30,84,.12) calc(100% - 184px + 130px),rgba(14,30,84,0) calc(100% - 184px + 170px)),url('photo-techniques-martiales.webp');background-size:cover,auto 160px;background-position:center,calc(100% + 55px) 30%!important;}
+    #facettes .facet.facet-photo-3{background-image:linear-gradient(90deg,rgb(14,30,84) 0,rgb(14,30,84) calc(100% - 194px),rgba(14,30,84,.8) calc(100% - 194px + 40px),rgba(14,30,84,.42) calc(100% - 194px + 85px),rgba(14,30,84,.12) calc(100% - 194px + 130px),rgba(14,30,84,0) calc(100% - 194px + 170px)),url('photo-sport-combat.webp');background-size:cover,auto 160px;background-position:center,calc(100% + 45px) 35%!important;}
+  }
+</style>
+<style id="accueil-mobile">
+  .saison-pastille { display:none; }
+  @media (max-width:900px){
+    .saison-pastille { display:inline-block; align-self:flex-start; width:max-content; margin:0 0 10px; padding:3px 12px; border:1px solid #F5C518; border-radius:30px; color:#F5C518; font-size:.72rem; font-weight:700; letter-spacing:.04em; }
+    html body .hero .hero-stats { display:none!important; }
+    html body section.hero, html body section.hero .hero-left { height:auto!important; min-height:0!important; }
+    html body section.hero .hero-checks { margin-bottom:0!important; }
+    html body #facettes .sec-title { display:none!important; }
+    html body #facettes .facet-grid { margin-top:14px!important; }
+  }
+</style>
 </head>
 <body>
 
@@ -821,7 +855,7 @@
     </div>
   </a>
   <ul class="nav-links">
-    <li class="dd"><a href="#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="techniques.html">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
         <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
         <li><a href="#philosophie" onclick="this.blur()">Philosophie</a></li>
@@ -870,7 +904,7 @@
 <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
   <ul>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="techniques.html">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
         <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
         <li><a href="#philosophie">Philosophie</a></li>
@@ -957,6 +991,7 @@
 </style>
 <section class="hero" id="accueil">
   <div class="hero-left">
+    <p class="saison-pastille anim">Saison 2026-2027</p>
     <p class="hero-eyebrow anim">Association sportive Loi 1901</p>
     <h1 class="anim"><span class="h1-top">LE VOVINAM – VIỆT VÕ ĐẠO</span><em>À PORT-MARLY</em></h1>
     <p class="hero-desc anim"><strong class="hero-hook">Un art martial vietnamien complet&nbsp;!</strong><span class="hero-l1">Pratiqué dans plus de 70&nbsp;pays,</span><strong class="hero-hook">et maintenant près de chez vous,<br class="br-mobile"> dans les Yvelines.</strong><br>Apprenez à vous défendre, canalisez votre énergie, progressez à votre rythme.<span class="hero-suite" id="hero-suite"><br>Des frappes, des projections, de la lutte et du maniement d’armes traditionnelles.<br>Pour les enfants dès 7&nbsp;ans, les ados et les adultes, du débutant au confirmé&nbsp;: une séance suffit pour vous faire une idée.</span> <button type="button" class="hero-lire" aria-expanded="false" aria-controls="hero-suite" onclick="var o=this.closest('.hero-desc').classList.toggle('ouvert');this.setAttribute('aria-expanded',o);this.textContent=o?'Réduire':'Lire la suite';">Lire la suite</button></p>
@@ -993,22 +1028,21 @@
   <div class="sec-label">Le Vovinam, c'est…</div>
   <h2 class="sec-title">UN ART MARTIAL VIETNAMIEN<br>COMPLET ET IMPRESSIONNANT</h2>
   <div class="facet-grid">
-    <div class="facet facet-photo">
+    <a class="facet facet-photo" href="techniques.html">
       <h3>Self-défense</h3>
-      <p>Apprenez à vous défendre face à une agression : vous dégager d'une saisie ou d'un étranglement, garder votre sang-froid et riposter grâce à des réflexes simples.</p>
-    </div>
-    <div class="facet facet-photo facet-photo-2">
+      <p>Vous dégager d'une saisie <br class="fc-br">et riposter.</p>
+      <i class="chv" aria-hidden="true"></i>
+    </a>
+    <a class="facet facet-photo facet-photo-2" href="techniques.html">
       <h3>Techniques martiales</h3>
-      <p>Frappes (poings, pieds, coudes, tranchants de main…), positions, blocages, enchaînements codifiés, armes traditionnelles et philosophie : un art qui forge le corps et l'esprit.</p>
-    </div>
-    <div class="facet facet-photo facet-photo-3">
+      <p>Enchaînements, <br class="fc-br">mains nues et armes.</p>
+      <i class="chv" aria-hidden="true"></i>
+    </a>
+    <a class="facet facet-photo facet-photo-3" href="techniques.html">
       <h3>Sport de combat</h3>
-      <p>Combat pieds-poings avec casque et gants, balayages, projections, ciseaux, ou lutte vietnamienne. De quoi plaire à tous, jusqu’à la compétition si on le souhaite.</p>
-    </div>
-  </div>
-  <div class="facet-more">
-    <a href="techniques.html" class="btn-rouge">Découvrir tout ce que vous apprendrez<i class="chv" aria-hidden="true"></i></a>
-    <a href="grades.html" class="btn-outline-bleu">Le programme par ceinture<i class="chv" aria-hidden="true"></i></a>
+      <p>Pieds-poings, <br class="fc-br">projections, lutte.</p>
+      <i class="chv" aria-hidden="true"></i>
+    </a>
   </div>
 </section>
 
@@ -1531,7 +1565,7 @@
     </div>
     <div class="ft-nav">
       <div class="ft-col">
-        <div class="ft-titre"><a href="#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="techniques.html">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
           <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
           <li><a href="#philosophie">Philosophie</a></li>

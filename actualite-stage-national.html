@@ -509,6 +509,14 @@
     html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
   }
 </style>
+<style id="haut-mobile">
+  @media (max-width:900px){
+    html body section.hero, html body section.page-hero, html body div.page-hero, html body div.page-header, html body div.article-header { box-sizing:border-box; height:auto!important; min-height:433px!important; }
+    html body div.page-header, html body div.article-header { background:#0e1e54!important; }
+    html body div.page-header, html body div.article-header { min-height:367px!important; padding-bottom:28px!important; }
+    html body div.article-header + .article-img, html body div.article-header + .article-img-placeholder { margin-top:16px!important; }
+  }
+</style>
 </head>
 <body>
 
@@ -522,7 +530,7 @@
     </div>
   </a>
   <ul class="nav-links">
-    <li class="dd"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="techniques.html">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
         <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
@@ -569,7 +577,7 @@
 <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
   <ul>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="techniques.html">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
         <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie">Philosophie</a></li>
@@ -712,7 +720,7 @@
     </div>
     <div class="ft-nav">
       <div class="ft-col">
-        <div class="ft-titre"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="techniques.html">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
           <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
           <li><a href="index.html#philosophie">Philosophie</a></li>

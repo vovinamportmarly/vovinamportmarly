@@ -597,6 +597,20 @@
     html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
   }
 </style>
+<style id="haut-mobile">
+  @media (max-width:900px){
+    html body section.hero, html body section.page-hero, html body div.page-hero, html body div.page-header, html body div.article-header { box-sizing:border-box; height:auto!important; min-height:433px!important; }
+    html body section.hero .hero-left { padding-top:160px!important; padding-bottom:16px!important; }
+    html body section.hero .hero-left .hero-actions { margin-bottom:0!important; }
+    html body section.hero { background: linear-gradient(180deg, rgba(14,30,84,0) 192px, rgba(14,30,84,.75) 220px, #0e1e54 238px), url('photo-professeur-vietnam.webp') center 32px / 100% auto no-repeat, #0e1e54 !important; }
+    html body section.hero .breadcrumb { display:none!important; }
+    html body section.hero .hero-left .hero-actions { display:flex!important; width:100%!important; }
+    html body section.hero .hero-left .hero-actions > a { flex:1 1 100%!important; width:100%!important; max-width:none!important; height:34px!important; min-height:0!important; padding-top:0!important; padding-bottom:0!important; display:flex!important; align-items:center!important; justify-content:center!important; white-space:nowrap!important; }
+    html body section.hero h1 { white-space:nowrap!important; }
+    html body section.hero h1 em, html body section.hero h1 br { display:inline!important; }
+    html body section.hero h1 br { content:''; display:none!important; }
+  }
+</style>
 </head>
 <body>
 
@@ -610,7 +624,7 @@
     </div>
   </a>
   <ul class="nav-links">
-    <li class="dd"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="techniques.html">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
         <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
@@ -659,7 +673,7 @@
 <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
   <ul>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="techniques.html">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
         <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie">Philosophie</a></li>
@@ -994,7 +1008,7 @@
     </div>
     <div class="ft-nav">
       <div class="ft-col">
-        <div class="ft-titre"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="techniques.html">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
           <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
           <li><a href="index.html#philosophie">Philosophie</a></li>

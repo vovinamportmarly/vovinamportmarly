@@ -1020,6 +1020,33 @@ body {
     html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
   }
 </style>
+<style id="haut-mobile">
+  @media (max-width:900px){
+    html body section.hero, html body section.page-hero, html body div.page-hero, html body div.page-header, html body div.article-header { box-sizing:border-box; height:auto!important; min-height:433px!important; }
+    html body section.page-hero .page-hero-inner { padding-top:92px!important; padding-bottom:16px!important; }
+    html body section.page-hero .breadcrumb { margin-top:14px!important; }
+    html body section.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 128px, #0e1e54 170px), url('photo-grades.webp') 85% 68px / auto 112px no-repeat, #0e1e54 !important; }
+  }
+</style>
+<style id="fil-adultes">
+  @media (max-width:900px){
+    html body section.page-hero .breadcrumb { display:none!important; }
+    html body section.page-hero .page-hero-inner { padding-top:139px!important; }
+    html body section.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 174px, #0e1e54 216px), url('photo-grades.webp') 85% 68px / auto 158px no-repeat, #0e1e54 !important; }
+  }
+</style>
+<style id="photo-enfants">
+  @media (max-width:900px){
+    html body section.page-hero { background: linear-gradient(180deg, rgba(14,30,84,0) 198px, rgba(14,30,84,.8) 220px, #0e1e54 242px), url('photo-programme-enfants.webp?v=2') center 76px / max(100%, 370px) auto no-repeat, #0e1e54 !important; }
+  }
+</style>
+<style id="barre-menu">
+  @media (max-width:900px){
+    /* même hauteur de menu que les autres pages : laisse voir le liseré bleu dessous */
+    html body nav:has(.nav-logo) { padding:11px 18px !important; }
+    html body .gnav { top:70px !important; }
+  }
+</style>
 <style>.jr-rev.nu{background:none;border:0;padding:0;font-size:.82rem;font-weight:800}</style>
 <style>
   .lg-facts { gap: 8px !important; padding: 8px 12px !important; }
@@ -1046,7 +1073,7 @@ body {
     </div>
   </a>
   <ul class="nav-links">
-    <li class="dd"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="techniques.html">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
         <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
@@ -1095,7 +1122,7 @@ body {
 <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
   <ul>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="techniques.html">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
         <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
         <li><a href="index.html#philosophie">Philosophie</a></li>
@@ -1289,7 +1316,7 @@ body {
     </div>
     <div class="ft-nav">
       <div class="ft-col">
-        <div class="ft-titre"><a href="index.html#facettes">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="techniques.html">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
           <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
           <li><a href="index.html#philosophie">Philosophie</a></li>
