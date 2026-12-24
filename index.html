@@ -878,6 +878,29 @@
 }
 </style>
 <style id="accueil-ordi">
+@media (min-width:901px) {
+  .public-intro .txt-ordi { display:flex; flex-direction:column; gap:8px; }
+  .public-intro .pi { display:flex; align-items:center; gap:14px; }
+  .public-intro .pi i { flex:none; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--blanc); border:1px solid var(--bleu-mid); color:var(--bleu); }
+  .public-intro .pi i svg { width:18px; height:18px; }
+  .public-intro .pi-essai i { background:var(--jaune); border-color:var(--jaune); color:#0e1e54; }
+  html body section#public .public-intro .pi > span { font-size:19px; }
+}
+@media (min-width:901px) { html body section#public .public-intro { font-size:21px!important; line-height:1.5!important; } }
+html body section#pourquoi .why-card { padding-top:15px!important; padding-bottom:15px!important; }
+html body section#pourquoi .why-card > :first-child { margin-top:0!important; }
+html body section#pourquoi .why-card > :last-child { margin-bottom:0!important; }
+@media (min-width:901px) {
+  html body section#pourquoi .why-card > :first-child { font-size:1.5rem!important; }
+  html body section#pourquoi .why-card p { font-size:21px!important; line-height:1.45!important; }
+}
+@media (max-width:900px) {
+  html body section#pourquoi .why-card { padding-left:14px!important; padding-right:14px!important; }
+  html body section#pourquoi .why-card > * { margin-top:0!important; margin-bottom:3px!important; }
+  html body section#pourquoi .why-card p { font-size:.84rem!important; line-height:1.45!important; margin-bottom:0!important; }
+}
+@media (max-width:900px) { html body section#pourquoi .sec-title { font-size:min(6.4vw,30px)!important; } }
+@media (min-width:901px) { html body section#pourquoi .sec-title br { display:none; } }
 @media (max-width:900px) { .br-ordi { display:none; } }
 @media (min-width:901px) {
   html body section#facettes.sec { padding-bottom:16px!important; }
@@ -899,6 +922,35 @@
 }
 </style>
 <style id="cartes-compactes">
+@media (max-width:900px){
+  html body section#public .tar-bottom-pub{padding:0!important}
+  html body section#public .public-notes{margin-top:10px!important}
+  html body section#public .tar-bottom-left, html body section#public .tar-bottom-right{padding:12px 16px!important}
+  html body section#public .tar-bottom-left .tar-cat{letter-spacing:.08em;line-height:1.2}
+  html body section#public .tar-bottom-left .tar-div{margin:6px 0 8px!important}
+  html body section#public .tar-bottom-left p{margin-bottom:4px!important;font-size:.86rem!important;line-height:1.45}
+  html body section#public .tar-bottom-right>p{margin-bottom:6px!important}
+  html body section#public .tar-bottom-right>p:not(.tar-cta-title){font-size:.86rem!important;line-height:1.45}
+  html body section#public .tar-bottom-right .btn-helloasso{margin-top:2px!important;padding-top:10px!important;padding-bottom:10px!important}
+}
+@media (max-width:900px){ html body section#public .public-grid{margin-bottom:0!important} html body section#public .tar-bottom-pub{margin-top:10px!important} }
+@media (min-width:901px){
+  html body section#public .public-intro{margin-bottom:10px!important}
+  html body section#public .public-grid{gap:10px!important;margin-bottom:0!important}
+  html body section#public .tar-bottom-pub{margin-top:10px!important;padding:0!important;align-items:stretch}
+  html body section#public .tar-bottom-left, html body section#public .tar-bottom-right{padding:14px 22px!important}
+  html body section#public .tar-bottom-sep{margin:10px 0}
+  html body section#public .public-notes p{font-size:1.12rem!important}
+  html body section#public.sec{padding-bottom:10px!important}
+  html body section#public .public-notes p:last-child{margin-bottom:0!important}
+  html body section#vovinam.sec{padding-top:14px!important}
+  html body section#public .public-notes{margin-top:10px!important;max-width:none!important}
+  html body section#public .tar-bottom-left .tar-div{margin:6px 0 8px!important}
+  html body section#public .tar-bottom-left p{margin-bottom:4px!important}
+  html body section#public .tar-bottom-right>p{margin-bottom:6px!important}
+  html body section#public .tar-bottom-right .btn-helloasso{padding-top:10px!important;padding-bottom:10px!important;margin-top:0!important}
+}
+@media (max-width:900px){ html body section#public .public-grid{row-gap:10px!important} }
 html body section#public .public-body h3{margin-bottom:4px!important}
 html body section#public .public-body .public-slot{margin:10px 0 4px!important}
 @media (min-width:901px){
@@ -933,6 +985,63 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
   html body section#public .public-body>.public-slot{font-size:.82rem;padding:8px 10px}
   html body section#public .public-body .public-price{padding-top:8px;margin:4px 0 6px}
   html body section#public .public-body .public-price .tarif-list{margin-top:8px;margin-bottom:12px;gap:4px}
+}
+</style>
+<style id="espaces-ordi">
+/* Ordinateur : 15 px à l’intérieur des sections, 30 px entre elles. */
+@media (min-width:901px){
+  html:not(#_):not(#__) body section.sec{padding-top:15px!important;padding-bottom:15px!important}
+  html:not(#_):not(#__) body section#facettes.sec{padding-top:30px!important}
+  html:not(#_):not(#__) body section.sec h2.sec-title{margin-bottom:15px!important}
+  html:not(#_):not(#__) body #facettes .facet-grid{margin-top:0!important;gap:15px!important}
+  html:not(#_):not(#__) body #public .public-intro{margin:0 0 15px!important}
+  html:not(#_):not(#__) body #public .public-grid{gap:15px!important;margin:0!important}
+  html:not(#_):not(#__) body #public .tar-bottom-pub,html:not(#_):not(#__) body #public .public-notes{margin-top:15px!important}
+  html:not(#_):not(#__) body #vovinam .vovinam-imgs,html:not(#_):not(#__) body #vovinam .img-duo{gap:15px!important}
+  html:not(#_):not(#__) body #pourquoi .why-grid,html:not(#_):not(#__) body #galerie .gal-grid,html:not(#_):not(#__) body #actualites .actu-grid{margin-top:0!important;gap:15px!important}
+  html:not(#_):not(#__) body #avant .avant-intro{margin:0 0 15px!important}
+  html:not(#_):not(#__) body #avant .avant-grid{gap:15px!important}
+  html:not(#_):not(#__) body #avant .venir-card,html:not(#_):not(#__) body #actualites .actu-more{margin-top:15px!important}
+  html:not(#_):not(#__) body #calendrier #prochains{margin-bottom:0!important}
+  html:not(#_):not(#__) body #calendrier .co{padding-top:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-titre{margin-bottom:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-liens{gap:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-texte,html:not(#_):not(#__) body #philosophie .philo-quote{margin-top:15px!important}
+  html:not(#_):not(#__) body section#philosophie.sec{padding-bottom:15px!important}
+  html:not(#_):not(#__) body #philosophie .philo-vals{gap:15px!important}
+  html:not(#_):not(#__) body div.pval-grid{gap:15px!important;padding-bottom:15px!important}
+  html:not(#_):not(#__) body div.essai{margin-top:15px!important;margin-bottom:15px!important}
+  html:not(#_):not(#__) body #contact h2.sec-title+div{margin-top:0!important}
+  html:not(#_):not(#__) body #contact h3{margin:0 0 15px!important}
+}
+</style>
+<style id="espaces-tel">
+/* Téléphone : 10 px à l’intérieur des sections, 20 px entre elles. */
+@media (max-width:900px){
+  html:not(#_):not(#__) body section.sec{padding-top:10px!important;padding-bottom:10px!important}
+  html:not(#_):not(#__) body section#facettes.sec{padding-top:20px!important}
+  html:not(#_):not(#__) body section.sec h2.sec-title{margin-bottom:10px!important}
+  html:not(#_):not(#__) body #facettes .facet-grid{margin-top:0!important;gap:10px!important}
+  html:not(#_):not(#__) body #public .public-intro{margin:0 0 10px!important}
+  html:not(#_):not(#__) body #public .public-grid{gap:10px!important;margin:0!important}
+  html:not(#_):not(#__) body #public .tar-bottom-pub,html:not(#_):not(#__) body #public .public-notes{margin-top:10px!important}
+  html:not(#_):not(#__) body #vovinam .vovinam-imgs,html:not(#_):not(#__) body #vovinam .img-duo{gap:10px!important}
+  html:not(#_):not(#__) body #pourquoi .why-grid,html:not(#_):not(#__) body #galerie .gal-grid,html:not(#_):not(#__) body #actualites .actu-grid{margin-top:0!important;gap:10px!important}
+  html:not(#_):not(#__) body #avant .avant-intro{margin:0 0 10px!important}
+  html:not(#_):not(#__) body #avant .avant-grid{gap:10px!important}
+  html:not(#_):not(#__) body #avant .venir-card,html:not(#_):not(#__) body #actualites .actu-more{margin-top:10px!important}
+  html:not(#_):not(#__) body #calendrier #prochains{margin-bottom:0!important}
+  html:not(#_):not(#__) body #calendrier .co{padding-top:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-titre{margin-bottom:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-liens{gap:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-texte,html:not(#_):not(#__) body #philosophie .philo-quote{margin-top:10px!important}
+  html:not(#_):not(#__) body section#philosophie.sec{padding-bottom:10px!important}
+  html:not(#_):not(#__) body #philosophie .philo-vals{gap:10px!important}
+  html:not(#_):not(#__) body div.pval-grid{gap:10px!important;padding-bottom:10px!important}
+  html:not(#_):not(#__) body div.essai{margin-top:10px!important;margin-bottom:10px!important}
+  html:not(#_):not(#__) body #contact h2.sec-title+div{margin-top:0!important}
+  html:not(#_):not(#__) body #contact h3{margin:0 0 10px!important}
+  html:not(#_):not(#__) body section#vovinam.sec,html:not(#_):not(#__) body section#philosophie.sec,html:not(#_):not(#__) body section#contact.sec{row-gap:10px!important}
 }
 </style>
 </head>
@@ -1143,7 +1252,7 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
 <section id="public" class="sec">
   <div class="sec-label">Horaires et tarifs</div>
   <h2 class="sec-title">VENEZ ESSAYER, <br>QUAND VOUS VOULEZ</h2>
-  <p class="public-intro"><span class="txt-ordi">Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant et exigeant. <br class="br-ordi">Les cours ont lieu au <strong>complexe sportif d’Artagnan</strong>, dans le dojo (salle Athos), au Port-Marly. <br class="br-ordi">Et la <strong>séance d’essai est gratuite</strong> et possible durant toute la saison : pas besoin d’attendre la rentrée.</span><span class="txt-tel">Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant.<br><strong>Complexe sportif d’Artagnan</strong>, Port-Marly.<br><strong>Essai gratuit</strong> toute la saison.</span></p>
+  <p class="public-intro"><span class="txt-ordi"><span class="pi pi-essai"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></i><span>Votre <strong>séance d’essai est offerte</strong>, à tout moment de la saison : inutile d’attendre la rentrée.</span></span><span class="pi"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></i><span>Les cours se déroulent au <strong>complexe sportif d’Artagnan</strong>, dans le dojo (salle Athos), au Port-Marly.</span></span><span class="pi"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></i><span>Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant et exigeant.</span></span></span><span class="txt-tel"><strong>Essai gratuit</strong> toute la saison.<br><strong>Complexe sportif d’Artagnan</strong>, Port-Marly.<br>Débutant ou confirmé, petit ou grand, progressez à votre rythme dans un cadre bienveillant.</span></p>
   <div class="public-grid">
     <article class="public-card">
       <div class="public-body">
@@ -1206,7 +1315,18 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
   <div class="public-notes">
     <p>Tarifs indicatifs à confirmer à l'inscription.</p>
     <p>* Pas de cours pendant les vacances scolaires.</p>
-    <p>** Pour les enfants de 7 à 10 ans, ils peuvent être amenés par les animateurs du périscolaire après l'école. Nous contacter pour remplir l'autorisation parentale de sortie.</p>
+    <p>** 7-10 ans : le périscolaire peut les amener après l’école, autorisation parentale à nous demander.</p>
+  </div>
+</section>
+
+<!-- POURQUOI -->
+<section id="pourquoi" class="sec">
+  <div class="sec-label">Pourquoi nous rejoindre ?</div>
+  <h2 class="sec-title">TROIS BONNES RAISONS <br>DE VENIR ESSAYER</h2>
+  <div class="why-grid">
+    <div class="why-card"><h3>Accessible</h3><p>Chacun progresse à son rythme, quels que soient son âge et sa condition physique de départ.</p></div>
+    <div class="why-card"><h3>Convivial</h3><p>Un club à taille humaine, un professeur à l'écoute et des cours proches de chez vous, au Port-Marly.</p></div>
+    <div class="why-card"><h3>Sans engagement</h3><p>La première séance est offerte et sans engagement : venez sentir l'ambiance avant de vous décider.</p></div>
   </div>
 </section>
 
@@ -1246,17 +1366,6 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
       <a href="histoirevovinam.html" class="btn-rouge">L'histoire du Vovinam<i class="chv" aria-hidden="true"></i></a>
       <a href="professeur.html" class="btn-outline-bleu">Notre professeur Thầy Grégory<i class="chv" aria-hidden="true"></i></a>
     </div>
-  </div>
-</section>
-
-<!-- POURQUOI -->
-<section id="pourquoi" class="sec">
-  <div class="sec-label">Pourquoi nous rejoindre ?</div>
-  <h2 class="sec-title">TROIS BONNES RAISONS<br>DE VENIR ESSAYER</h2>
-  <div class="why-grid">
-    <div class="why-card"><h3>Accessible</h3><p>Chacun progresse à son rythme, quels que soient son âge et sa condition physique de départ.</p></div>
-    <div class="why-card"><h3>Convivial</h3><p>Un club à taille humaine, un professeur à l'écoute et des cours proches de chez vous, au Port-Marly.</p></div>
-    <div class="why-card"><h3>Sans engagement</h3><p>La première séance est offerte et sans engagement : venez sentir l'ambiance avant de vous décider.</p></div>
   </div>
 </section>
 
