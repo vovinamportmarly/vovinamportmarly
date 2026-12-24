@@ -547,6 +547,27 @@
   html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
 }
 </style>
+<style id="menu-lisible">
+/* Titres du menu plus lisibles sur ordinateur (l'échelle proportionnelle de la page fait le reste) */
+@media (min-width:901px) {
+  html body nav .nav-links { gap:clamp(12px,1.7vw,28px); }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.94rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links .nav-cta { font-size:.86rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links a[title="Facebook"] svg, html body nav .nav-links a[title="Instagram"] svg { width:24px; height:24px; }
+  html body nav .nav-links a[title="Facebook"], html body nav .nav-links a[title="Instagram"] { display:flex; }
+}
+/* petites fenêtres : un peu plus serré pour ne pas toucher le logo */
+@media (min-width:901px) and (max-width:999px) {
+  html body nav .nav-links { gap:10px; }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.86rem!important; letter-spacing:.01em!important; }
+  html body nav .nav-links .nav-cta { font-size:.8rem!important; padding-left:14px; padding-right:14px; }
+}
+/* menu déplié sur téléphone */
+@media (max-width:900px) {
+  html body .nav-mobile ul li a { font-size:1rem!important; letter-spacing:.05em!important; }
+  html body .nav-mobile ul.nm-sous li a { font-size:.94rem!important; letter-spacing:.04em!important; }
+}
+</style>
 </head>
 <body>
 
@@ -576,7 +597,7 @@
         <li><a href="index.html#contact" onclick="this.blur()">Contact et accès</a></li>
       </ul></div>
     </li>
-    <li class="dd"><a href="actualites.html">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
         <li><a href="actualites.html" onclick="this.blur()">Actualités</a></li>
         <li><a href="index.html#galerie" onclick="this.blur()">Galerie</a></li>
@@ -625,7 +646,7 @@
       </ul>
     </li>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="actualites.html">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
         <li><a href="actualites.html">Actualités</a></li>
         <li><a href="index.html#galerie">Galerie</a></li>
@@ -765,7 +786,7 @@
         </ul>
       </div>
       <div class="ft-col">
-        <div class="ft-titre"><a href="actualites.html">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
           <li><a href="actualites.html">Actualités</a></li>
           <li><a href="index.html#galerie">Galerie</a></li>

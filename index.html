@@ -878,6 +878,15 @@
 }
 </style>
 <style id="accueil-ordi">
+@media (min-width:901px) { html body section#galerie .sec-title { max-width:none!important; white-space:nowrap; } html body section#galerie .sec-title br { display:none; } }
+@media (min-width:901px) { html body section#avant .sec-title br { display:none; } }
+@media (max-width:900px) { html body section#avant .sec-title { font-size:min(6vw,30px)!important; } }
+@media (min-width:901px) {
+  html body section#avant .avant-grid { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:15px!important; }
+  html body section#avant .avant-card, html body section#avant .venir-card { padding:15px 22px!important; }
+  html body section#avant .avant-card h3, html body section#avant .venir-card h3 { font-size:1.5rem!important; margin:0 0 6px!important; }
+  html body section#avant .avant-card p, html body section#avant .venir-card p { font-size:21px!important; line-height:1.45!important; margin:0!important; }
+}
 @media (min-width:901px) {
   .public-intro .txt-ordi { display:flex; flex-direction:column; gap:8px; }
   .public-intro .pi { display:flex; align-items:center; gap:14px; }
@@ -1044,6 +1053,54 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
   html:not(#_):not(#__) body section#vovinam.sec,html:not(#_):not(#__) body section#philosophie.sec,html:not(#_):not(#__) body section#contact.sec{row-gap:10px!important}
 }
 </style>
+<style id="cartes-tel-harmonie">
+@media (max-width:900px) {
+  html body section#pourquoi .why-card h3, html body section#avant .avant-card h3, html body section#avant .venir-card h3 { font-size:17px!important; }
+  html body section#pourquoi .why-card p, html body section#avant .avant-card p, html body section#avant .venir-card p { font-size:14px!important; }
+}
+</style>
+<style id="titres-tel">
+/* Sur téléphone, tous les titres de section ont la même taille */
+@media (max-width:900px) {
+  html:not(#_):not(#__) body section.sec h2 { font-size:23px!important; line-height:1.1!important; }
+  html:not(#_):not(#__) body section#galerie h2 br.br-mobile { display:none!important; }
+}
+</style>
+<style id="videos-tel">
+/* Sur téléphone : trois vidéos (la grande, les cours enfants, le stage national) */
+@media (max-width:900px) {
+  html body section#galerie .gal-cell:has([data-yt="ZVH49dKJ1uw"]), html body section#galerie .gal-cell:has([data-yt="QGjnpeMUFz0"]) { display:none!important; }
+}
+</style>
+<style id="fondateur-tel">
+html body section#vovinam .vovinam-imgs { display:none!important; }
+@media (min-width:901px) { html:not(#_):not(#__) body section#vovinam { grid-template-columns:minmax(0,1fr)!important; } }
+</style>
+<style id="fonds-alternes">
+html body section#vovinam.sec, html body section#actualites.sec, html body section#philosophie.sec { background:#fff!important; }
+html body section#galerie.sec, html body section#calendrier.sec, html body section#contact.sec { background:#F7F9FD!important; }
+</style>
+<style id="menu-lisible">
+/* Titres du menu plus lisibles sur ordinateur (l'échelle proportionnelle de la page fait le reste) */
+@media (min-width:901px) {
+  html body nav .nav-links { gap:clamp(12px,1.7vw,28px); }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.94rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links .nav-cta { font-size:.86rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links a[title="Facebook"] svg, html body nav .nav-links a[title="Instagram"] svg { width:24px; height:24px; }
+  html body nav .nav-links a[title="Facebook"], html body nav .nav-links a[title="Instagram"] { display:flex; }
+}
+/* petites fenêtres : un peu plus serré pour ne pas toucher le logo */
+@media (min-width:901px) and (max-width:999px) {
+  html body nav .nav-links { gap:10px; }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.86rem!important; letter-spacing:.01em!important; }
+  html body nav .nav-links .nav-cta { font-size:.8rem!important; padding-left:14px; padding-right:14px; }
+}
+/* menu déplié sur téléphone */
+@media (max-width:900px) {
+  html body .nav-mobile ul li a { font-size:1rem!important; letter-spacing:.05em!important; }
+  html body .nav-mobile ul.nm-sous li a { font-size:.94rem!important; letter-spacing:.04em!important; }
+}
+</style>
 </head>
 <body>
 
@@ -1075,7 +1132,7 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
     </li>
     <li class="dd"><a href="#actualites">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
-        <li><a href="#actualites" onclick="this.blur()">Actualités</a></li>
+        <li><a href="actualites.html" onclick="this.blur()">Actualités</a></li>
         <li><a href="#galerie" onclick="this.blur()">Galerie</a></li>
       </ul></div>
     </li>
@@ -1126,7 +1183,7 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
     <li class="nm-parent">
       <div class="nm-ligne"><a href="#actualites">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
-        <li><a href="#actualites">Actualités</a></li>
+        <li><a href="actualites.html">Actualités</a></li>
         <li><a href="#galerie">Galerie</a></li>
       </ul>
     </li>
@@ -1331,65 +1388,74 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
 </section>
 
 <!-- PRÉSENTATION -->
-<section id="vovinam" class="sec">
-  <div class="vovinam-imgs">
-    <div class="img-duo">
-      <figure class="hist-portrait">
-        <img src="nguyen-loc-3-4.webp" alt="Nguyễn Lộc, Maître Fondateur du Vovinam" loading="lazy" decoding="async">
-        <figcaption>Nguyễn Lộc<span>Maître Fondateur</span></figcaption>
-      </figure>
-      <figure class="hist-portrait">
-        <img src="le-sang-3-4.webp" alt="Lê Sáng, Maître Patriarche du Vovinam" loading="lazy" decoding="async">
-        <figcaption>Lê Sáng<span>Maître Patriarche</span></figcaption>
-      </figure>
-    </div>
-    <div style="position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;">
-      <img src="photo-principale.webp" alt="Vovinam Port-Marly — ciseaux volants" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async">
-      <div class="hist-caption">Đòn chân tấn công số 7<span>Technique de jambe n°&nbsp;7</span></div>
-      <div class="logo-badge"><img src="logo-vdst.webp" alt="Logo" loading="lazy" decoding="async"></div>
-    </div>
-  </div>
-  <div>
-    <div class="sec-label">L'histoire…</div>
-    <h2 class="sec-title">DU FONDATEUR<br>AU PROFESSEUR</h2>
-    <p style="color:var(--texte-mid);margin-bottom:16px;font-size:1.02rem;">Le Vovinam Việt Võ Đạo est un art martial vietnamien fondé en 1938 par le Maître Fondateur Nguyễn Lộc. Il est une synthèse des arts martiaux traditionnels et millénaires du Vietnam.</p>
-    <p style="color:var(--texte-mid);margin-bottom:16px;font-size:1.02rem;">Le Vovinam est un art martial très complet qui comprend notamment des techniques de percussion (coups de pieds, coups de poings, coups de coude, coups de genoux, tranchants de la main...). </p>
-    <div class="mob-collapse">
-    <div class="mob-more">
-    <p style="color:var(--texte-mid);margin-bottom:16px;font-size:1.02rem;">Le Vovinam c'est aussi des techniques de self-défense (se défendre contre un étranglement, une saisie au corps, une saisie des poignets...), des projections (qui peuvent faire penser au Judo), de lutte vietnamienne, de clés articulaires (de bras de jambes) ou encore de ciseaux (coups de pieds sautés ou saisies au corps et à la tête avec les jambes).</p>
-    <p style="color:var(--texte-mid);margin-bottom:16px;font-size:1.02rem;">Nous pratiquons également des armes courantes comme le couteau poignard (đao găm) ou le pistolet (súng ngắn) et des armes traditionnelles comme l'épée (kiếm), le sabre large (Đao), le bâton long (Côn), la hallebarde (Đại Đao), la règle en bois (tay thước) ou l'éventail(Quật)...</p>
-    <p style="color:var(--texte-mid);margin-bottom:24px;font-size:1.02rem;">Le Vovinam Việt Võ Đạo est aussi un sport avec ses compétitions techniques et combat nationales et internationales. Les combats sont réglementés et autorisent notamment les pieds-poings, les balayages, les projections et les ciseaux. Le club participe aux compétitions Vovinam et AMV de la fédération de karaté (FFKDA) qui est la fédération délégataire.</p>
-    </div>
-    <button type="button" class="mob-toggle" aria-expanded="false" data-more="Lire la suite" data-less="Réduire">Lire la suite</button>
-    </div>
-    <div class="vovinam-btns">
-      <a href="histoirevovinam.html" class="btn-rouge">L'histoire du Vovinam<i class="chv" aria-hidden="true"></i></a>
-      <a href="professeur.html" class="btn-outline-bleu">Notre professeur Thầy Grégory<i class="chv" aria-hidden="true"></i></a>
-    </div>
-  </div>
-</section>
-
-<!-- AVANT DE VENIR -->
 <section id="avant" class="sec">
   <div class="sec-label">Pratique</div>
-  <h2 class="sec-title">AVANT DE VENIR</h2>
-  <p class="avant-intro">Voici l’essentiel pour bien préparer votre première séance, et vous sentir à l’aise dès le premier cours.</p>
+  <h2 class="sec-title">PRÉPAREZ SEREINEMENT <br>VOTRE PREMIER COURS</h2>
   <div class="avant-grid">
     <div class="avant-card"><div><h3>À prévoir</h3><p>Venez avec une tenue souple de sport pour l’essai (ensuite, ce sera le vo phuc, propre et en bon état) et pensez à votre bouteille d’eau pour bien vous hydrater pendant le cours.</p></div></div>
-    <div class="avant-card"><div><h3>Hygiène</h3><p>Par respect pour vos partenaires d’entraînement : ongles des mains et des pieds courts et propres, cheveux longs attachés, ni bijoux ni montre pendant la pratique.</p></div></div>
+    <div class="avant-card"><div><h3>Hygiène</h3><p>Ongles des mains et des pieds courts et propres, cheveux longs attachés, ni bijoux ni montre pendant la pratique, par respect pour vos partenaires d’entraînement.</p></div></div>
     <div class="avant-card"><div><h3>Au dojo</h3><p>On laisse ses chaussures au bord du tatami et on range son téléphone pour profiter pleinement du cours.</p></div></div>
     <div class="avant-card"><div><h3>Esprit du cours</h3><p>Ici, on cultive la ponctualité, l’écoute des consignes, la bienveillance et l’entraide.</p></div></div>
   </div>
   <div class="venir-card">
-    <div><h3>Comment venir</h3><p>Complexe sportif d’Artagnan, dojo (salle Athos) — 78560 Le Port-Marly</p></div>
+    <div><h3>Comment venir</h3><p><span class="txt-ordi">Complexe sportif d’Artagnan, dojo (salle Athos) — 78560 Le Port-Marly</span><span class="txt-tel">Complexe sportif d’Artagnan</span></p></div>
     <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+sportif+d%27Artagnan+78560+Le+Port-Marly" target="_blank" rel="noopener" class="btn-rouge">Itinéraire<i class="chv" aria-hidden="true"></i></a>
   </div>
+</section>
+
+<!-- LE VOVINAM EN DÉTAIL -->
+<style id="cartes-decouverte">
+html body section#vovinam{display:block!important;}
+#vovinam .dec-grille{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:15px;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte{position:relative;display:block;height:170px;min-height:0;background:#0e1e54;border:0;border-radius:14px;overflow:hidden;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte img{position:absolute;left:0;top:0;width:210px;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent);mask-image:linear-gradient(90deg,#000 62%,transparent);}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:nth-child(1) img{object-position:50% 0%;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:nth-child(2) img{object-position:60% 50%;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:nth-child(3) img{object-position:50% 0%;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:nth-child(4) img{object-position:95% 40%;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-txt{height:100%;margin-left:230px;padding:12px 50px 12px 0;display:flex;flex-direction:column;justify-content:center;gap:6px;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte h3{margin:0;font-size:24px;line-height:1.15;color:#fff;text-transform:uppercase;font-weight:900;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte p{margin:0;font-size:18px;line-height:1.4;color:rgba(255,255,255,.93);}
+html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-liens{display:flex;gap:26px;margin:4px 0 0;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-liens a{color:#F5C518;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens{margin:0;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens a{font-size:0;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens a::before{content:"";position:absolute;inset:0;z-index:1;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens a::after{content:"";position:absolute;right:22px;top:50%;margin-top:-6px;width:11px;height:11px;border-top:3px solid #fff;border-right:3px solid #fff;transform:rotate(45deg);}
+@media (max-width:900px){
+ #vovinam .dec-grille{grid-template-columns:1fr;gap:10px;margin-top:10px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte{height:106px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte img{width:122px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-txt{margin-left:118px;padding:10px 22px 10px 4px;gap:3px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte h3{font-size:min(15px,3.8vw);letter-spacing:0;white-space:nowrap;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte p{font-size:12.5px;line-height:1.35;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-liens{gap:18px;margin-top:2px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte .dec-liens a{font-size:12px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens a{font-size:0;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:not(:last-child) .dec-liens a::after{right:16px;margin-top:-5px;width:9px;height:9px;border-width:2px 2px 0 0;}
+}
+@media (max-width:340px){ html body section#vovinam .dec-grille .dec-carte.dec-carte h3{font-size:11.5px;} }
+/* carte Les programmes : un lien par ligne, faciles à toucher */
+html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-txt{padding-right:22px;gap:8px;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens{flex-direction:column;gap:8px;margin:0;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens a{position:relative;display:flex;align-items:center;height:44px;padding:0 34px 0 16px;border:1px solid rgba(255,255,255,.35);border-radius:9px;color:#fff;font-size:15px;}
+html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens a::after{content:"";position:absolute;right:15px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:2px solid #F5C518;border-right:2px solid #F5C518;transform:rotate(45deg);}
+@media (max-width:900px){
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child {height:120px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-txt{padding:6px 12px 6px 4px;gap:4px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens{gap:4px;}
+ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens a{height:36px;font-size:13px;padding-left:12px;}
+}
+</style>
+<section id="vovinam" class="sec">
+  <h2 class="sec-title">LE VOVINAM VIỆT VÕ ĐẠO <br class="br-mobile">EN DÉTAIL</h2>
+  <div class="dec-grille"><article class="dec-carte"><img src="carte-nguyen-loc.jpg" alt="" loading="lazy" decoding="async"><div class="dec-txt"><h3>L'histoire du Vovinam</h3><p>Fondé en 1938 par<br>Cố Võ Sư Nguyễn Lộc.</p><div class="dec-liens"><a href="histoirevovinam.html">Découvrir l'histoire </a></div></div></article><article class="dec-carte"><img src="photo-principale.webp" alt="" loading="lazy" decoding="async"><div class="dec-txt"><h3>Les techniques</h3><p>Percussions, self-défense, lutte, armes et compétition.</p><div class="dec-liens"><a href="techniques.html">Voir les 8 domaines </a></div></div></article><article class="dec-carte"><img src="carte-professeur.jpg" alt="" loading="lazy" decoding="async"><div class="dec-txt"><h3>Notre professeur</h3><p>Thầy Grégory, <br>fondateur du club.</p><div class="dec-liens"><a href="professeur.html">Son parcours </a></div></div></article><article class="dec-carte"><img src="carte-ceinture.jpg" alt="" loading="lazy" decoding="async"><div class="dec-txt"><h3>Les programmes</h3><div class="dec-liens"><a href="grades-enfants.html">Enfants</a><a href="grades.html">Adultes</a></div></div></article></div>
 </section>
 
 <!-- GALERIE -->
 <section id="galerie" class="sec">
   <div class="sec-label">Vidéos</div>
-  <h2 class="sec-title">LE VOVINAM <br class="br-mobile">VIỆT VÕ ĐẠO<br>EN VIDÉOS</h2>
+  <h2 class="sec-title">ET EN VIDÉO</h2>
   <div class="gal-grid">
 
     <!-- Grande cellule gauche — 2 lignes -->
@@ -1410,9 +1476,10 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
   </div>
 </section>
 <!-- ACTUALITÉS -->
+<!-- AVANT DE VENIR -->
 <section id="actualites" class="sec">
   <div class="sec-label">La vie du club</div>
-  <h2 class="sec-title">ACTUALITÉS</h2>
+  <h2 class="sec-title">LES ACTUALITÉS</h2>
   <div class="actu-grid">
     <!-- Article 1 -->
     <div class="actu-card">
@@ -1789,7 +1856,7 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
       <div class="ft-col">
         <div class="ft-titre"><a href="#actualites">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
-          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
           <li><a href="#galerie">Galerie</a></li>
         </ul>
       </div>
@@ -2023,6 +2090,45 @@ html body section#public .public-body .public-slot{margin:10px 0 4px!important}
   window.addEventListener('resize',ajuste);
   if(document.fonts) document.fonts.ready.then(ajuste);
   ajuste();
+})();
+</script>
+<style id="cartes-repliables">
+@media (max-width:900px) {
+  html body section#avant .venir-card a.btn-rouge { display:flex!important; align-items:center!important; justify-content:center!important; height:40px!important; min-height:40px!important; padding-top:0!important; padding-bottom:0!important; line-height:1!important; }
+  html body section#avant .avant-card.pli { cursor:pointer; }
+  html body section#avant .avant-card.pli > div { width:100%; min-width:0; }
+  html body section#avant .avant-card.pli h3 button { display:flex; width:100%; align-items:center; justify-content:space-between; gap:10px; background:none; border:0; padding:0; font:inherit; letter-spacing:inherit; text-transform:inherit; color:inherit; text-align:left; cursor:pointer; }
+  html body section#avant .avant-card.pli h3 button::after { content:''; flex:none; width:9px; height:9px; margin-right:4px; border-right:2px solid var(--bleu); border-bottom:2px solid var(--bleu); transform:translateY(-2px) rotate(45deg); transition:transform .2s; }
+  html body section#avant .avant-card.pli.ouvert h3 button::after { transform:translateY(2px) rotate(225deg); }
+  html body section#avant .avant-card.pli:not(.ouvert) p { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:1; overflow:hidden; }
+}
+</style>
+<script id="cartes-replier">
+/* Sur téléphone : les cartes « avant le premier cours » montrent une ligne et se déplient au toucher */
+(function(){
+  var tel=window.matchMedia('(max-width:900px)');
+  var cartes=[].slice.call(document.querySelectorAll('#avant .avant-card'));
+  function poser(){
+    cartes.forEach(function(c){
+      var h=c.querySelector('h3'), titre=h.textContent;
+      c.classList.toggle('pli',tel.matches);
+      c.classList.remove('ouvert');
+      h.textContent=titre;
+      if(tel.matches){
+        var b=document.createElement('button');
+        b.type='button'; b.textContent=titre; b.setAttribute('aria-expanded','false');
+        h.textContent=''; h.appendChild(b);
+      }
+    });
+  }
+  cartes.forEach(function(c){
+    c.addEventListener('click',function(){
+      if(!c.classList.contains('pli')) return;
+      c.querySelector('button').setAttribute('aria-expanded',c.classList.toggle('ouvert'));
+    });
+  });
+  tel.addEventListener('change',poser);
+  poser();
 })();
 </script>
 </body>
