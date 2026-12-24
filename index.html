@@ -877,6 +877,64 @@
   html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
 }
 </style>
+<style id="accueil-ordi">
+@media (max-width:900px) { .br-ordi { display:none; } }
+@media (min-width:901px) {
+  html body section#facettes.sec { padding-bottom:16px!important; }
+  html body section#public.sec { padding-top:16px!important; }
+  html body section#public .sec-title br { display:none; }
+  html body section#public .public-intro { max-width:none!important; margin-bottom:12px!important; }
+  html body section#public .public-grid { margin-top:0!important; }
+}
+</style>
+<style id="accueil-tel">
+.txt-tel { display:none; }
+@media (max-width:900px) { .txt-ordi { display:none; } .txt-tel { display:inline; } }
+@media (max-width:900px) {
+  html body section#facettes.sec { padding-top:6px!important; padding-bottom:6px!important; }
+  html body section#public.sec { padding-top:14px!important; }
+  html body section#public .sec-title { font-size:min(6.8vw,30px)!important; }
+  html body section#public .public-intro { font-size:14px!important; line-height:1.55!important; margin-bottom:10px!important; }
+  html body section#public .public-grid { margin-top:0!important; }
+}
+</style>
+<style id="cartes-compactes">
+html body section#public .public-body h3{margin-bottom:4px!important}
+html body section#public .public-body .public-slot{margin:10px 0 4px!important}
+@media (min-width:901px){
+  html body section#public .public-body{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:repeat(8,auto);column-gap:14px;align-content:start;justify-items:start;padding:14px 22px!important}
+  html body section#public .public-body>*{grid-column:1/-1}
+  html body section#public .public-body>.public-age{grid-row:1;margin:4px 0 8px;font-size:.72rem}
+  html body section#public .public-body>h3{grid-row:2;font-size:1.72rem}
+  html body section#public .public-body>.public-born{grid-row:3;margin:0;font-size:1.36rem;line-height:1.35;white-space:nowrap}
+  html body section#public .public-card .public-age, html body section#public .public-card .public-body>h3, html body section#public .public-card .public-body>.public-born{max-width:calc(100% - 180px)}
+  html body section#public .public-body>.public-slot{grid-row:4;justify-self:stretch;padding:6px 12px;font-size:1.08rem}
+  html body section#public .public-body::before{content:"";grid-column:1/-1;grid-row:5;justify-self:stretch;height:1px;background:var(--bleu-mid)}
+  html body section#public .public-body .public-price{display:contents}
+  html body section#public .public-body .public-price>p{grid-column:1;margin:0!important}
+  html body section#public .public-body .public-price>.tarif-price{grid-row:6;padding-top:6px}
+  html body section#public .public-body .public-price>.public-born{grid-row:7;font-size:.95rem}
+  html body section#public .public-body .tarif-num{font-size:2.2rem!important}
+  html body section#public .public-body .tarif-per{font-size:1.02rem!important}
+  html body section#public .public-body .public-price>.tarif-list{grid-column:2;grid-row:6/9;align-self:stretch;display:flex!important;flex-direction:column;justify-content:space-between;gap:0;margin:8px 0 2px!important}
+  html body section#public .public-body .tarif-list li{font-size:1.04rem;line-height:1.35;white-space:nowrap}
+  html body section#public .public-body>.btn-rouge{grid-column:1;grid-row:8;margin:8px 0 0;padding-top:11px;padding-bottom:11px;font-size:.8rem}
+}
+@media (min-width:901px) and (max-width:1100px){
+  html body section#public .public-grid{grid-template-columns:1fr!important}
+}
+@media (max-width:900px){
+  html body section#public .public-body{padding:16px 16px 18px!important}
+  html body section#public .public-card .public-thumb{top:16px;right:14px;width:88px}
+  html body section#public .public-card .public-age, html body section#public .public-card .public-body>h3, html body section#public .public-card .public-body>.public-born{max-width:calc(100% - 90px)}
+  html body section#public .public-body>.public-age{margin-bottom:8px}
+  html body section#public .public-body>h3{font-size:1.3rem;white-space:nowrap}
+  html body section#public .public-body>.public-born{margin:0;font-size:.84rem;flex:none}
+  html body section#public .public-body>.public-slot{font-size:.82rem;padding:8px 10px}
+  html body section#public .public-body .public-price{padding-top:8px;margin:4px 0 6px}
+  html body section#public .public-body .public-price .tarif-list{margin-top:8px;margin-bottom:12px;gap:4px}
+}
+</style>
 </head>
 <body>
 
@@ -1081,6 +1139,77 @@
   </div>
 </section>
 
+<!-- PUBLIC -->
+<section id="public" class="sec">
+  <div class="sec-label">Horaires et tarifs</div>
+  <h2 class="sec-title">VENEZ ESSAYER, <br>QUAND VOUS VOULEZ</h2>
+  <p class="public-intro"><span class="txt-ordi">Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant et exigeant. <br class="br-ordi">Les cours ont lieu au <strong>complexe sportif d’Artagnan</strong>, dans le dojo (salle Athos), au Port-Marly. <br class="br-ordi">Et la <strong>séance d’essai est gratuite</strong> et possible durant toute la saison : pas besoin d’attendre la rentrée.</span><span class="txt-tel">Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant.<br><strong>Complexe sportif d’Artagnan</strong>, Port-Marly.<br><strong>Essai gratuit</strong> toute la saison.</span></p>
+  <div class="public-grid">
+    <article class="public-card">
+      <div class="public-body">
+        <img class="public-thumb" src="vovinamenfant.webp" alt="Enfants pratiquant le Vovinam en démonstration" loading="lazy">
+        <span class="public-age">7 à 10 ans</span>
+        <h3>Enfants</h3>
+        <p class="public-born">Nés en 2016, 2017, 2018 et 2019</p>
+        <p class="public-slot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Mardi et Vendredi</strong> · 17h00 – 18h00**</span></p>
+        <div class="public-price">
+          <p class="tarif-price"><span class="tarif-num">300 €</span><span class="tarif-per">/ saison</span></p>
+          <p class="public-born">Paiement en 3 fois sans frais possible</p>
+          <ul class="public-info tarif-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>2 cours par semaine</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Licence fédérale incluse (39 €)</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Assurance incluse</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>ANCV et coupons sport acceptés</span></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-rouge">Essayer gratuitement<i class="chv" aria-hidden="true"></i></a>
+      </div>
+    </article>
+    <article class="public-card">
+      <div class="public-body">
+        <img class="public-thumb" src="vovinamadultes.webp" alt="Adultes pratiquant le Vovinam en démonstration" loading="lazy">
+        <span class="public-age">À partir de 11 ans</span>
+        <h3>Ados et Adultes</h3>
+        <p class="public-born">Nés en 2015 et avant</p>
+        <p class="public-slot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Vendredi</strong> · 18h00 – 19h00</span></p>
+        <div class="public-price">
+          <p class="tarif-price"><span class="tarif-num">170 €</span><span class="tarif-per">/ saison</span></p>
+          <p class="public-born">Paiement en 3 fois sans frais possible</p>
+          <ul class="public-info tarif-list">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>1 cours par semaine</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Licence fédérale incluse (39 €)</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Assurance incluse</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>ANCV et coupons sport acceptés</span></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn-rouge">Essayer gratuitement<i class="chv" aria-hidden="true"></i></a>
+      </div>
+    </article>
+  </div>
+    <div class="tar-card tar-bottom tar-bottom-pub">
+    <!-- Colonne gauche : Réduction familiale -->
+    <div class="tar-bottom-left">
+      <div class="tar-cat" style="font-size:1.1rem;font-weight:900;">Réduction familiale</div>
+      <hr class="tar-div" style="margin:10px 0 14px;">
+      <p style="font-size:.95rem;color:var(--texte-mid);margin-bottom:8px;">−30 € sur la cotisation de chaque membre supplémentaire du même foyer fiscal.</p>
+      <p style="font-size:.9rem;color:var(--texte-muted);font-style:italic;">Ex : 1 enfant (300 €) + 1 ado (170 €) = 470 € – 30 € = 440 €</p>
+    </div>
+    <!-- Séparateur vertical -->
+    <div class="tar-bottom-sep"></div>
+    <!-- Colonne droite : Prêt à vous inscrire -->
+    <div class="tar-bottom-right">
+      <p class="tar-cta-title" style="font-family:'Be Vietnam Pro',sans-serif;font-size:1.3rem;letter-spacing:.02em;color:var(--bleu);line-height:1;margin-bottom:8px;font-weight:900;text-transform:uppercase;">Prêt à vous inscrire ?</p>
+      <p style="font-size:.95rem;color:var(--texte-mid);font-style:italic;margin-bottom:20px;">Adhésion en ligne rapide et sécurisée — paiement par carte.</p>
+      <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre<i class="chv" aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <div class="public-notes">
+    <p>Tarifs indicatifs à confirmer à l'inscription.</p>
+    <p>* Pas de cours pendant les vacances scolaires.</p>
+    <p>** Pour les enfants de 7 à 10 ans, ils peuvent être amenés par les animateurs du périscolaire après l'école. Nous contacter pour remplir l'autorisation parentale de sortie.</p>
+  </div>
+</section>
+
 <!-- PRÉSENTATION -->
 <section id="vovinam" class="sec">
   <div class="vovinam-imgs">
@@ -1117,75 +1246,6 @@
       <a href="histoirevovinam.html" class="btn-rouge">L'histoire du Vovinam<i class="chv" aria-hidden="true"></i></a>
       <a href="professeur.html" class="btn-outline-bleu">Notre professeur Thầy Grégory<i class="chv" aria-hidden="true"></i></a>
     </div>
-  </div>
-</section>
-
-<!-- PUBLIC -->
-<section id="public" class="sec">
-  <div class="sec-label">Horaires et tarifs</div>
-  <h2 class="sec-title">VENEZ ESSAYER,<br>QUAND VOUS VOULEZ</h2>
-  <p class="public-intro">Débutant ou confirmé, petit ou grand : chacun progresse à son rythme, dans un cadre bienveillant et exigeant. Les cours ont lieu au <strong>complexe sportif d’Artagnan</strong>, dans le dojo (salle Athos), au Port-Marly. Et la <strong>séance d’essai est gratuite</strong> et possible durant toute la saison : pas besoin d’attendre la rentrée.</p>
-  <div class="public-grid">
-    <article class="public-card">
-      <div class="public-body">
-        <img class="public-thumb" src="vovinamenfant.webp" alt="Enfants pratiquant le Vovinam en démonstration" loading="lazy">
-        <span class="public-age">7 à 10 ans</span>
-        <h3>Enfants</h3>
-        <p class="public-born">Nés en 2016, 2017, 2018 et 2019</p>
-        <p class="public-slot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Mardi et Vendredi</strong> · 17h00 – 18h00**</span></p>
-        <div class="public-price">
-          <p class="tarif-price"><span class="tarif-num">300 €</span><span class="tarif-per">/ saison</span></p>
-          <p class="public-born">Soit 30 € par mois</p>
-          <ul class="public-info tarif-list">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>2 cours par semaine</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Licence fédérale incluse (39 €)</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Assurance incluse</span></li>
-          </ul>
-        </div>
-        <a href="#contact" class="btn-rouge">Essayer gratuitement<i class="chv" aria-hidden="true"></i></a>
-      </div>
-    </article>
-    <article class="public-card">
-      <div class="public-body">
-        <img class="public-thumb" src="vovinamadultes.webp" alt="Adultes pratiquant le Vovinam en démonstration" loading="lazy">
-        <span class="public-age">À partir de 11 ans</span>
-        <h3>Ados et Adultes</h3>
-        <p class="public-born">Nés en 2015 et avant</p>
-        <p class="public-slot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong>Vendredi</strong> · 18h00 – 19h00</span></p>
-        <div class="public-price">
-          <p class="tarif-price"><span class="tarif-num">170 €</span><span class="tarif-per">/ saison</span></p>
-          <p class="public-born">Soit 17 € par mois</p>
-          <ul class="public-info tarif-list">
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>1 cours par semaine</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Licence fédérale incluse (39 €)</span></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Assurance incluse</span></li>
-          </ul>
-        </div>
-        <a href="#contact" class="btn-rouge">Essayer gratuitement<i class="chv" aria-hidden="true"></i></a>
-      </div>
-    </article>
-  </div>
-    <div class="tar-card tar-bottom tar-bottom-pub">
-    <!-- Colonne gauche : Réduction familiale -->
-    <div class="tar-bottom-left">
-      <div class="tar-cat" style="font-size:1.1rem;font-weight:900;">Réduction familiale</div>
-      <hr class="tar-div" style="margin:10px 0 14px;">
-      <p style="font-size:.95rem;color:var(--texte-mid);margin-bottom:8px;">−30 € sur la cotisation de chaque membre supplémentaire du même foyer fiscal.</p>
-      <p style="font-size:.9rem;color:var(--texte-muted);font-style:italic;">Ex : 1 enfant (300 €) + 1 ado (170 €) = 470 € – 30 € = 440 €</p>
-    </div>
-    <!-- Séparateur vertical -->
-    <div class="tar-bottom-sep"></div>
-    <!-- Colonne droite : Prêt à vous inscrire -->
-    <div class="tar-bottom-right">
-      <p class="tar-cta-title" style="font-family:'Be Vietnam Pro',sans-serif;font-size:1.3rem;letter-spacing:.02em;color:var(--bleu);line-height:1;margin-bottom:8px;font-weight:900;text-transform:uppercase;">Prêt à vous inscrire ?</p>
-      <p style="font-size:.95rem;color:var(--texte-mid);font-style:italic;margin-bottom:20px;">Adhésion en ligne rapide et sécurisée — paiement par carte.</p>
-      <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:14px;height:14px;"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre<i class="chv" aria-hidden="true"></i></a>
-    </div>
-  </div>
-  <div class="public-notes">
-    <p>Tarifs indicatifs à confirmer à l'inscription. Paiement en 3x sans frais possible. Chèques ANCV et coupons sport acceptés.</p>
-    <p>* Pas de cours pendant les vacances scolaires.</p>
-    <p>** Pour les enfants de 7 à 10 ans, ils peuvent être amenés par les animateurs du périscolaire après l'école. Nous contacter pour remplir l'autorisation parentale de sortie.</p>
   </div>
 </section>
 
@@ -1816,6 +1876,44 @@
     b.textContent=ouvrir?'Masquer la carte':'Voir la carte';
     b.setAttribute('aria-expanded',ouvrir);
   });
+})();
+</script>
+<script id="cartes-ajuste">
+/* La photo a la hauteur des trois lignes ; sur ordinateur, les années font la longueur de l'horaire. */
+(function(){
+  /* Les cartes gardent le même dessin sur tous les écrans : largeur fixe, puis mise à l'échelle. */
+  function echelle(ordi){
+    var grille=document.querySelector('#public .public-grid'), cartes=grille.querySelectorAll('.public-card');
+    cartes.forEach(function(c){ c.style.zoom=''; c.style.width=''; c.style.justifySelf=''; });
+    var colonne=parseFloat(getComputedStyle(grille).gridTemplateColumns);
+    var ref=ordi?646:350, page=parseFloat(document.documentElement.style.zoom)||1;
+    var z=Math.min(colonne/ref, ordi ? Math.max(1,1/page) : 1.15);
+    if(ordi && window.innerWidth>1100) z=colonne/ref;
+    cartes.forEach(function(c){
+      c.style.width=ref+'px'; c.style.zoom=z;
+      c.style.justifySelf=(!ordi && colonne/ref>z) ? 'center' : 'start';
+    });
+  }
+  function ajuste(){
+    var ordi = window.matchMedia('(min-width:901px)').matches;
+    echelle(ordi);
+    document.querySelectorAll('#public .public-card').forEach(function(c){
+      var age=c.querySelector('.public-age'), nes=c.querySelector('.public-body>.public-born'), img=c.querySelector('.public-thumb'), h=c.querySelector('.public-slot span');
+      nes.style.letterSpacing='';
+      if(ordi){
+        nes.style.letterSpacing='0px';
+        nes.style.letterSpacing=((h.offsetWidth+25-nes.offsetWidth)/nes.textContent.length)+'px';
+      }
+      var haut=nes.offsetTop+nes.offsetHeight-age.offsetTop;
+      img.style.top=age.offsetTop+'px';
+      img.style.height=haut+'px';
+      img.style.width=ordi ? Math.round(haut*1.5)+'px' : '';
+    });
+  }
+  window.addEventListener('load',ajuste);
+  window.addEventListener('resize',ajuste);
+  if(document.fonts) document.fonts.ready.then(ajuste);
+  ajuste();
 })();
 </script>
 </body>
