@@ -1,0 +1,55 @@
+/* Calendrier : accueil et page calendrier.html */
+
+    .pe { margin-bottom: 18px; }
+    .pe-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 18px; }
+    .pe-filtres button { font: inherit; font-size: .82rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--bleu-mid); background: var(--blanc); color: var(--bleu); cursor: pointer; }
+    .pe-filtres button[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
+    .pe-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    .pe-liste li { display: flex; gap: 14px; align-items: center; background: var(--bleu-pale); border: 1px solid var(--bleu-mid); border-radius: 12px; padding: 12px 14px; }
+    .pe-date { flex: 0 0 68px; text-align: center; color: var(--bleu); font-weight: 800; line-height: 1.15; }
+    .pe-date b { display: block; font-size: 1.05rem; white-space: nowrap; }
+    .pe-date span { display: block; font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; }
+    .pe-corps { flex: 1; min-width: 0; }
+    .pe-titre { display: block; font-weight: 800; color: var(--bleu); font-size: .92rem; line-height: 1.3; }
+    .pe-lieu { display: block; font-size: .8rem; color: var(--texte-mid); margin-top: 3px; }
+    .pe-org { display: block; line-height: 1.3; margin-bottom: 3px; font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--rouge); }
+    .pe-lien { flex: 0 0 auto; font-size: .78rem; font-weight: 700; color: var(--bleu); white-space: nowrap; }
+    .pe-plus { display: block; margin: 14px auto 0; cursor: pointer; font-family: inherit; }
+    .pe-maj { margin: 10px 0 0; font-size: .82rem; color: var(--texte-muted); font-style: italic; }
+    .pe-org-m, .pe-aide { display: none; }
+    .pe-logo { flex: 0 0 auto; width: 40px; height: 40px; object-fit: contain; background: var(--blanc); border-radius: 6px; padding: 2px; box-sizing: border-box; }
+    @media (max-width: 900px) {
+      /* mobile : cases compactes, toute la case ouvre la page officielle */
+      .pe-filtres { flex-wrap: nowrap; gap: 4px; margin: 20px 0 12px; }
+      .pe-filtres button { flex: 1 1 auto; white-space: nowrap; padding: 6px 4px; font-size: clamp(.6rem, 2.9vw, .76rem); }
+      .pe-liste { grid-template-columns: minmax(0,1fr); gap: 6px; }
+      .pe-liste li { position: relative; gap: 8px; padding: 8px 10px; border-radius: 10px; }
+      .pe-date { flex-basis: 52px; }
+      .pe-date b { font-size: .94rem; }
+      .pe-logo { width: 24px; height: 24px; margin-right: -2px; }
+      .pe-date span { font-size: .6rem; letter-spacing: .04em; }
+      .pe-date span i { display: none; }
+      .pe-org, .pe-voir { display: none; }
+      .pe-titre { font-size: .79rem; text-wrap: balance; line-height: 1.25; }
+      .pe-lieu { font-size: .72rem; margin-top: 1px; line-height: 1.3; }
+      .pe-org-m { display: inline; font-weight: 700; color: var(--rouge); }
+      .pe-lien { font-size: 0; text-decoration: none; position: absolute; inset: 0; z-index: 1; }
+      .pe-liste li::after { content: '›'; flex: 0 0 auto; font-size: 1.5rem; font-weight: 800; line-height: 1; color: var(--bleu); }
+      .pe-liste li:active { background: var(--bleu-mid); }
+      .pe { margin-bottom: 14px; }
+      .pe-plus { margin-top: 12px; }
+      .pe-maj { margin: 10px 0 0; font-size: .74rem; line-height: 1.45; }
+      .pe-aide { display: block; margin: 0 0 8px; font-size: .76rem; color: var(--texte-muted); text-align: center; }
+      .pe-lien::after { content: ''; position: absolute; inset: 0; }
+    }
+  
+
+    .co { border-top: 1px solid var(--bleu-mid); padding-top: 18px; }
+    .co-titre { font-family: 'Be Vietnam Pro', sans-serif; font-size: 1.05rem; font-weight: 800; color: var(--bleu); margin: 0 0 14px; }
+    .co-liens { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+    .co-liens a { display: block; text-decoration: none; background: var(--bleu-pale); border: 1px solid var(--bleu-mid); border-radius: 10px; padding: 10px 14px; scroll-margin-top: 90px; }
+    .co-liens a span { display: block; font-size: .6rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--rouge); }
+    .co-liens a b { display: block; font-size: .88rem; color: var(--bleu); margin-top: 2px; }
+    .co-texte { margin: 14px 0 0; font-size: .84rem; line-height: 1.55; color: var(--texte-muted); }
+    @media (max-width: 900px) { .co { padding-top: 14px; } .co-titre { margin-bottom: 10px; } .co-liens { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; } .co-liens a { padding: 8px 10px; } .co-liens a b { font-size: .78rem; } .co-texte { font-size: .76rem; } }
+  

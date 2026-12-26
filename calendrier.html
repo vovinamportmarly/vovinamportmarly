@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendrier — VDST Port-Marly, Vovinam Việt Võ Đạo</title>
+<!-- Vignette affichée quand on partage un lien du site -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VDST Port-Marly">
+<meta property="og:title" content="Calendrier — VDST Port-Marly">
+<meta property="og:image" content="https://vovinamportmarly.fr/partage-vdst.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo VDST Port-Marly, Vovinam Việt Võ Đạo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Calendrier du VDST Port-Marly : compétitions, stages et passages de grade de Vovinam Việt Võ Đạo.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bleu:        #1B3A8C;
+    --bleu-clair:  #2E5BB8;
+    --bleu-pale:   #EEF3FB;
+    --bleu-mid:    #D6E2F5;
+    --rouge:       #C8102E;
+    --jaune:       #F5C518;
+    --blanc:       #FFFFFF;
+    --texte:       #1A2645;
+    --texte-mid:   #3D5080;
+    --texte-muted: #7A8BAD;
+    --gris-fond:   #F7F9FD;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--blanc);
+    color: var(--texte);
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* NAV — identique au site principal */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 14px 60px; background: rgba(255,255,255,0.96); backdrop-filter: blur(14px); border-bottom: 2px solid var(--bleu-mid); box-shadow: 0 2px 20px rgba(27,58,140,0.08); transition: padding 0.3s; }
+  .nav-logo { display: flex; align-items: center; gap: 14px; text-decoration: none; }
+  .nav-logo img { width: 46px; height: 46px; object-fit: contain; border-radius: 50%; }
+  .nav-logo-text strong { font-family: 'Be Vietnam Pro', sans-serif; font-size: 1.2rem; letter-spacing: .1em; color: var(--bleu); display: block; line-height: 1.1; }
+  .nav-logo-text span { font-family: 'Be Vietnam Pro', sans-serif; font-size: .85rem; letter-spacing: .15em; color: var(--rouge); text-transform: uppercase; font-weight: 500; }
+  .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+  .nav-links a { font-family: 'Be Vietnam Pro', sans-serif; font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: var(--texte-mid); text-decoration: none; transition: color .2s; position: relative; padding-bottom: 3px; white-space: nowrap; }
+  .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--rouge); transition: width .3s; }
+  .nav-links a:hover { color: var(--bleu); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-cta { font-family: 'Be Vietnam Pro', sans-serif !important; font-size: .56rem !important; color: var(--blanc) !important; background: var(--rouge); padding: 11px 20px; border-radius: 8px; font-weight: 700; line-height: 1; letter-spacing: .12em; transition: background .2s, transform .2s !important; }
+  .nav-links a.nav-cta { padding: 11px 20px; }
+  .nav-cta:hover { background: #a50d25 !important; transform: translateY(-1px); }
+  .nav-cta::after { display: none !important; }
+
+  /* BURGER + MENU MOBILE — identiques au site principal */
+  .burger-btn { display: none; background: none; border: none; cursor: pointer; padding: 8px; color: var(--texte-mid); flex-direction: column; gap: 5px; align-items: center; justify-content: center; border-radius: 4px; transition: background .2s; flex-shrink: 0; }
+  .burger-btn:hover { background: var(--bleu-pale); }
+  .burger-btn span { display: block; width: 24px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .3s ease, opacity .3s ease; transform-origin: center; }
+  .burger-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .burger-btn.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .burger-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; position: fixed; top: 75px; left: 0; right: 0; z-index: 99; background: rgba(255,255,255,0.97); backdrop-filter: blur(14px); border-bottom: 2px solid var(--bleu-mid); box-shadow: 0 6px 24px rgba(27,58,140,0.13); max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .nav-mobile.open { max-height: 640px; }
+  .nav-mobile ul { list-style: none; padding: 8px 0 12px; }
+  .nav-mobile ul li a { display: flex; align-items: center; min-height: 52px; padding: 0 28px; font-family: 'Be Vietnam Pro', sans-serif; font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--texte-mid); text-decoration: none; border-bottom: 1px solid var(--bleu-mid); transition: color .2s, background .2s; font-weight: 500; }
+  .nav-mobile ul li:last-child a { border-bottom: none; }
+  .nav-mobile ul li a:hover, .nav-mobile ul li a:active { color: var(--bleu); background: var(--bleu-pale); }
+  .nm-cta { display: flex !important; justify-content: center; margin: 10px 28px 4px !important; border-radius: 8px !important; background: var(--rouge) !important; color: var(--blanc) !important; border-bottom: none !important; font-weight: 700 !important; transition: background .2s !important; }
+  .nm-cta:hover { background: #a50d25 !important; color: var(--blanc) !important; }
+  .nm-membre { display: flex !important; justify-content: center; margin: 4px 28px !important; border-radius: 2px !important; background: var(--bleu-pale) !important; color: var(--bleu) !important; border-bottom: none !important; font-weight: 700 !important; }
+  .nm-socials { display: flex; gap: 20px; padding: 12px 28px 14px; border-top: 1px solid var(--bleu-mid); margin-top: 4px; }
+  .nm-socials a { color: var(--texte-mid); transition: color .2s; }
+  .nm-socials a:hover { color: var(--bleu); }
+
+
+
+  /* PAGE HEADER (style article-header réutilisé) */
+  .page-wrap { padding-top: 90px; }
+  .page-header {
+    background: var(--bleu);
+    padding: 64px 80px 56px;
+    border-bottom: 3px solid var(--jaune);
+  }
+  .page-back {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'Be Vietnam Pro', sans-serif; font-size: .52rem;
+    letter-spacing: .14em; text-transform: uppercase;
+    color: rgba(255,255,255,.6); text-decoration: none;
+    transition: color .2s; margin-bottom: 28px;
+  }
+  .page-back:hover { color: var(--blanc); }
+  .page-eyebrow {
+    font-family: 'Be Vietnam Pro', sans-serif; font-size: .54rem; letter-spacing: .26em;
+    text-transform: uppercase; color: var(--jaune); display: flex; align-items: center;
+    gap: 10px; margin-bottom: 14px; font-weight: 700;
+  }
+  .page-title {
+    font-family: 'Be Vietnam Pro', sans-serif; font-size: clamp(2.2rem,4.2vw,4.2rem);
+    font-weight: 900; color: var(--blanc); line-height: 1.1;
+    max-width: 760px; margin-bottom: 14px; text-transform: uppercase;
+  }
+  .page-sub { font-size: 1rem; color: rgba(255,255,255,.65); max-width: 620px; }
+
+  /* SECTION / GRID (repris d'index.html) */
+  .sec { padding: 72px 80px 96px; }
+  .actu-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+  .actu-card { background: var(--blanc); border: 1px solid var(--bleu-mid); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column; transition: all .25s; }
+  .actu-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(27,58,140,.12); }
+  .actu-img-ph { width: 100%; aspect-ratio: 16/9; background: var(--bleu-pale); display: flex; align-items: center; justify-content: center; }
+  .actu-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
+  .actu-body { padding: 20px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+  .actu-tag { font-family: 'Be Vietnam Pro', sans-serif; font-size: .46rem; letter-spacing: .18em; text-transform: uppercase; color: var(--rouge); font-weight: 700; margin-bottom: 8px; }
+  .actu-title { font-family: 'Be Vietnam Pro', sans-serif; font-size: 1.05rem; font-weight: 900; color: var(--bleu); line-height: 1.25; margin-bottom: 10px; }
+  .actu-date { font-size: .78rem; color: var(--texte-muted); margin-bottom: 10px; }
+  .actu-excerpt { font-size: .88rem; color: var(--texte-mid); line-height: 1.6; flex: 1; }
+  .actu-footer { margin-top: 16px; display: flex; justify-content: flex-end; }
+  .actu-lire { font-family: 'Be Vietnam Pro', sans-serif; font-size: .52rem; letter-spacing: .12em; text-transform: uppercase; color: var(--bleu); font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 5px; transition: gap .2s; }
+  .actu-lire:hover { gap: 9px; color: var(--rouge); }
+
+  .mbar { display: none; }
+
+  /* navigation : largeurs intermédiaires */
+  @media(max-width:1250px){
+    nav { padding: 12px 28px; }
+    .nav-links { gap: 16px; }
+    .nav-logo-text strong { font-size: 1rem; }
+    .nav-logo-text span { font-size: .66rem; }
+    .nav-cta, .nav-links a.nav-cta { padding: 10px 14px; }
+    .palm-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media(min-width:901px) and (max-width:1060px){
+    .nav-links { gap: 11px; }
+    .nav-links a { font-size: .52rem; letter-spacing: .1em; }
+    .nav-logo-text span { display: none; }
+  }
+
+  /* MOBILE */
+  /* MOBILE */
+  @media(max-width:900px){
+    nav{padding:11px 18px;}
+    .nav-links{display:none;}
+    .burger-btn{display:flex;}
+    .nav-mobile{display:block;}
+    .nav-logo-text strong{font-size:.85rem;}
+    .nav-logo-text span{white-space:nowrap;font-size:.6rem;}
+    .page-header{padding:48px 22px 40px;}
+    .sec{padding:48px 22px 60px;}
+    .actu-grid{grid-template-columns:1fr;}
+    body{padding-bottom:70px;}
+    .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:98;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:2px solid var(--bleu-mid);box-shadow:0 -6px 24px rgba(27,58,140,.12);}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;font-family:'Be Vietnam Pro',sans-serif;font-weight:700;text-decoration:none;font-size:.8rem;padding:13px 10px;}
+    .mbar-call{flex:0 0 34%;color:var(--bleu);border:2px solid var(--bleu-mid);background:var(--blanc);}
+    .mbar-cta{flex:1;color:var(--blanc);background:var(--rouge);}
+  }
+
+  /* LISIBILITÉ MOBILE : aucun texte sous ~10,5 px */
+  @media(max-width:900px){
+    .actu-lire{display:inline-flex;align-items:center;min-height:36px;}
+  }
+
+  /* COINS ARRONDIS (photos et cartes) */
+  .actu-card { border-radius: 14px; }
+
+  /* ============ REFONTE DU DESIGN (même univers que l'accueil) ============ */
+  .page-wrap { padding-top: 78px; }
+  .page-header { background: linear-gradient(135deg, var(--bleu) 0%, var(--bleu-clair) 55%, #4A72C8 100%); padding: 52px 80px 56px; border-bottom: 0; position: relative; overflow: hidden; }
+  .page-header::before { content: ''; position: absolute; width: 650px; height: 650px; border-radius: 50%; border: 1px solid rgba(255,255,255,.07); top: -220px; right: -180px; pointer-events: none; }
+  .page-header > * { position: relative; z-index: 1; }
+  .page-back { font-size: .66rem; font-weight: 600; color: rgba(255,255,255,.85); padding: 8px 16px; border: 1.5px solid rgba(255,255,255,.35); border-radius: 999px; margin-bottom: 26px; }
+  .page-back:hover { background: rgba(255,255,255,.14); }
+  .page-eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .22em; }
+  .page-eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--jaune); flex-shrink: 0; }
+  .page-title { line-height: 1.02; }
+  .page-sub { font-size: 1.08rem; color: rgba(255,255,255,.88); }
+
+  .sec { padding: 46px 80px 40px; }
+  .actu-filtres { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 26px; }
+  .actu-filtre { cursor: pointer; font-family: 'Be Vietnam Pro', sans-serif; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--bleu-mid); background: var(--blanc); color: var(--bleu); transition: all .2s; }
+  .actu-filtre:hover { border-color: var(--bleu); background: var(--bleu-pale); }
+  .actu-filtre.active { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
+
+  .actu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .actu-card { border-radius: 14px; }
+  .actu-card[hidden] { display: none; }
+  .actu-tag { display: inline-block; align-self: flex-start; font-size: .66rem; letter-spacing: .14em; background: var(--bleu-pale); padding: 4px 12px; border-radius: 999px; margin-bottom: 12px; }
+  .actu-title { font-size: 1.12rem; }
+  .actu-excerpt { font-size: .92rem; }
+  .actu-lire { font-size: .68rem; }
+  /* premier article mis en avant */
+  .actu-card.featured { grid-column: 1 / -1; flex-direction: row; }
+  .actu-card.featured .actu-img, .actu-card.featured .actu-img-ph { width: 46%; aspect-ratio: auto; min-height: 300px; flex-shrink: 0; }
+  .actu-card.featured .actu-body { padding: 34px 38px; justify-content: center; }
+  .actu-card.featured .actu-title { font-size: 1.6rem; }
+  .actu-card.featured .actu-excerpt { flex: 0 1 auto; font-size: 1rem; }
+
+  /* bande « Première séance offerte » */
+  .essai .btn-blanc, .essai .btn-helloasso { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; transition: all .2s; }
+  .essai .btn-helloasso svg { width: 14px; height: 14px; flex-shrink: 0; }
+  .essai { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 36px; flex-wrap: wrap; margin: 46px 80px; padding: 46px 54px; border-radius: 18px; background: linear-gradient(135deg, #0f2260 0%, var(--bleu) 55%, #2a4fa8 100%); box-shadow: 0 18px 44px rgba(27,58,140,.22); }
+  .essai::after { content: ''; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; border: 1px solid rgba(255,255,255,.10); pointer-events: none; }
+  .essai h3 { font-family: 'Be Vietnam Pro', sans-serif; font-size: clamp(1.6rem,2.6vw,2.4rem); font-weight: 900; letter-spacing: .02em; line-height: 1.05; text-transform: uppercase; color: var(--blanc); margin-bottom: 8px; }
+  .essai p { color: rgba(255,255,255,.86); font-size: 1rem; }
+  .essai-btns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 12px; position: relative; z-index: 1; }
+  .essai .essai-btns a { min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; white-space: nowrap; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; padding: 15px 30px; border-radius: 8px; font-weight: 700; }
+  .essai .btn-blanc { background: var(--jaune); color: var(--bleu); border: 2px solid var(--jaune); }
+  .essai .btn-blanc:hover { background: #ffd84a; border-color: #ffd84a; }
+  .essai .btn-helloasso { background: transparent; color: var(--blanc); border: 2px solid rgba(255,255,255,.7); }
+  .essai .btn-helloasso:hover { background: rgba(255,255,255,.14); border-color: var(--blanc); }
+
+  @media(max-width:900px){
+    .page-wrap { padding-top: 66px; }
+    .page-header { padding: 32px 22px 36px; }
+    .sec { padding: 30px 22px 24px; }
+    .actu-filtres { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-left: -22px; margin-right: -22px; padding: 0 22px; }
+    .actu-filtres::-webkit-scrollbar { display: none; }
+    .actu-filtre { white-space: nowrap; padding: 8px 14px; font-size: .66rem; }
+    .actu-grid { grid-template-columns: 1fr; }
+    .actu-card.featured { flex-direction: column; }
+    .actu-card.featured .actu-img, .actu-card.featured .actu-img-ph { width: 100%; min-height: 0; aspect-ratio: 16/9; }
+    .actu-card.featured .actu-body { padding: 20px 22px 24px; }
+    .actu-card.featured .actu-title { font-size: 1.15rem; }
+    .actu-card.featured .actu-excerpt { font-size: .92rem; }
+    .essai { margin: 26px 18px; padding: 30px 22px; border-radius: 16px; flex-direction: column; align-items: flex-start; }
+    .essai h3 { font-size: 1.6rem; }
+    .essai .essai-btns { grid-auto-flow: row; grid-auto-columns: minmax(0,1fr); width: 100%; }
+    .essai .essai-btns a { font-size: clamp(.5rem,2.9vw,.68rem); letter-spacing: .04em; padding: 15px 8px; }
+  }
+
+  /* Pied de page */
+  footer { background: var(--bleu); border-top: 3px solid var(--jaune); padding: 28px 80px 18px; font-family: 'Be Vietnam Pro', sans-serif; }
+  .ft-top { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 36px; }
+  .ft-id { display: flex; align-items: center; gap: 22px; }
+  .ft-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .ft-brand img { width: 42px; height: 42px; object-fit: contain; border-radius: 50%; border: 2px solid rgba(255,255,255,.2); }
+  .ft-brand strong { font-size: 1rem; letter-spacing: .1em; color: var(--blanc); display: block; line-height: 1; }
+  .ft-brand span { font-size: .66rem; letter-spacing: .16em; color: var(--jaune); text-transform: uppercase; margin-top: 4px; display: block; }
+  .ft-social { display: flex; gap: 8px; }
+  .ft-social a { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,.22); color: rgba(255,255,255,.8); display: flex; align-items: center; justify-content: center; transition: background .2s, color .2s, border-color .2s; }
+  .ft-social a:hover { background: var(--jaune); border-color: var(--jaune); color: var(--bleu); }
+  .ft-social svg { width: 17px; height: 17px; }
+  .ft-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
+  .ft-nav a, .ft-legal a { font-size: .84rem; color: rgba(255,255,255,.72); text-decoration: none; transition: color .2s; }
+  .ft-nav a:hover, .ft-legal a:hover { color: var(--blanc); }
+  .ft-cta { background: var(--jaune); color: var(--bleu); font-size: .8rem; font-weight: 800; text-decoration: none; padding: 11px 22px; border-radius: 999px; white-space: nowrap; transition: transform .2s; }
+  .ft-cta:hover { transform: translateY(-1px); }
+  .ft-bottom { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+  .ft-copy { font-size: .74rem; color: rgba(255,255,255,.5); }
+  .ft-legal { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .ft-legal a { font-size: .76rem; color: rgba(255,255,255,.5); }
+  @media(max-width:1200px){
+    .ft-top { grid-template-columns: 1fr auto; row-gap: 18px; }
+    .ft-nav { grid-column: 1/-1; order: 3; justify-content: flex-start; }
+  }
+  @media(max-width:900px){
+    footer { padding: 26px 22px 16px; }
+    .ft-top { grid-template-columns: 1fr; gap: 18px; }
+    .ft-id { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .ft-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+    .ft-nav a { font-size: .86rem; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .ft-cta { text-align: center; font-size: clamp(.7rem, 3.4vw, .85rem); padding: 13px 18px; }
+    .ft-bottom { flex-direction: column-reverse; align-items: flex-start; gap: 10px; margin-top: 18px; }
+    .ft-legal a { padding: 4px 0; }
+  }
+  /* sous-menu « Le Vovinam » (mobile) */
+  .nm-ligne { display: flex; align-items: stretch; border-bottom: 1px solid var(--bleu-mid); }
+  .nav-mobile ul li .nm-ligne a { flex: 1; border-bottom: 0; }
+  .nm-fleche { width: 72px; flex: 0 0 72px; display: flex; align-items: center; justify-content: center; background: none; border: 0; border-left: 1px solid var(--bleu-mid); color: var(--bleu); cursor: pointer; }
+  .nm-fleche svg { transition: transform .25s; }
+  .nm-sous-ouvert .nm-fleche svg { transform: rotate(180deg); }
+  .nm-sous-ouvert .nm-fleche { background: var(--bleu-pale); }
+  .nav-mobile ul.nm-sous { display: none; padding: 0; background: var(--bleu-pale); }
+  .nav-mobile .nm-sous-ouvert ul.nm-sous { display: block; }
+  .nav-mobile ul.nm-sous li a { min-height: 48px; padding-left: 46px; border-bottom: 1px solid var(--bleu-mid); color: var(--bleu); }
+  .nav-mobile.open { max-height: calc(100vh - 75px); max-height: calc(100dvh - 75px); overflow-y: auto; }
+  /* menus déroulants (ordinateur) */
+  .nav-links .dd { position: relative; display: flex; align-items: center; gap: 2px; }
+  .dd-fleche { background: none; border: 0; padding: 8px 3px; color: var(--bleu); cursor: pointer; display: flex; }
+  .dd-fleche svg { transition: transform .2s; }
+  .dd:hover .dd-fleche svg, .dd:focus-within .dd-fleche svg, .dd.dd-open .dd-fleche svg { transform: rotate(180deg); }
+  .nav-links .dd-sous { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 14px; list-style: none; visibility: hidden; opacity: 0; transition: opacity .15s, visibility .15s; z-index: 120; }
+  .dd:hover .dd-sous, .dd:focus-within .dd-sous, .dd.dd-open .dd-sous { visibility: visible; opacity: 1; }
+  .dd-sous ul { list-style: none; background: #fff; border: 1px solid var(--bleu-mid); border-radius: 12px; box-shadow: 0 10px 30px rgba(27,58,140,.14); padding: 6px; min-width: 210px; }
+  .nav-links .dd-sous a { display: block; padding: 11px 14px; border-radius: 8px; }
+  .nav-links .dd-sous a::after { display: none; }
+  .nav-links .dd-sous a:hover, .nav-links .dd-sous a:focus-visible { background: var(--bleu-pale); color: var(--bleu); }
+  /* pied : essai sur une ligne */
+  .ft-nav a[href$="#contact"] { white-space: nowrap; grid-column: 1 / -1; }
+  /* pied : rubriques et sous-rubriques */
+  footer .ft-nav { grid-column: 1 / -1; order: 3; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 24px; margin-top: 4px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.12); }
+  @media(min-width:901px){ footer .ft-top { grid-template-columns: 1fr auto; row-gap: 18px; } footer .ft-cta { justify-self: end; } }
+  .ft-titre { display: flex; align-items: center; }
+  footer .ft-nav .ft-titre a { color: var(--blanc); font-weight: 700; }
+  .ft-fleche { display: none; }
+  .ft-col ul { list-style: none; margin: 8px 0 0; padding: 0; }
+  .ft-col li { margin: 0; }
+  footer .ft-nav .ft-col li a { display: inline-block; font-size: .78rem; padding: 3px 0; border: 0; white-space: normal; }
+  footer .ft-nav > a { grid-column: 1 / -1; color: var(--jaune); font-weight: 700; }
+  @media(max-width:900px){
+    footer .ft-nav { display: block; margin: 0; padding: 0; border-top: 0; }
+    .ft-col { border-bottom: 1px solid rgba(255,255,255,.1); }
+    footer .ft-nav .ft-titre a { flex: 1; border: 0; padding: 12px 0; }
+    .ft-fleche { display: flex; width: 48px; height: 44px; align-items: center; justify-content: flex-end; background: none; border: 0; color: var(--blanc); cursor: pointer; }
+    .ft-fleche svg { transition: transform .2s; }
+    .ft-ouvert .ft-fleche svg { transform: rotate(180deg); }
+    .ft-col ul { display: none; margin: 0 0 8px; padding-left: 14px; }
+    .ft-ouvert ul { display: block; }
+    footer .ft-nav .ft-col li a { display: block; font-size: .82rem; padding: 9px 0; }
+    footer .ft-nav > a { display: block; border: 0; padding: 14px 0 4px; }
+  }
+  /* pied : bouton d'essai */
+  .ft-actions { display: flex; flex-direction: column; gap: 10px; }
+  footer .ft-essai { display: block; text-align: center; background: var(--rouge); color: #fff; font-size: clamp(.7rem, 3.4vw, .85rem); font-weight: 800; text-decoration: none; padding: 13px 18px; border-radius: 999px; white-space: nowrap; transition: transform .2s; }
+  footer .ft-essai:hover { transform: translateY(-1px); }
+  footer .ft-nav > a { display: none; }
+  @media(min-width:901px){
+    .ft-actions { flex-direction: row; justify-self: end; align-items: center; }
+    footer .ft-essai { font-size: .8rem; padding: 11px 22px; }
+  }
+  /* pied : bas sur mobile */
+  @media(max-width:900px){
+    footer .ft-bottom { align-items: stretch; text-align: center; }
+    footer .ft-legal { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+    footer .ft-legal a { padding: 8px 0; }
+  }
+  /* pied : colonne « Liens utiles » (ordinateur) */
+  footer .ft-nav .ft-utiles { display: none; }
+  @media(min-width:901px){
+    footer .ft-nav { grid-template-columns: repeat(4, minmax(0, max-content)) 1fr; gap: 18px clamp(16px, 3.6vw, 56px); }
+    footer .ft-nav .ft-utiles { display: block; justify-self: end; width: 150px; text-align: center; }
+    .ft-utiles .ft-titre { justify-content: center; }
+    footer .ft-bottom .ft-legal { display: none; }
+    footer .ft-bottom { justify-content: center; }
+    footer .ft-copy { font-size: .86rem; color: rgba(255,255,255,.7); text-align: center; }
+  }
+  .ft-utiles strong { font-size: .84rem; color: var(--blanc); }
+  /* pied : infos pratiques */
+  .ft-infos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+  footer .ft-infos a { font-size: .84rem; color: #fff; text-decoration: none; }
+  footer .ft-infos a:hover { color: var(--jaune); }
+  .ft-infos + .ft-bottom { margin-top: 14px; }
+  @media(max-width:900px){
+    .ft-infos { flex-direction: column; align-items: center; gap: 0; margin-top: 14px; padding-top: 10px; text-align: center; }
+    footer .ft-infos a { padding: 8px 0; }
+    footer .ft-infos + .ft-bottom { margin-top: 10px; }
+  }
+  /* hauts de page : même hauteur (ordinateur) */
+  @media(min-width:901px){
+    body .page-header, body .article-header { min-height: 482px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  }
+</style>
+<style id="carte-essai">
+  /* carte d'essai : même texte partout, un seul bouton (« Devenir membre » est dans le pied de page) */
+  html body .essai .essai-btns .btn-helloasso { display: none; }
+  .essai-br { display: none; }
+  @media (max-width: 900px) { .essai-br { display: inline; } html body .essai h3 { font-size: min(4.6vw, 1.25rem) !important; } }
+  /* carte moins haute */
+  @media (min-width: 901px) {
+    html body .essai { padding: 24px 36px; margin-top: 24px; margin-bottom: 24px; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 28px; }
+    html body .essai h3 { font-size: clamp(1.15rem, 1.7vw, 1.55rem); margin-bottom: 6px; }
+    html body .essai p { font-size: .9rem; margin: 0; }
+    html body .essai .essai-btns { flex: 0 0 auto; }
+    html body .essai .essai-btns a { min-height: 46px; padding: 11px 22px; }
+  }
+  @media (max-width: 900px) {
+    html body .essai { padding: 18px 16px; margin-top: 16px; margin-bottom: 16px; gap: 12px; }
+    html body .essai h3 { margin-bottom: 6px; }
+    html body .essai p { font-size: .8rem; line-height: 1.45; margin: 0; }
+    html body .essai .essai-btns a { min-height: 44px; padding: 10px 8px; }
+  }
+  /* ordinateur : le bouton prend la hauteur des deux lignes de texte */
+  @media (min-width: 901px) {
+    html body .essai { align-items: flex-end; }
+    html body .essai p { line-height: 1.5; }
+    html body .essai .essai-btns a { height: 2.7rem; min-height: 0; padding-top: 0; padding-bottom: 0; }
+  }
+  @media (max-width: 900px) { html body .essai p { font-size: min(2.75vw, .8rem); } }
+  /* bouton d'essai en rouge, comme partout sur le site */
+  html body .essai .essai-btns .btn-blanc { background: var(--rouge); border-color: var(--rouge); color: #fff; }
+  html body .essai .essai-btns .btn-blanc:hover { filter: brightness(1.12); }
+</style>
+<style id="chevrons">
+  /* un seul style de flèche : le chevron, sur toutes les cases avec un lien */
+  .chv { display: inline-block; width: .5em; height: .5em; flex: 0 0 auto; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: rotate(45deg); pointer-events: none; font-size: 14px; }
+  html body a:has(> .chv:not(.chv-i)) { position: relative; padding-left: 30px !important; padding-right: 30px !important; }
+  html body a > .chv:not(.chv-i) { position: absolute; right: 14px; top: 50%; margin-top: -.25em; }
+  .chv-i { margin-left: 7px; margin-right: 3px; vertical-align: 1px; }
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 8px !important; padding-right: 22px !important; }
+    html body .hero-actions a > .chv { right: 9px; }
+    html body .hero-actions a:has(> .chv) { white-space: normal; letter-spacing: .03em !important; line-height: 1.3; }
+    html body a:has(> .chv:not(.chv-i)) { white-space: normal; }
+  }
+  /* haut de page sur mobile : boutons étroits, le chevron suit le texte */
+  @media (max-width: 900px) {
+    html body .hero-actions a:has(> .chv) { padding-left: 6px !important; padding-right: 6px !important; }
+    html body .hero-actions a > .chv { position: static; margin: 0 2px 0 6px; flex: 0 0 auto; font-size: 11px; }
+  }
+</style>
+<style id="haut-mobile">
+  @media (max-width:900px){
+    html body section.hero, html body section.page-hero, html body div.page-hero, html body div.page-header, html body div.article-header { box-sizing:border-box; height:auto!important; min-height:433px!important; }
+    html body div.page-header, html body div.article-header { background:#0e1e54!important; }
+    html body div.page-header, html body div.article-header { min-height:367px!important; padding-bottom:28px!important; }
+  }
+</style>
+<style id="harmonie-ordi">
+  @media (min-width:901px){
+    html body div.page-header, html body div.article-header { background:#0e1e54!important; }
+    html body div.page-header, html body div.article-header { box-sizing:border-box!important; height:auto!important; min-height:346px!important; padding-top:32px!important; padding-bottom:28px!important; }
+    html body div.page-header h1 { font-size:56px!important; }
+    html body div.page-header, html body div.article-header { padding-left:60px!important; }
+  }
+</style>
+<script id="echelle">
+/* Ordinateur : même mise en page sur tous les écrans, agrandie ou réduite à partir de 1440 px de large */
+(function(){
+  function ajuster(){
+    var l = window.innerWidth;
+    document.documentElement.style.zoom = l > 900 ? Math.min(1.35, Math.max(0.85, l / 1440)) : '';
+  }
+  ajuster();
+  window.addEventListener('resize', ajuster);
+})();
+</script>
+<style id="ecart-ordi">
+@media (min-width:901px) {
+  html body div.page-header + section.sec { padding-top:24px!important; }
+}
+</style>
+<style id="marge-60">
+/* Ordinateur : tout commence à 60 px à gauche, sous le logo */
+@media (min-width:901px) {
+  html body > section.sec, html body > section#origines, html body > section#fondation, html body > section#le-sang, html body > section#conseil { padding-left:60px!important; padding-right:60px!important; }
+  html body > footer { padding-left:60px!important; padding-right:60px!important; }
+  html body > .essai { margin-left:60px!important; margin-right:60px!important; max-width:none!important; }
+  html body > .pval-grid { padding-left:60px!important; padding-right:60px!important; }
+  html body > .gnav .gnav-in { padding-left:60px!important; }
+  html body > header.legal-head { padding-left:60px!important; }
+  html body > main.legal-body { margin-left:0!important; padding-left:60px!important; }
+}
+</style>
+<style id="menu-lisible">
+/* Titres du menu plus lisibles sur ordinateur (l'échelle proportionnelle de la page fait le reste) */
+@media (min-width:901px) {
+  html body nav .nav-links { gap:clamp(12px,1.7vw,28px); }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.94rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links .nav-cta { font-size:.86rem!important; letter-spacing:.03em!important; white-space:nowrap; }
+  html body nav .nav-links a[title="Facebook"] svg, html body nav .nav-links a[title="Instagram"] svg { width:24px; height:24px; }
+  html body nav .nav-links a[title="Facebook"], html body nav .nav-links a[title="Instagram"] { display:flex; }
+}
+/* petites fenêtres : un peu plus serré pour ne pas toucher le logo */
+@media (min-width:901px) and (max-width:999px) {
+  html body nav .nav-links { gap:10px; }
+  html body nav .nav-links > li > a:not(.nav-cta), html body nav .nav-links .dd > a { font-size:.86rem!important; letter-spacing:.01em!important; }
+  html body nav .nav-links .nav-cta { font-size:.8rem!important; padding-left:14px; padding-right:14px; }
+}
+/* menu déplié sur téléphone */
+@media (max-width:900px) {
+  html body .nav-mobile ul li a { font-size:1rem!important; letter-spacing:.05em!important; }
+  html body .nav-mobile ul.nm-sous li a { font-size:.94rem!important; letter-spacing:.04em!important; }
+}
+</style>
+<style id="page-calendrier">
+  #calendrier { position: relative; overflow: hidden; background-color: var(--blanc); }
+  #calendrier::before { content: none; }
+  #calendrier > * { position: relative; z-index: 1; }
+@media (max-width: 900px) { .pe-lien .chv { display: none; } }
+  html:not(#_):not(#__) body #calendrier #prochains{margin-bottom:0!important}
+  html:not(#_):not(#__) body #calendrier .co{padding-top:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-titre{margin-bottom:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-liens{gap:15px!important}
+  html:not(#_):not(#__) body #calendrier .co-texte,html:not(#_):not(#__) body #philosophie .philo-quote{margin-top:15px!important}
+  html:not(#_):not(#__) body #calendrier #prochains{margin-bottom:0!important}
+  html:not(#_):not(#__) body #calendrier .co{padding-top:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-titre{margin-bottom:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-liens{gap:10px!important}
+  html:not(#_):not(#__) body #calendrier .co-texte,html:not(#_):not(#__) body #philosophie .philo-quote{margin-top:10px!important}
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval,html:not(#_):not(#__):not(#___) body #calendrier li,html:not(#_):not(#__):not(#___) body #public .public-card,html:not(#_):not(#__):not(#___) body div.tar-card{border-radius:14px!important}
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval,html:not(#_):not(#__):not(#___) body #calendrier li,html:not(#_):not(#__):not(#___) body #public .public-card,html:not(#_):not(#__):not(#___) body div.tar-card{border-radius:14px!important}
+html body #calendrier .pe-filtres{margin-top:0;}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="logo-vdst.webp" alt="Logo VDST Port-Marly">
+    <div class="nav-logo-text">
+      <strong>VDST Port-Marly</strong>
+      <span>Vovinam Việt Võ Đạo</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li class="dd"><a href="techniques.html">Le Vovinam</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="histoirevovinam.html" onclick="this.blur()">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie" onclick="this.blur()">Philosophie</a></li>
+        <li><a href="grades-enfants.html" onclick="this.blur()">Programme enfants</a></li>
+        <li><a href="grades.html" onclick="this.blur()">Programme adultes</a></li>
+        <li><a href="lexique.html" onclick="this.blur()">Lexique</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#public">Le club</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="index.html#public" onclick="this.blur()">Horaires et tarifs</a></li>
+        <li><a href="professeur.html" onclick="this.blur()">Notre professeur</a></li>
+        <li><a href="index.html#contact" onclick="this.blur()">Contact et accès</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="actualites.html" onclick="this.blur()">Actualités</a></li>
+        <li><a href="index.html#galerie" onclick="this.blur()">Galerie</a></li>
+      </ul></div>
+    </li>
+    <li class="dd"><a href="calendrier.html">Calendrier</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="dd-sous"><ul>
+        <li><a href="calendrier.html#cal-ffk" onclick="this.blur()">Fédération française de karaté – AMV</a></li>
+        <li><a href="calendrier.html#cal-idf" onclick="this.blur()">Ligue Île-de-France</a></li>
+        <li><a href="calendrier.html#cal-yvelines" onclick="this.blur()">Comité des Yvelines</a></li>
+        <li><a href="calendrier.html#cal-chl" onclick="this.blur()">CHL France</a></li>
+      </ul></div>
+    </li>
+    <li><a href="index.html#contact" class="nav-cta">Essai gratuit</a></li>
+    <li style="display:flex;gap:10px;align-items:center;">
+      <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" style="color:var(--texte-mid);transition:color .2s;" title="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" style="color:var(--texte-mid);transition:color .2s;" title="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+    </li>
+  </ul>
+  <button class="burger-btn" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+  <ul>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="techniques.html">Le Vovinam</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+        <li><a href="index.html#philosophie">Philosophie</a></li>
+        <li><a href="grades-enfants.html">Programme enfants</a></li>
+        <li><a href="grades.html">Programme adultes</a></li>
+        <li><a href="lexique.html">Lexique</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#public">Le club</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="index.html#public">Horaires et tarifs</a></li>
+        <li><a href="professeur.html">Notre professeur</a></li>
+        <li><a href="index.html#contact">Contact et accès</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="actualites.html">Actualités</a></li>
+        <li><a href="index.html#galerie">Galerie</a></li>
+      </ul>
+    </li>
+    <li class="nm-parent">
+      <div class="nm-ligne"><a href="calendrier.html">Calendrier</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <ul class="nm-sous">
+        <li><a href="calendrier.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+        <li><a href="calendrier.html#cal-idf">Ligue Île-de-France</a></li>
+        <li><a href="calendrier.html#cal-yvelines">Comité des Yvelines</a></li>
+        <li><a href="calendrier.html#cal-chl">CHL France</a></li>
+      </ul>
+    </li>
+    <li><a href="index.html#contact" class="nm-cta">Essai gratuit</a></li>
+    <li><a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="nm-membre">Devenir membre</a></li>
+  </ul>
+  <div class="nm-socials">
+    <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" title="Facebook">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" title="Instagram">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </div>
+</div>
+
+<div class="page-wrap">
+
+  <!-- EN-TÊTE -->
+  <div class="page-header">
+    <div class="page-eyebrow">Agenda du club</div>
+    <h1 class="page-title">Calendrier</h1>
+    <p class="page-sub">Les prochaines compétitions, stages et passages de grade.</p>
+  </div>
+
+  <section id="calendrier" class="sec">
+  <link rel="stylesheet" href="calendrier.css">
+  <!-- PROCHAINS ÉVÉNEMENTS (données : evenements.js) -->
+  <div class="pe" id="prochains" data-tout hidden>
+    <div class="pe-filtres" role="group" aria-label="Filtrer par organisateur"></div>
+    <p class="pe-aide">Touchez une case pour voir l’événement.</p>
+    <ul class="pe-liste"></ul>
+    
+    <p class="pe-maj"></p>
+  </div>
+    <script src="evenements.js"></script>
+  <script src="prochains.js"></script>
+  <!-- CALENDRIERS OFFICIELS (les dates sont dans la liste ci-dessus) -->
+  <div class="co">
+    <h3 class="co-titre">Calendriers officiels complets</h3>
+    <div class="co-liens">
+      <a id="cal-ffk" href="https://www.ffkarate.fr/calendrier/?cat_id%5B%5D=8" target="_blank" rel="noopener"><span>National</span><b>FFK — AMV</b><i class="chv" aria-hidden="true"></i></a>
+      <a id="cal-idf" href="https://sites.ffkarate.fr/iledefrance/calendrier/" target="_blank" rel="noopener"><span>Régional</span><b>Ligue Île-de-France</b><i class="chv" aria-hidden="true"></i></a>
+      <a id="cal-yvelines" href="https://sites.ffkarate.fr/yvelines78/calendrier/" target="_blank" rel="noopener"><span>Départemental</span><b>Comité des Yvelines</b><i class="chv" aria-hidden="true"></i></a>
+      <a id="cal-chl" href="https://vovinam-france.org/calendrier/" target="_blank" rel="noopener"><span>Vovinam</span><b>CHL France</b><i class="chv" aria-hidden="true"></i></a>
+    </div>
+    <p class="co-texte">Notre club est affilié à la FFKDA et soutient le CHL France, l’association qui œuvre au développement du Vovinam Việt Võ Đạo en France. Notre professeur, Grégory Foiry, en est membre fondateur et secrétaire général.</p>
+  </div>
+  </section>
+
+</div>
+
+<div class="essai">
+  <div><h3>Séance d'essai gratuite <br class="essai-br">valable toute la saison</h3><p>N'attendez pas la rentrée : venez tester sans engagement.<br>Tenue souple de sport et une bouteille d'eau suffisent, <br class="essai-br">aucun équipement requis.</p></div>
+  <div class="essai-btns">
+    <a href="index.html#contact" class="btn-blanc">Réserver mon essai gratuit<i class="chv" aria-hidden="true"></i></a>
+    <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="btn-helloasso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>Devenir membre<i class="chv" aria-hidden="true"></i></a>
+  </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div class="ft-id">
+      <a href="index.html" class="ft-brand"><img src="logo-vdst.webp" alt="Logo" loading="lazy" decoding="async"><div><strong>VDST Port-Marly</strong><span>Vovinam Việt Võ Đạo</span></div></a>
+      <div class="ft-social">
+        <a href="https://www.facebook.com/vovinamportmarly" target="_blank" rel="noopener" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://www.instagram.com/vovinamportmarly" target="_blank" rel="noopener" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.youtube.com/@vovinamportmarly" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#1B3A8C"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-nav">
+      <div class="ft-col">
+        <div class="ft-titre"><a href="techniques.html">Le Vovinam</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le Vovinam" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="histoirevovinam.html">Histoire du Vovinam</a></li>
+          <li><a href="index.html#philosophie">Philosophie</a></li>
+          <li><a href="grades-enfants.html">Programme enfants</a></li>
+          <li><a href="grades.html">Programme adultes</a></li>
+          <li><a href="lexique.html">Lexique</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#public">Le club</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Le club" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="index.html#public">Horaires et tarifs</a></li>
+          <li><a href="professeur.html">Notre professeur</a></li>
+          <li><a href="index.html#contact">Contact et accès</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="index.html#actualites">Actualités et médias</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Actualités et médias" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="index.html#galerie">Galerie</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <div class="ft-titre"><a href="calendrier.html">Calendrier</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <ul>
+          <li><a href="calendrier.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+          <li><a href="calendrier.html#cal-idf">Ligue Île-de-France</a></li>
+          <li><a href="calendrier.html#cal-yvelines">Comité des Yvelines</a></li>
+          <li><a href="calendrier.html#cal-chl">CHL France</a></li>
+        </ul>
+      </div>
+      <div class="ft-col ft-utiles">
+        <div class="ft-titre"><strong>Liens utiles</strong></div>
+        <ul>
+          <li><a href="https://www.vdst.fr">VDST France</a></li>
+          <li><a href="https://www.vovinam-france.org">CHL France</a></li>
+          <li><a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+      <a href="index.html#contact">Réserver mon essai gratuit</a>
+    </div>
+    <div class="ft-actions">
+      <a href="index.html#contact" class="ft-essai">Réserver mon essai gratuit</a>
+      <a href="https://www.helloasso.com/associations/vdst-port-marly-vovinam-viet-vo-dao/adhesions/2026-2027-vovinam" target="_blank" rel="noopener" class="ft-cta">Devenir membre</a>
+    </div>
+  </div>
+  <div class="ft-infos">
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+Sportif+d%27Artagnan%2C+78560+Le+Port-Marly" target="_blank" rel="noopener">📍 Complexe Sportif d'Artagnan, Le Port-Marly</a>
+    <a href="tel:+33661576884">📞 06 61 57 68 84</a>
+    <a href="mailto:contact@vovinamportmarly.fr">✉️ contact@vovinamportmarly.fr</a>
+  </div>
+  <div class="ft-bottom">
+    <p class="ft-copy">© 2026 VDST Port-Marly — vovinamportmarly.fr</p>
+    <div class="ft-legal">
+      <a href="https://www.vdst.fr">VDST France</a>
+      <a href="https://www.vovinam-france.org">CHL France</a>
+      <a href="https://www.ffkarate.fr/arts-martiaux-vietnamiens/">FFKDA-AMV</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </div>
+  </div>
+</footer>
+
+<!-- BARRE D'ACTIONS MOBILE -->
+<div class="mbar">
+  <a href="tel:+33661576884" class="mbar-call" aria-label="Appeler le club"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="index.html#contact" class="mbar-cta">Essai gratuit</a>
+</div>
+
+<script>
+  window.addEventListener('scroll', () => {
+    if (window.innerWidth > 1250) {
+      document.querySelector('nav').style.padding = window.scrollY > 60 ? '10px 60px' : '14px 60px';
+    }
+  });
+
+  // BURGER MENU
+  (function() {
+    const btn = document.getElementById('burger-btn');
+    const panel = document.getElementById('nav-mobile');
+    function closeMenu() {
+      btn.classList.remove('open'); panel.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false'); panel.setAttribute('aria-hidden', 'true');
+    }
+    function openMenu() {
+      btn.classList.add('open'); panel.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true'); panel.setAttribute('aria-hidden', 'false');
+    }
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      panel.classList.contains('open') ? closeMenu() : openMenu();
+    });
+    panel.querySelectorAll('a').forEach(function(a) { a.addEventListener('click', closeMenu); });
+    document.addEventListener('click', function(e) {
+      if (!panel.contains(e.target) && !btn.contains(e.target)) closeMenu();
+    });
+    window.addEventListener('scroll', function() {
+      if (panel.classList.contains('open')) closeMenu();
+    }, { passive: true });
+  })();
+
+  // FILTRES PAR CATÉGORIE
+  document.querySelectorAll('.actu-filtre').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.actu-filtre').forEach(function(x){x.classList.toggle('active',x===b);});
+      var cat=b.dataset.cat, first=true;
+      document.querySelectorAll('.actu-card').forEach(function(c){
+        var ok=(cat==='all'||c.dataset.cat===cat);
+        c.hidden=!ok;
+        c.classList.toggle('featured',ok&&first); if(ok) first=false;
+      });
+    });
+  });
+</script>
+<style id="espace-essai">
+/* Au-dessus de la bande « essai » : 30 sur ordinateur, 20 sur téléphone, sur toutes les pages */
+html:not(#_):not(#__):not(#___) body section.related,html:not(#_):not(#__):not(#___) body > .pval-grid,html:not(#_):not(#__):not(#___) body section#vodao,html:not(#_):not(#__):not(#___) body section#palmares,html:not(#_):not(#__):not(#___) body section#conseil,html:not(#_):not(#__):not(#___) body main.main,html:not(#_):not(#__):not(#___) body .page-wrap section.sec{padding-bottom:15px!important;}
+html:not(#_):not(#__):not(#___) body .essai{margin-top:15px!important;}
+html:not(#_):not(#__):not(#___) body main.main > :last-child,html:not(#_):not(#__):not(#___) body .lx-col > :last-child{padding-bottom:0!important;margin-bottom:0!important;}
+@media (max-width:900px){
+html:not(#_):not(#__):not(#___) body section.related,html:not(#_):not(#__):not(#___) body > .pval-grid,html:not(#_):not(#__):not(#___) body section#vodao,html:not(#_):not(#__):not(#___) body section#palmares,html:not(#_):not(#__):not(#___) body section#conseil,html:not(#_):not(#__):not(#___) body main.main,html:not(#_):not(#__):not(#___) body .page-wrap section.sec{padding-bottom:10px!important;}
+html:not(#_):not(#__):not(#___) body .essai{margin-top:10px!important;}
+}
+</style>
+<style id="hauts-egaux">
+/* petits téléphones : le bas de tous les en-têtes au même niveau (sauf l’accueil) */
+@media (max-width:374px){ html:not(#_):not(#__):not(#___):not(#____) body section.page-hero,html:not(#_):not(#__):not(#___):not(#____) body div.page-hero,html:not(#_):not(#__):not(#___):not(#____) body section.hero,html:not(#_):not(#__):not(#___):not(#____) body div.page-header,html:not(#_):not(#__):not(#___):not(#____) body div.article-header{box-sizing:border-box!important;height:auto!important;min-height:400px!important;} }
+</style>
+<style id="police-tel">
+/* téléphone : mêmes tailles de texte que Le Vovinam et Notre professeur */
+@media (max-width:900px){
+html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero h1,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero h1 em,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero h1 span,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header h1,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header h1 em,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header h1 span,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header h1,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header h1 em,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header h1 span,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head h1,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head h1 em,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head h1 span{font-size:24.8px!important;line-height:1.05!important;}
+html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero .page-hero-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero .page-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header .page-hero-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header .page-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header .page-hero-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header .page-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head .page-hero-eyebrow,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head .page-eyebrow{font-size:9.92px!important;line-height:16px!important;}
+html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body section.page-hero > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.page-header > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body div.article-header > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____) body header.legal-head > p:not([class]){font-size:12.8px!important;line-height:19px!important;}
+}
+</style>
+<style id="texte-tel">
+/* téléphone : même taille de texte sous les titres */
+@media (max-width:900px){ html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.page-hero .hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.page-hero .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.page-hero .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.page-hero > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.hero .hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.hero .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.hero .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body section.hero > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-hero .hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-hero .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-hero .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-hero > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header .hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header > p:not([class]),html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body header.legal-head .hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body header.legal-head .page-hero-desc,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body header.legal-head .page-sub,html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body header.legal-head > p:not([class]){font-size:14px!important;line-height:1.5!important;} }
+</style>
+<style id="entete-photo">
+@media (min-width:901px){
+  html:not(#_):not(#__):not(#___) body div.page-header{background:linear-gradient(90deg,rgba(14,30,84,.88) 0%,rgba(14,30,84,.6) 28%,rgba(14,30,84,0) 52%),url('entete-calendrier.jpg') center 78%/cover no-repeat #0e1e54!important;}
+  html:not(#_):not(#__):not(#___) body div.page-header::before{content:none;}
+}
+</style>
+<style id="entete-photo-tel">
+@media (max-width:900px){
+  html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-wrap{padding-top:0!important;}
+  html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header{min-height:433px!important;justify-content:flex-start!important;padding-top:264px!important;padding-bottom:10px!important;background:linear-gradient(180deg,rgba(14,30,84,0) 220px,rgba(14,30,84,.85) 248px,#0e1e54 264px),url('entete-calendrier-tel.jpg') center 0/100% auto no-repeat,#0e1e54!important;}
+  html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header::before{content:none;}
+}
+@media (max-width:374px){ html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) body div.page-header{min-height:466px!important;} }
+</style>
+<style id="petit-titre-proportionnel">
+@media (max-width:900px){
+  html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body section.hero .hero-eyebrow, html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body div.page-hero .hero-eyebrow, html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body section.page-hero .page-hero-eyebrow, html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body section.page-hero .page-eyebrow, html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body div.page-header .page-eyebrow, html:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______):not(#_______):not(#________):not(#_________) body header.legal-head .page-eyebrow{font-size:clamp(8px,2.544vw,9.92px)!important;}
+}
+</style>
+</body>
+</html>

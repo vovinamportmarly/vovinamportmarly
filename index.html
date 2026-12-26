@@ -1136,12 +1136,12 @@ html body section#galerie.sec, html body section#calendrier.sec, html body secti
         <li><a href="#galerie" onclick="this.blur()">Galerie</a></li>
       </ul></div>
     </li>
-    <li class="dd"><a href="#calendrier">Calendrier</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+    <li class="dd"><a href="calendrier.html">Calendrier</a><button type="button" class="dd-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('dd-open'))"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <div class="dd-sous"><ul>
-        <li><a href="#cal-ffk" onclick="this.blur()">Fédération française de karaté – AMV</a></li>
-        <li><a href="#cal-idf" onclick="this.blur()">Ligue Île-de-France</a></li>
-        <li><a href="#cal-yvelines" onclick="this.blur()">Comité des Yvelines</a></li>
-        <li><a href="#cal-chl" onclick="this.blur()">CHL France</a></li>
+        <li><a href="calendrier.html#cal-ffk" onclick="this.blur()">Fédération française de karaté – AMV</a></li>
+        <li><a href="calendrier.html#cal-idf" onclick="this.blur()">Ligue Île-de-France</a></li>
+        <li><a href="calendrier.html#cal-yvelines" onclick="this.blur()">Comité des Yvelines</a></li>
+        <li><a href="calendrier.html#cal-chl" onclick="this.blur()">CHL France</a></li>
       </ul></div>
     </li>
     <li><a href="#contact" class="nav-cta">Essai gratuit</a></li>
@@ -1188,12 +1188,12 @@ html body section#galerie.sec, html body section#calendrier.sec, html body secti
       </ul>
     </li>
     <li class="nm-parent">
-      <div class="nm-ligne"><a href="#calendrier">Calendrier</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+      <div class="nm-ligne"><a href="calendrier.html">Calendrier</a><button type="button" class="nm-fleche" aria-expanded="false" aria-label="Ouvrir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('li').classList.toggle('nm-sous-ouvert'))"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
       <ul class="nm-sous">
-        <li><a href="#cal-ffk">Fédération française de karaté – AMV</a></li>
-        <li><a href="#cal-idf">Ligue Île-de-France</a></li>
-        <li><a href="#cal-yvelines">Comité des Yvelines</a></li>
-        <li><a href="#cal-chl">CHL France</a></li>
+        <li><a href="calendrier.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+        <li><a href="calendrier.html#cal-idf">Ligue Île-de-France</a></li>
+        <li><a href="calendrier.html#cal-yvelines">Comité des Yvelines</a></li>
+        <li><a href="calendrier.html#cal-chl">CHL France</a></li>
       </ul>
     </li>
     <li><a href="#contact" class="nm-cta">Essai gratuit</a></li>
@@ -1381,9 +1381,9 @@ html body section#galerie.sec, html body section#calendrier.sec, html body secti
   <div class="sec-label">Pourquoi nous rejoindre ?</div>
   <h2 class="sec-title">TROIS BONNES RAISONS <br>DE VENIR ESSAYER</h2>
   <div class="why-grid">
-    <div class="why-card"><h3>Accessible</h3><p>Chacun progresse à son rythme, quels que soient son âge et sa condition physique de départ.</p></div>
-    <div class="why-card"><h3>Convivial</h3><p>Un club à taille humaine, un professeur à l'écoute et des cours proches de chez vous, au Port-Marly.</p></div>
-    <div class="why-card"><h3>Sans engagement</h3><p>La première séance est offerte et sans engagement : venez sentir l'ambiance avant de vous décider.</p></div>
+    <div class="why-card"><h3>Accessible</h3><p>Chacun progresse à son rythme, quel que soit son âge ou sa condition physique.</p></div>
+    <div class="why-card"><h3>Convivial</h3><p>Un professeur à l’écoute et un club à taille humaine, près de chez vous.</p></div>
+    <div class="why-card"><h3>Sans engagement</h3><p>La première séance est offerte. Venez sentir l’ambiance.</p></div>
   </div>
 </section>
 
@@ -1391,15 +1391,10 @@ html body section#galerie.sec, html body section#calendrier.sec, html body secti
 <section id="avant" class="sec">
   <div class="sec-label">Pratique</div>
   <h2 class="sec-title">PRÉPAREZ SEREINEMENT <br>VOTRE PREMIER COURS</h2>
-  <div class="avant-grid">
-    <div class="avant-card"><div><h3>À prévoir</h3><p>Venez avec une tenue souple de sport pour l’essai (ensuite, ce sera le vo phuc, propre et en bon état) et pensez à votre bouteille d’eau pour bien vous hydrater pendant le cours.</p></div></div>
-    <div class="avant-card"><div><h3>Hygiène</h3><p>Ongles des mains et des pieds courts et propres, cheveux longs attachés, ni bijoux ni montre pendant la pratique, par respect pour vos partenaires d’entraînement.</p></div></div>
-    <div class="avant-card"><div><h3>Au dojo</h3><p>On laisse ses chaussures au bord du tatami et on range son téléphone pour profiter pleinement du cours.</p></div></div>
-    <div class="avant-card"><div><h3>Esprit du cours</h3><p>Ici, on cultive la ponctualité, l’écoute des consignes, la bienveillance et l’entraide.</p></div></div>
-  </div>
-  <div class="venir-card">
-    <div><h3>Comment venir</h3><p><span class="txt-ordi">Complexe sportif d’Artagnan, dojo (salle Athos) — 78560 Le Port-Marly</span><span class="txt-tel">Complexe sportif d’Artagnan</span></p></div>
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+sportif+d%27Artagnan+78560+Le+Port-Marly" target="_blank" rel="noopener" class="btn-rouge">Itinéraire<i class="chv" aria-hidden="true"></i></a>
+  <div class="cours-grille">
+    <details class="cours-c"><summary><h3>À prévoir</h3></summary><ul><li>Tenue de sport souple (le vo phuc ensuite)</li><li>Bouteille d’eau</li><li>Ongles courts, cheveux attachés</li><li>Ni bijoux ni montre</li></ul></details>
+    <details class="cours-c"><summary><h3>Au dojo</h3></summary><ul><li>Chaussures au bord du tatami</li><li>Téléphone rangé</li><li>Ponctualité et écoute</li><li>Bienveillance et entraide</li></ul></details>
+    <div class="cours-c"><h3>Comment venir</h3><p>Complexe sportif d’Artagnan<br>Dojo (salle Athos)<br>78560 Le Port-Marly</p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Complexe+sportif+d%27Artagnan+78560+Le+Port-Marly" target="_blank" rel="noopener" class="cours-btn">Itinéraire ›</a></div>
   </div>
 </section>
 
@@ -1485,7 +1480,6 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
     <div class="actu-card">
       <img src="marlyportain-couverture.webp" alt="Couverture du magazine Le Marlyportain n°89, septembre 2026" class="actu-img" style="object-position: top;" loading="lazy" decoding="async">
       <div class="actu-body">
-        <div class="actu-tag">Presse</div>
         <h3 class="actu-title">Le club dans le magazine de la ville de Port-Marly</h3>
         <div class="actu-date">Mai 2026</div>
         <p class="actu-excerpt">Le VDST Port-Marly fait sa une dans le bulletin municipal. Découvrez l'article consacré à l'ouverture du club et à la discipline Vovinam Việt Võ Đạo.</p>
@@ -1500,7 +1494,6 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#b0bcd4" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
       </div>
       <div class="actu-body">
-        <div class="actu-tag">Compétition</div>
         <h3 class="actu-title">Championnats de France AMV – résultats</h3>
         <div class="actu-date">Avril 2026</div>
         <p class="actu-excerpt">Nos élèves ont participé aux championnats de France AMV organisés sous l'égide de la FFKDA. Retour sur leurs performances et leurs podiums.</p>
@@ -1515,7 +1508,6 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#b0bcd4" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
       </div>
       <div class="actu-body">
-        <div class="actu-tag">Stage</div>
         <h3 class="actu-title">Stage national Vovinam – compte rendu</h3>
         <div class="actu-date">Mars 2026</div>
         <p class="actu-excerpt">Le club a participé au stage national organisé par le CHL France. Une journée intense de travail technique sous la direction de Võ Sư de haut grade.</p>
@@ -1531,6 +1523,7 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
 </section>
 <!-- CALENDRIER -->
 <section id="calendrier" class="sec">
+  <link rel="stylesheet" href="calendrier.css">
   <!-- PROCHAINS ÉVÉNEMENTS (données : evenements.js) -->
   <div class="pe" id="prochains" hidden>
     <div class="sec-label">Événements</div>
@@ -1538,103 +1531,11 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
     <div class="pe-filtres" role="group" aria-label="Filtrer par organisateur"></div>
     <p class="pe-aide">Touchez une case pour voir l’événement.</p>
     <ul class="pe-liste"></ul>
-    <button type="button" class="pe-plus btn-outline-bleu"></button>
+    <a href="calendrier.html" class="pe-plus btn-outline-bleu">Voir tout le calendrier<i class="chv" aria-hidden="true"></i></a>
     <p class="pe-maj"></p>
   </div>
-  <style>
-    .pe { margin-bottom: 18px; }
-    .pe-filtres { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 18px; }
-    .pe-filtres button { font: inherit; font-size: .82rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--bleu-mid); background: var(--blanc); color: var(--bleu); cursor: pointer; }
-    .pe-filtres button[aria-pressed="true"] { background: var(--bleu); border-color: var(--bleu); color: var(--blanc); }
-    .pe-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
-    .pe-liste li { display: flex; gap: 14px; align-items: center; background: var(--bleu-pale); border: 1px solid var(--bleu-mid); border-radius: 12px; padding: 12px 14px; }
-    .pe-date { flex: 0 0 68px; text-align: center; color: var(--bleu); font-weight: 800; line-height: 1.15; }
-    .pe-date b { display: block; font-size: 1.05rem; white-space: nowrap; }
-    .pe-date span { display: block; font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; }
-    .pe-corps { flex: 1; min-width: 0; }
-    .pe-titre { display: block; font-weight: 800; color: var(--bleu); font-size: .92rem; line-height: 1.3; }
-    .pe-lieu { display: block; font-size: .8rem; color: var(--texte-mid); margin-top: 3px; }
-    .pe-org { display: block; line-height: 1.3; margin-bottom: 3px; font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--rouge); }
-    .pe-lien { flex: 0 0 auto; font-size: .78rem; font-weight: 700; color: var(--bleu); white-space: nowrap; }
-    .pe-plus { display: block; margin: 14px auto 0; cursor: pointer; font-family: inherit; }
-    .pe-maj { margin: 10px 0 0; font-size: .82rem; color: var(--texte-muted); font-style: italic; }
-    .pe-org-m, .pe-aide { display: none; }
-    .pe-logo { flex: 0 0 auto; width: 40px; height: 40px; object-fit: contain; background: var(--blanc); border-radius: 6px; padding: 2px; box-sizing: border-box; }
-    @media (max-width: 900px) {
-      /* mobile : cases compactes, toute la case ouvre la page officielle */
-      .pe-filtres { flex-wrap: nowrap; gap: 4px; margin: 20px 0 12px; }
-      .pe-filtres button { flex: 1 1 auto; white-space: nowrap; padding: 6px 4px; font-size: clamp(.6rem, 2.9vw, .76rem); }
-      .pe-liste { grid-template-columns: minmax(0,1fr); gap: 6px; }
-      .pe-liste li { position: relative; gap: 8px; padding: 8px 10px; border-radius: 10px; }
-      .pe-date { flex-basis: 52px; }
-      .pe-date b { font-size: .94rem; }
-      .pe-logo { width: 24px; height: 24px; margin-right: -2px; }
-      .pe-date span { font-size: .6rem; letter-spacing: .04em; }
-      .pe-date span i { display: none; }
-      .pe-org, .pe-voir { display: none; }
-      .pe-titre { font-size: .79rem; text-wrap: balance; line-height: 1.25; }
-      .pe-lieu { font-size: .72rem; margin-top: 1px; line-height: 1.3; }
-      .pe-org-m { display: inline; font-weight: 700; color: var(--rouge); }
-      .pe-lien { font-size: 0; text-decoration: none; position: absolute; inset: 0; z-index: 1; }
-      .pe-liste li::after { content: '›'; flex: 0 0 auto; font-size: 1.5rem; font-weight: 800; line-height: 1; color: var(--bleu); }
-      .pe-liste li:active { background: var(--bleu-mid); }
-      .pe { margin-bottom: 14px; }
-      .pe-plus { margin-top: 12px; }
-      .pe-maj { margin: 10px 0 0; font-size: .74rem; line-height: 1.45; }
-      .pe-aide { display: block; margin: 0 0 8px; font-size: .76rem; color: var(--texte-muted); text-align: center; }
-      .pe-lien::after { content: ''; position: absolute; inset: 0; }
-    }
-  </style>
-  <script src="evenements.js"></script>
-  <script>
-  (function(){
-    var box=document.getElementById('prochains'), tous=window.EVENEMENTS||[];
-    var d=new Date(), auj=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
-    var ev=tous.filter(function(e){return e.fin>=auj;}).sort(function(a,b){return a.debut<b.debut?-1:1;});
-    if(!ev.length) return;
-    var NOMS={FFK:'FFK',Ligue:'Ligue IDF',Yvelines:'Yvelines',CHL:'CHL France'};
-    var MOIS=['janv.','févr.','mars','avril','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
-    var liste=box.querySelector('.pe-liste'), filtres=box.querySelector('.pe-filtres'), plus=box.querySelector('.pe-plus');
-    var org='', tout=false, MAX=6;
-    function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n;}
-    function dessiner(){
-      var l=ev.filter(function(e){return !org||e.org===org;});
-      liste.textContent='';
-      l.slice(0,tout?l.length:MAX).forEach(function(e){
-        var li=el('li'), a=e.debut.split('-'), b=e.fin.split('-');
-        var date=el('div','pe-date');
-        date.appendChild(el('b','',e.debut===e.fin?String(+a[2]):(+a[2])+'–'+(+b[2])));
-        var mois=el('span','',MOIS[+a[1]-1]); mois.appendChild(el('i','',' '+a[0])); date.appendChild(mois);
-        var logo=el('img','pe-logo'); // Ligue et Yvelines : comités de la FFK
-        logo.src=e.org==='CHL'?'logo-chl-france.webp':'logo-ffk-mini.webp';
-        logo.alt=''; logo.loading='lazy';
-        var c=el('div','pe-corps');
-        c.appendChild(el('span','pe-org',NOMS[e.org]+' · '+e.type));
-        c.appendChild(el('span','pe-titre',e.titre));
-        var lieu=el('span','pe-lieu'), court=e.lieu.indexOf('Voir ')===0?'':e.lieu;
-        lieu.appendChild(el('span','pe-org-m',NOMS[e.org]+(court?' · ':'')));
-        lieu.appendChild(el('span',court?'':'pe-voir',e.lieu));
-        c.appendChild(lieu);
-        var lien=el('a','pe-lien','Voir'); var chv=el('i','chv chv-i'); lien.appendChild(chv); lien.href=e.lien; lien.target='_blank'; lien.rel='noopener';
-        lien.setAttribute('aria-label','Voir la page officielle : '+e.titre);
-        li.appendChild(date); li.appendChild(c); li.appendChild(logo); li.appendChild(lien); liste.appendChild(li);
-      });
-      plus.hidden=l.length<=MAX;
-      plus.style.display=plus.hidden?'none':'';
-      plus.textContent=tout?'Voir moins':'Voir les '+l.length+' événements';
-      [].forEach.call(filtres.children,function(x){x.setAttribute('aria-pressed',String(x.dataset.org===org));});
-    }
-    [''].concat(Object.keys(NOMS)).forEach(function(k){
-      var x=el('button','',k?NOMS[k]:'Tous'); x.type='button'; x.dataset.org=k;
-      x.onclick=function(){org=k;tout=false;dessiner();};
-      filtres.appendChild(x);
-    });
-    plus.onclick=function(){tout=!tout;dessiner();};
-    var m=(window.EVENEMENTS_MAJ||'').split('-');
-    if(m.length===3) box.querySelector('.pe-maj').textContent='Mis à jour le '+(+m[2])+' '+['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'][+m[1]-1]+' '+m[0]+'. Dates susceptibles d’évoluer : vérifiez la page officielle.';
-    box.hidden=false; dessiner();
-  })();
-  </script>
+    <script src="evenements.js"></script>
+  <script src="prochains.js"></script>
   <!-- CALENDRIERS OFFICIELS (les dates sont dans la liste ci-dessus) -->
   <div class="co">
     <h3 class="co-titre">Calendriers officiels complets</h3>
@@ -1646,17 +1547,7 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
     </div>
     <p class="co-texte">Notre club est affilié à la FFKDA et soutient le CHL France, l’association qui œuvre au développement du Vovinam Việt Võ Đạo en France. Notre professeur, Grégory Foiry, en est membre fondateur et secrétaire général.</p>
   </div>
-  <style>
-    .co { border-top: 1px solid var(--bleu-mid); padding-top: 18px; }
-    .co-titre { font-family: 'Be Vietnam Pro', sans-serif; font-size: 1.05rem; font-weight: 800; color: var(--bleu); margin: 0 0 14px; }
-    .co-liens { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
-    .co-liens a { display: block; text-decoration: none; background: var(--bleu-pale); border: 1px solid var(--bleu-mid); border-radius: 10px; padding: 10px 14px; scroll-margin-top: 90px; }
-    .co-liens a span { display: block; font-size: .6rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--rouge); }
-    .co-liens a b { display: block; font-size: .88rem; color: var(--bleu); margin-top: 2px; }
-    .co-texte { margin: 14px 0 0; font-size: .84rem; line-height: 1.55; color: var(--texte-muted); }
-    @media (max-width: 900px) { .co { padding-top: 14px; } .co-titre { margin-bottom: 10px; } .co-liens { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px; } .co-liens a { padding: 8px 10px; } .co-liens a b { font-size: .78rem; } .co-texte { font-size: .76rem; } }
-  </style>
-</section>
+  </section>
 <!-- PHILOSOPHIE -->
 <section id="philosophie" class="sec">
   <div>
@@ -1861,12 +1752,12 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
         </ul>
       </div>
       <div class="ft-col">
-        <div class="ft-titre"><a href="#calendrier">Calendrier</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
+        <div class="ft-titre"><a href="calendrier.html">Calendrier</a><button type="button" class="ft-fleche" aria-expanded="false" aria-label="Voir le sous-menu Calendrier" onclick="this.setAttribute('aria-expanded',this.closest('.ft-col').classList.toggle('ft-ouvert'))"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <ul>
-          <li><a href="#cal-ffk">Fédération française de karaté – AMV</a></li>
-          <li><a href="#cal-idf">Ligue Île-de-France</a></li>
-          <li><a href="#cal-yvelines">Comité des Yvelines</a></li>
-          <li><a href="#cal-chl">CHL France</a></li>
+          <li><a href="calendrier.html#cal-ffk">Fédération française de karaté – AMV</a></li>
+          <li><a href="calendrier.html#cal-idf">Ligue Île-de-France</a></li>
+          <li><a href="calendrier.html#cal-yvelines">Comité des Yvelines</a></li>
+          <li><a href="calendrier.html#cal-chl">CHL France</a></li>
         </ul>
       </div>
       <div class="ft-col ft-utiles">
@@ -2103,33 +1994,91 @@ html body section#vovinam .dec-grille .dec-carte.dec-carte:last-child .dec-liens
   html body section#avant .avant-card.pli:not(.ouvert) p { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:1; overflow:hidden; }
 }
 </style>
+<style id="premier-cours">
+/* Premier cours : trois cartes ; les deux premières se replient sur téléphone */
+html body section#avant .cours-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;}
+html body section#avant .cours-c{display:flex;flex-direction:column;background:#eef2fb;border:1px solid #d8def0;border-radius:14px;padding:18px 22px;}
+html body section#avant .cours-c h3{margin:0 0 8px;font-size:22px;color:#1B3A8C;text-transform:uppercase;font-weight:900;}
+html body section#avant .cours-c p, html body section#avant .cours-c li{margin:0;font-size:18px;line-height:1.5;color:#2b3350;}
+html body section#avant .cours-c ul{list-style:none;margin:0;padding:0;}
+html body section#avant .cours-c li{position:relative;padding-left:26px;}
+html body section#avant .cours-c li::before{content:"✓";position:absolute;left:0;color:#1B3A8C;font-weight:900;}
+html body section#avant .cours-c p{padding-bottom:14px;}
+html body section#avant .cours-c .cours-btn{margin-top:auto;display:block;text-align:center;background:#c02434;color:#fff;font-weight:800;text-transform:uppercase;font-size:14px;letter-spacing:.06em;text-decoration:none;border-radius:9px;padding:12px;}
+html body section#avant .cours-c summary{list-style:none;cursor:pointer;}
+html body section#avant .cours-c summary::-webkit-details-marker{display:none;}
+@media (min-width:901px){ html body section#avant .cours-c summary{pointer-events:none;cursor:default;} }
+@media (max-width:900px){
+ html body section#avant .cours-grille{grid-template-columns:1fr;gap:10px;}
+ html body section#avant .cours-c{padding:13px 16px;}
+ html body section#avant .cours-c h3{margin:0;font-size:17px;}
+ html body section#avant .cours-c p, html body section#avant .cours-c li{font-size:14px;line-height:1.45;}
+ html body section#avant .cours-c p, html body section#avant .cours-c ul{margin-top:6px;}
+ html body section#avant .cours-c .cours-btn{padding:11px;}
+ html body section#avant .cours-c summary h3{display:flex;justify-content:space-between;align-items:center;}
+ html body section#avant .cours-c summary h3::after{content:"";flex:none;width:8px;height:8px;margin-right:4px;border-right:2px solid #1B3A8C;border-bottom:2px solid #1B3A8C;transform:rotate(45deg);}
+ html body section#avant .cours-c[open] summary h3::after{transform:rotate(225deg);}
+}
+</style>
 <script id="cartes-replier">
-/* Sur téléphone : les cartes « avant le premier cours » montrent une ligne et se déplient au toucher */
+/* Sur ordinateur les cartes « premier cours » sont ouvertes, sur téléphone repliées */
 (function(){
   var tel=window.matchMedia('(max-width:900px)');
-  var cartes=[].slice.call(document.querySelectorAll('#avant .avant-card'));
-  function poser(){
-    cartes.forEach(function(c){
-      var h=c.querySelector('h3'), titre=h.textContent;
-      c.classList.toggle('pli',tel.matches);
-      c.classList.remove('ouvert');
-      h.textContent=titre;
-      if(tel.matches){
-        var b=document.createElement('button');
-        b.type='button'; b.textContent=titre; b.setAttribute('aria-expanded','false');
-        h.textContent=''; h.appendChild(b);
-      }
-    });
-  }
-  cartes.forEach(function(c){
-    c.addEventListener('click',function(){
-      if(!c.classList.contains('pli')) return;
-      c.querySelector('button').setAttribute('aria-expanded',c.classList.toggle('ouvert'));
-    });
-  });
-  tel.addEventListener('change',poser);
+  function poser(){ document.querySelectorAll('#avant details.cours-c').forEach(function(d){ d.open=!tel.matches; }); }
   poser();
+  if(tel.addEventListener) tel.addEventListener('change',poser); else tel.addListener(poser);
 })();
 </script>
+<style id="cartes-homogenes">
+/* Cartes : même marge intérieure (16 sur ordinateur, 12 sur téléphone), coins à 14, mêmes titres */
+@media (min-width:901px){
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval{padding:16px!important}
+ html:not(#_):not(#__):not(#___) body #public .public-body,html:not(#_):not(#__):not(#___) body .tar-bottom-left,html:not(#_):not(#__):not(#___) body .tar-bottom-right{padding:16px!important}
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval,html:not(#_):not(#__):not(#___) body #calendrier li,html:not(#_):not(#__):not(#___) body #public .public-card,html:not(#_):not(#__):not(#___) body div.tar-card{border-radius:14px!important}
+ html:not(#_):not(#__):not(#___) body div.why-card h3,html:not(#_):not(#__):not(#___) body .cours-c.cours-c h3,html:not(#_):not(#__):not(#___) body #public .public-body h3{font-size:22px!important}
+ html:not(#_):not(#__):not(#___) body div.why-card p,html:not(#_):not(#__):not(#___) body .cours-c.cours-c p,html:not(#_):not(#__):not(#___) body .cours-c.cours-c li{font-size:18px!important;line-height:1.45!important}
+}@media (max-width:900px){
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval{padding:12px!important}
+ html:not(#_):not(#__):not(#___) body #public .public-body,html:not(#_):not(#__):not(#___) body .tar-bottom-left,html:not(#_):not(#__):not(#___) body .tar-bottom-right{padding:12px!important}
+ html:not(#_):not(#__):not(#___) body a.facet,html:not(#_):not(#__):not(#___) body div.why-card,html:not(#_):not(#__):not(#___) body .cours-c.cours-c,html:not(#_):not(#__):not(#___) body div.pval,html:not(#_):not(#__):not(#___) body #calendrier li,html:not(#_):not(#__):not(#___) body #public .public-card,html:not(#_):not(#__):not(#___) body div.tar-card{border-radius:14px!important}
+ html:not(#_):not(#__):not(#___) body div.why-card h3,html:not(#_):not(#__):not(#___) body .cours-c.cours-c h3,html:not(#_):not(#__):not(#___) body #public .public-body h3{font-size:17px!important}
+ html:not(#_):not(#__):not(#___) body div.why-card p,html:not(#_):not(#__):not(#___) body .cours-c.cours-c p,html:not(#_):not(#__):not(#___) body .cours-c.cours-c li{font-size:14px!important;line-height:1.45!important}
+}html:not(#_):not(#__):not(#___) body #pourquoi div.why-card h3, html:not(#_):not(#__):not(#___) body #avant .cours-c.cours-c h3{line-height:1.2!important} @media (max-width:900px){ html:not(#_):not(#__):not(#___) body #public .public-body{padding-top:16px!important} }</style>
+<style id="actu-compact">
+@media (max-width:900px){
+ html:not(#_):not(#__):not(#___) body #actualites .actu-card{min-height:0;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-img, html:not(#_):not(#__):not(#___) body #actualites .actu-img-ph{width:88px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-body{padding:10px 34px 10px 12px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-tag{margin-bottom:2px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-title{font-size:14px;line-height:1.25;margin-bottom:2px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-footer{margin:0;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-lire{font-size:0;min-height:0;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-lire i{display:none;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-lire::before{content:"";position:absolute;right:15px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:2px solid #1B3A8C;border-right:2px solid #1B3A8C;transform:rotate(45deg);}
+}
+@media (min-width:901px){
+ html:not(#_):not(#__):not(#___) body #actualites .actu-img, html:not(#_):not(#__):not(#___) body #actualites .actu-img-ph{aspect-ratio:auto;height:170px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-body{padding:16px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-title, html:not(#_):not(#__):not(#___) body #actualites .actu-date{margin-bottom:6px;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;flex:none;}
+ html:not(#_):not(#__):not(#___) body #actualites .actu-footer{margin-top:8px;}
+}
+</style>
+<style id="actu-harmonie">
+html:not(#_):not(#__):not(#___) body #actualites .actu-card{background:#eef2fb!important;border:1px solid #d8def0!important;border-radius:14px!important;}
+html:not(#_):not(#__):not(#___) body #actualites .actu-img-ph{background:#dfe6f7;}
+@media (min-width:901px){ html:not(#_):not(#__):not(#___) body #actualites .actu-title{font-size:18px;text-transform:uppercase;} html:not(#_):not(#__):not(#___) body #actualites .actu-excerpt{font-size:16px;line-height:1.45;color:#2b3350;} }
+@media (max-width:900px){ html:not(#_):not(#__):not(#___) body #actualites .actu-body{padding:12px 34px 12px 12px;} html:not(#_):not(#__):not(#___) body #actualites .actu-title{font-size:15px;} }
+</style>
+<style id="espace-essai">
+/* Au-dessus de la bande « essai » : 30 sur ordinateur, 20 sur téléphone, sur toutes les pages */
+html:not(#_):not(#__):not(#___) body section.related,html:not(#_):not(#__):not(#___) body > .pval-grid,html:not(#_):not(#__):not(#___) body section#vodao,html:not(#_):not(#__):not(#___) body section#palmares,html:not(#_):not(#__):not(#___) body section#conseil,html:not(#_):not(#__):not(#___) body main.main,html:not(#_):not(#__):not(#___) body .page-wrap section.sec{padding-bottom:15px!important;}
+html:not(#_):not(#__):not(#___) body .essai{margin-top:15px!important;}
+html:not(#_):not(#__):not(#___) body main.main > :last-child,html:not(#_):not(#__):not(#___) body .lx-col > :last-child{padding-bottom:0!important;margin-bottom:0!important;}
+@media (max-width:900px){
+html:not(#_):not(#__):not(#___) body section.related,html:not(#_):not(#__):not(#___) body > .pval-grid,html:not(#_):not(#__):not(#___) body section#vodao,html:not(#_):not(#__):not(#___) body section#palmares,html:not(#_):not(#__):not(#___) body section#conseil,html:not(#_):not(#__):not(#___) body main.main,html:not(#_):not(#__):not(#___) body .page-wrap section.sec{padding-bottom:10px!important;}
+html:not(#_):not(#__):not(#___) body .essai{margin-top:10px!important;}
+}
+</style>
 </body>
 </html>
