@@ -1,4 +1,4 @@
-/* Affiche les événements de evenements.js (6 sur l’accueil, tous sur la page calendrier) */
+/* Affiche les événements de evenements.js (4 sur l’accueil sans filtres, tous avec filtres sur la page calendrier) */
 (function(){
     var box=document.getElementById('prochains'), tous=window.EVENEMENTS||[];
     var d=new Date(), auj=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
@@ -7,7 +7,7 @@
     var NOMS={FFK:'FFK',Ligue:'Ligue IDF',Yvelines:'Yvelines',CHL:'CHL France'};
     var MOIS=['janv.','févr.','mars','avril','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
     var liste=box.querySelector('.pe-liste'), filtres=box.querySelector('.pe-filtres');
-    var org='', MAX=box.hasAttribute('data-tout')?Infinity:6;
+    var org='', TOUT=box.hasAttribute('data-tout'), MAX=TOUT?Infinity:4;
     function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x)n.textContent=x;return n;}
     function dessiner(){
       var l=ev.filter(function(e){return !org||e.org===org;});
@@ -33,7 +33,8 @@
       });
       [].forEach.call(filtres.children,function(x){x.setAttribute('aria-pressed',String(x.dataset.org===org));});
     }
-    [''].concat(Object.keys(NOMS)).forEach(function(k){
+    if(!TOUT) filtres.style.display='none';
+    else [''].concat(Object.keys(NOMS)).forEach(function(k){
       var x=el('button','',k?NOMS[k]:'Tous'); x.type='button'; x.dataset.org=k;
       x.onclick=function(){org=k;dessiner();};
       filtres.appendChild(x);
